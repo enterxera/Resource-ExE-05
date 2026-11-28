@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": true,
   "createdAt": "2026-11-28T15:57:39.774Z",
-  "updatedAt": "2026-11-28T15:57:39.774Z",
+  "updatedAt": "2026-11-28T17:22:24.265Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 9,
@@ -37,10 +37,10 @@
     "malScore": 8.59,
     "malRank": 119,
     "malPopularityRank": 1226,
-    "malMembers": 238810,
-    "malScoringUsers": 23098,
-    "popularity": 238810,
-    "favourites": 23098,
+    "malMembers": 238851,
+    "malScoringUsers": 23108,
+    "popularity": 238851,
+    "favourites": 23108,
     "trending": 0,
     "genres": [
       "Drama",
@@ -60,7 +60,7 @@
     "nextAiringEpisode": {
       "airingAt": 1796392800,
       "episode": 10,
-      "timeUntilAiring": 511345
+      "timeUntilAiring": 506263
     },
     "siteUrl": "https://myanimelist.net/anime/61987",
     "tags": [
@@ -305,7 +305,7 @@
         "title": "The Apothecary Diaries Season 2",
         "format": "TV",
         "episodes": 24,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1025/147458l.jpg"
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1025/147458l.webp"
       },
       {
         "id": 62841,
@@ -596,7 +596,7 @@
         "malScoringUsers": null,
         "popularity": 55157,
         "favourites": 1829,
-        "trending": 6,
+        "trending": 5,
         "genres": [
           "Drama",
           "Fantasy",
@@ -638,7 +638,7 @@
         "malScoringUsers": null,
         "popularity": 348526,
         "favourites": 28731,
-        "trending": 24,
+        "trending": 33,
         "genres": [
           "Drama",
           "Mystery"
@@ -680,7 +680,7 @@
         "malScoringUsers": null,
         "popularity": 47799,
         "favourites": 1000,
-        "trending": 1,
+        "trending": 2,
         "genres": [
           "Drama",
           "Fantasy",
@@ -723,7 +723,7 @@
         "malScoringUsers": null,
         "popularity": 49557,
         "favourites": 1513,
-        "trending": 6,
+        "trending": 5,
         "genres": [
           "Adventure",
           "Drama"
@@ -764,7 +764,7 @@
         "malScoringUsers": null,
         "popularity": 503032,
         "favourites": 57375,
-        "trending": 8,
+        "trending": 27,
         "genres": [
           "Adventure",
           "Drama",
@@ -894,7 +894,7 @@
         "malScoringUsers": null,
         "popularity": 17942,
         "favourites": 272,
-        "trending": 0,
+        "trending": 1,
         "genres": [
           "Adventure",
           "Comedy",
@@ -1043,9 +1043,10 @@
         "siteUrl": "https://myanimelist.net/anime/57995"
       }
     ],
+    "awards": [],
     "editorialSynopsis": {
       "summary": "Blending intimate interpersonal tension, The Apothecary Diaries Season 3 stands out within Fall 2026 as a compelling television anime series. Centered around Maomao and Jinshi, the narrative explores key motifs such as medicine, female protagonist, and politics, adapting an acclaimed light novel series for the screen.",
-      "productionBrief": "Animated by OLM with direction by Akinori Fudesaka and series composition from Norihiro Naganuma, the production spans a single-cour structure spanning 12 episodes at roughly 24 minutes each. It holds widespread critical acclaim with an 86% average rating across 238,810 tracked viewers and 23,098 community favorites.",
+      "productionBrief": "Animated by OLM with direction by Akinori Fudesaka and series composition from Norihiro Naganuma, the production spans a single-cour structure spanning 12 episodes at roughly 24 minutes each. It holds widespread critical acclaim with an 86% average rating across 238,851 tracked viewers and 23,108 community favorites.",
       "watchOrderGuide": "Watch Order Note: This installment continues directly from \"The Apothecary Diaries Season 2\". Viewers should finish the preceding entry first before proceeding onward to \"The Apothecary Diaries Season 3 Part 2\".",
       "highlights": [
         "Primary Profile: Drama · Historical · Medical",
@@ -1690,5 +1691,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "985c97ee28953fed"
+  "contentHash": "18b3c9afdbd0f263"
 }
