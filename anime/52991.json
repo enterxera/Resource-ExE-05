@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-28T15:40:22.723Z",
-  "updatedAt": "2026-11-28T15:40:22.723Z",
+  "updatedAt": "2026-11-28T18:44:59.757Z",
   "completeness": {
     "episodeCount": 28,
     "episodeStillsCount": 28,
@@ -37,10 +37,10 @@
     "malScore": 9.24,
     "malRank": 1,
     "malPopularityRank": 95,
-    "malMembers": 1549966,
-    "malScoringUsers": 956560,
-    "popularity": 1549966,
-    "favourites": 956560,
+    "malMembers": 1550032,
+    "malScoringUsers": 956600,
+    "popularity": 1550032,
+    "favourites": 956600,
     "trending": 0,
     "genres": [
       "Adventure",
@@ -310,7 +310,7 @@
         "title": "Frieren: Beyond Journey's End Mini Anime",
         "format": "ONA",
         "episodes": 24,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1045/150038l.webp"
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1045/150038l.jpg"
       },
       {
         "id": 58313,
@@ -326,7 +326,7 @@
         "title": "Frieren: Beyond Journey's End Season 2",
         "format": "TV",
         "episodes": 10,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1921/154528l.webp"
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1921/154528l.jpg"
       }
     ],
     "streamingEpisodes": [
@@ -938,16 +938,16 @@
         "malScore": 8.7,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 2045735,
+        "malMembers": 2045778,
         "malScoringUsers": null,
-        "popularity": 2045735,
+        "popularity": 2045778,
         "favourites": 0,
         "trending": 0,
         "genres": [
           "Drama"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1795/95088l.webp",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1795/95088l.jpg",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -978,9 +978,9 @@
         "malScore": 8.35,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 1023909,
+        "malMembers": 1023922,
         "malScoringUsers": null,
-        "popularity": 1023909,
+        "popularity": 1023922,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1062,9 +1062,9 @@
         "malScore": 8.58,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 627923,
+        "malMembers": 627950,
         "malScoringUsers": null,
-        "popularity": 627923,
+        "popularity": 627950,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1075,7 +1075,7 @@
           "Seinen"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1711/142478l.webp",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1711/142478l.jpg",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -1106,9 +1106,9 @@
         "malScore": 7.56,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 471801,
+        "malMembers": 471811,
         "malScoringUsers": null,
-        "popularity": 471801,
+        "popularity": 471811,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1116,7 +1116,7 @@
           "Fantasy"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1802/108501l.webp",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1802/108501l.jpg",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -1161,7 +1161,7 @@
           "Reincarnation"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1530/117776l.jpg",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1530/117776l.webp",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -1208,7 +1208,7 @@
           "Supernatural"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/2/73862l.webp",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/2/73862l.jpg",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -1239,9 +1239,9 @@
         "malScore": 8.28,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 364892,
+        "malMembers": 364899,
         "malScoringUsers": null,
-        "popularity": 364892,
+        "popularity": 364899,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1250,7 +1250,7 @@
           "Fantasy"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1763/95397l.jpg",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1763/95397l.webp",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -1281,9 +1281,9 @@
         "malScore": 8.21,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 882909,
+        "malMembers": 882916,
         "malScoringUsers": null,
-        "popularity": 882909,
+        "popularity": 882916,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1294,7 +1294,7 @@
           "Supernatural"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/5/59401l.jpg",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/5/59401l.webp",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -1325,9 +1325,9 @@
         "malScore": 8.1,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 247421,
+        "malMembers": 247438,
         "malScoringUsers": null,
-        "popularity": 247421,
+        "popularity": 247438,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1370,7 +1370,7 @@
         "malScoringUsers": null,
         "popularity": 242198,
         "favourites": 12322,
-        "trending": 11,
+        "trending": 19,
         "genres": [
           "Adventure",
           "Drama",
@@ -1412,7 +1412,7 @@
         "malScoringUsers": null,
         "popularity": 348526,
         "favourites": 28731,
-        "trending": 24,
+        "trending": 40,
         "genres": [
           "Drama",
           "Mystery"
@@ -1431,9 +1431,191 @@
         "siteUrl": "https://myanimelist.net/anime/54492"
       }
     ],
+    "awards": [
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "Best Background Art",
+        "result": "winner",
+        "detail": "Madhouse",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "Best Director",
+        "result": "winner",
+        "detail": "Keiichirō Saitō",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "Best Drama",
+        "result": "winner",
+        "detail": "Madhouse",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "Best Supporting Character",
+        "result": "winner",
+        "detail": "Fern",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "\"Must Protect at All Costs\" Character",
+        "result": "nominee",
+        "detail": null,
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "Anime of the Year",
+        "result": "nominee",
+        "detail": "Madhouse",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "Best Animation",
+        "result": "nominee",
+        "detail": "Madhouse",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "Best Anime Song",
+        "result": "nominee",
+        "detail": "\"The Brave\" by Yoasobi",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "Best Character Design",
+        "result": "nominee",
+        "detail": "Reiko Nagasawa, original designs by Tsukasa Abe",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "Best Main Character",
+        "result": "nominee",
+        "detail": null,
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "Best New Series",
+        "result": "nominee",
+        "detail": "Madhouse",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "Best Score",
+        "result": "nominee",
+        "detail": "Evan Call",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "Best Supporting Character",
+        "result": "nominee",
+        "detail": "Himmel",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "Best VA Performance (Castilian)",
+        "result": "nominee",
+        "detail": "Sandra Villa as Frieren",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "Best VA Performance (English)",
+        "result": "nominee",
+        "detail": "Mallorie Rodak as Frieren",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "Best VA Performance (French)",
+        "result": "nominee",
+        "detail": "Marie Nonnenmacher as Frieren",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "Best VA Performance (Hindi)",
+        "result": "nominee",
+        "detail": "Natasha John as Frieren",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "Best VA Performance (Italian)",
+        "result": "nominee",
+        "detail": "Martina Felli as Frieren",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "Best VA Performance (Japanese)",
+        "result": "nominee",
+        "detail": "Atsumi Tanezaki as Frieren",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 9,
+        "year": 2025,
+        "category": "Best VA Performance (Spanish)",
+        "result": "nominee",
+        "detail": "Erika Ugalde as Frieren",
+        "source": "wikipedia"
+      }
+    ],
     "editorialSynopsis": {
       "summary": "Set apart by grand-scale exploration and emotionally resonant character arcs, Frieren: Beyond Journey's End delivers a focused television anime series experience from Fall 2023. Centered around Frieren, Fern, and Stark, the narrative explores key motifs such as travel, magic, and elf, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by Madhouse with direction by Keiichirou Saitou and series composition from Tomohiro Suzuki, the production spans a two-cour structure spanning 28 episodes at roughly 25 minutes each. It holds widespread critical acclaim with a 92% average rating across 1,549,966 tracked viewers and 956,560 community favorites.",
+      "productionBrief": "Animated by Madhouse with direction by Keiichirou Saitou and series composition from Tomohiro Suzuki, the production spans a two-cour structure spanning 28 episodes at roughly 25 minutes each. It holds widespread critical acclaim with a 92% average rating across 1,550,032 tracked viewers and 956,600 community favorites.",
       "watchOrderGuide": "Watch Order Note: Frieren: Beyond Journey's End serves as the primary starting point for this storyline, leading directly into \"Frieren: Beyond Journey's End Season 2\" next.",
       "highlights": [
         "Primary Profile: Adventure · Award Winning · Drama",
@@ -1705,5 +1887,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "3f8f38f3d4ac8f5d"
+  "contentHash": "e26c16f8c85b5baa"
 }
