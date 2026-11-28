@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-28T16:42:27.388Z",
-  "updatedAt": "2026-11-28T16:42:27.388Z",
+  "updatedAt": "2026-11-28T17:15:29.854Z",
   "completeness": {
     "episodeCount": 1,
     "episodeStillsCount": 1,
@@ -37,10 +37,10 @@
     "malScore": 9.05,
     "malRank": 5,
     "malPopularityRank": 443,
-    "malMembers": 581973,
-    "malScoringUsers": 382731,
-    "popularity": 581973,
-    "favourites": 382731,
+    "malMembers": 582042,
+    "malScoringUsers": 382781,
+    "popularity": 582042,
+    "favourites": 382781,
     "trending": 0,
     "genres": [
       "Action",
@@ -50,7 +50,7 @@
       "Urban Fantasy"
     ],
     "source": "MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1763/150638l.webp",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1763/150638l.jpg",
     "heroPoster": "https://image.tmdb.org/t/p/w500/i69jR67amezdJ3sx6OOvOGn7HAR.jpg",
     "coverColor": "#e43550",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
@@ -302,7 +302,7 @@
         "title": "Chainsaw Man",
         "format": "TV",
         "episodes": 12,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1806/126216l.webp"
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1806/126216l.jpg"
       },
       {
         "id": 63143,
@@ -376,7 +376,7 @@
           "Drama"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1429/137275l.webp",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1429/137275l.jpg",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -764,7 +764,7 @@
         "malScoringUsers": null,
         "popularity": 130991,
         "favourites": 8950,
-        "trending": 2,
+        "trending": 4,
         "genres": [
           "Drama",
           "Slice of Life"
@@ -805,7 +805,7 @@
         "malScoringUsers": null,
         "popularity": 52665,
         "favourites": 1128,
-        "trending": 2,
+        "trending": 3,
         "genres": [
           "Action",
           "Comedy",
@@ -856,7 +856,7 @@
         "malScoringUsers": null,
         "popularity": 276895,
         "favourites": 9571,
-        "trending": 19,
+        "trending": 15,
         "genres": [
           "Action",
           "Drama",
@@ -875,9 +875,128 @@
         "siteUrl": "https://myanimelist.net/anime/57658"
       }
     ],
+    "awards": [
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 10,
+        "year": 2026,
+        "category": "Best Anime Song",
+        "result": "winner",
+        "detail": "\"Iris Out\" by Kenshi Yonezu",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 10,
+        "year": 2026,
+        "category": "Best VA Performance (Italian)",
+        "result": "winner",
+        "detail": "Mosè Singh as Denji",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 10,
+        "year": 2026,
+        "category": "Best Anime Song",
+        "result": "nominee",
+        "detail": "\"Jane Doe\" by Kenshi Yonezu and Hikaru Utada",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 10,
+        "year": 2026,
+        "category": "Best Score",
+        "result": "nominee",
+        "detail": "Kensuke Ushio",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 10,
+        "year": 2026,
+        "category": "Best VA Performance (Castilian)",
+        "result": "nominee",
+        "detail": "Cristina Peña as Reze",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 10,
+        "year": 2026,
+        "category": "Best VA Performance (English)",
+        "result": "nominee",
+        "detail": "Alexis Tipton as Reze",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 10,
+        "year": 2026,
+        "category": "Best VA Performance (French)",
+        "result": "nominee",
+        "detail": "Clara Soares as Reze",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 10,
+        "year": 2026,
+        "category": "Best VA Performance (German)",
+        "result": "nominee",
+        "detail": "Laurine Betz as Reze",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 10,
+        "year": 2026,
+        "category": "Best VA Performance (Hindi)",
+        "result": "nominee",
+        "detail": "Heena Malik as Reze",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 10,
+        "year": 2026,
+        "category": "Best VA Performance (Japanese)",
+        "result": "nominee",
+        "detail": "Kikunosuke Toya as Denji",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 10,
+        "year": 2026,
+        "category": "Best VA Performance (Spanish)",
+        "result": "nominee",
+        "detail": "Jessica Ángeles as Reze",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Crunchyroll Anime Awards",
+        "edition": 10,
+        "year": 2026,
+        "category": "Film of the Year",
+        "result": "nominee",
+        "detail": "MAPPA",
+        "source": "wikipedia"
+      },
+      {
+        "ceremony": "Japan Academy Film Prize",
+        "edition": null,
+        "year": 2026,
+        "category": "Excellent Animation of the Year",
+        "result": "nominee",
+        "detail": null,
+        "source": "wikipedia"
+      }
+    ],
     "editorialSynopsis": {
       "summary": "Chainsaw Man – The Movie: Reze Arc is a Summer 2025 theatrical anime feature that weaves together high-stakes kinetic battles and mythic world mechanics. Centered around Denji and Reze, the narrative explores key motifs such as monster boy, demons, and urban fantasy, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by MAPPA with direction by Tatsuya Yoshihara, the production spans a focused 100-minute theatrical runtime. It holds widespread critical acclaim with a 91% average rating across 581,973 tracked viewers and 382,731 community favorites.",
+      "productionBrief": "Animated by MAPPA with direction by Tatsuya Yoshihara, the production spans a focused 100-minute theatrical runtime. It holds widespread critical acclaim with a 91% average rating across 582,042 tracked viewers and 382,781 community favorites.",
       "watchOrderGuide": "Watch Order Note: This installment continues directly from \"Chainsaw Man\". Viewers should finish the preceding entry first before proceeding onward to \"Chainsaw Man: Assassins Arc\".",
       "highlights": [
         "Primary Profile: Action · Fantasy · Gore",
@@ -1240,5 +1359,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "04052a36c94ced9b"
+  "contentHash": "705eed9d1d31e733"
 }
