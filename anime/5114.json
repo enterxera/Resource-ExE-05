@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-28T16:41:12.103Z",
-  "updatedAt": "2026-11-28T16:41:12.103Z",
+  "updatedAt": "2026-11-28T23:47:01.164Z",
   "completeness": {
     "episodeCount": 64,
     "episodeStillsCount": 64,
@@ -37,10 +37,10 @@
     "malScore": 9.11,
     "malRank": 2,
     "malPopularityRank": 3,
-    "malMembers": 3760236,
-    "malScoringUsers": 2355838,
-    "popularity": 3760236,
-    "favourites": 2355838,
+    "malMembers": 3760325,
+    "malScoringUsers": 2355890,
+    "popularity": 3760325,
+    "favourites": 2355890,
     "trending": 0,
     "genres": [
       "Action",
@@ -311,7 +311,7 @@
         "title": "Fullmetal Alchemist: Brotherhood OVA Collection",
         "format": "SPECIAL",
         "episodes": 4,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1493/91571l.jpg"
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1493/91571l.webp"
       },
       {
         "id": 7902,
@@ -319,7 +319,7 @@
         "title": "Fullmetal Alchemist: Brotherhood 4-koma Theater",
         "format": "SPECIAL",
         "episodes": 16,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/3/76154l.webp"
+        "coverImage": "https://cdn.myanimelist.net/images/anime/3/76154l.jpg"
       },
       {
         "id": 9135,
@@ -327,7 +327,7 @@
         "title": "Fullmetal Alchemist: The Sacred Star of Milos",
         "format": "MOVIE",
         "episodes": 1,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1217/152912l.webp"
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1217/152912l.jpg"
       },
       {
         "id": 62001,
@@ -1211,9 +1211,9 @@
         "malScore": 9.03,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 3266689,
+        "malMembers": 3266791,
         "malScoringUsers": null,
-        "popularity": 3266689,
+        "popularity": 3266791,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1223,7 +1223,7 @@
           "Shounen"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1337/99013l.jpg",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1337/99013l.webp",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -1254,9 +1254,9 @@
         "malScore": 8.58,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 4459232,
+        "malMembers": 4459315,
         "malScoringUsers": null,
-        "popularity": 4459232,
+        "popularity": 4459315,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1301,9 +1301,9 @@
         "malScore": 8,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 740174,
+        "malMembers": 740179,
         "malScoringUsers": null,
-        "popularity": 740174,
+        "popularity": 740179,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1345,9 +1345,9 @@
         "malScore": 8.39,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 3536574,
+        "malMembers": 3536641,
         "malScoringUsers": null,
-        "popularity": 3536574,
+        "popularity": 3536641,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1358,7 +1358,7 @@
           "Supernatural"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1286/99889l.jpg",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1286/99889l.webp",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -1389,9 +1389,9 @@
         "malScore": 8.34,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 970109,
+        "malMembers": 970114,
         "malScoringUsers": null,
-        "popularity": 970109,
+        "popularity": 970114,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1403,7 +1403,7 @@
           "Supernatural"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/3/14547l.webp",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/3/14547l.jpg",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -1434,9 +1434,9 @@
         "malScore": 7.46,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 2078433,
+        "malMembers": 2078479,
         "malScoringUsers": null,
-        "popularity": 2078433,
+        "popularity": 2078479,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1478,9 +1478,9 @@
         "malScore": 8.71,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 2528649,
+        "malMembers": 2528698,
         "malScoringUsers": null,
-        "popularity": 2528649,
+        "popularity": 2528698,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1524,9 +1524,9 @@
         "malScore": 7.49,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 2311005,
+        "malMembers": 2311080,
         "malScoringUsers": null,
-        "popularity": 2311005,
+        "popularity": 2311080,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1567,9 +1567,9 @@
         "malScore": 8.29,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 2807582,
+        "malMembers": 2807627,
         "malScoringUsers": null,
-        "popularity": 2807582,
+        "popularity": 2807627,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1611,9 +1611,9 @@
         "malScore": 8.26,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 2005452,
+        "malMembers": 2005482,
         "malScoringUsers": null,
-        "popularity": 2005452,
+        "popularity": 2005482,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1657,7 +1657,7 @@
         "malScoringUsers": null,
         "popularity": 626914,
         "favourites": 29924,
-        "trending": 12,
+        "trending": 10,
         "genres": [
           "Action",
           "Drama",
@@ -1700,7 +1700,7 @@
         "malScoringUsers": null,
         "popularity": 403980,
         "favourites": 15885,
-        "trending": 12,
+        "trending": 15,
         "genres": [
           "Action",
           "Adventure",
@@ -1721,9 +1721,10 @@
         "siteUrl": "https://myanimelist.net/anime/3588"
       }
     ],
+    "awards": [],
     "editorialSynopsis": {
       "summary": "Set apart by relentless kinetic momentum and expansive frontier world-building, Fullmetal Alchemist: Brotherhood delivers a focused television anime series experience from Spring 2009. Centered around Edward Elric and Alphonse Elric, the narrative explores key motifs such as alchemy, military, and war, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by Bones with direction by Yasuhiro Irie and series composition from Hiroshi Oonogi, the production spans a 64-episode structure spanning 64 episodes at roughly 24 minutes each. It holds widespread critical acclaim with a 91% average rating across 3,760,236 tracked viewers and 2,355,838 community favorites.",
+      "productionBrief": "Animated by Bones with direction by Yasuhiro Irie and series composition from Hiroshi Oonogi, the production spans a 64-episode structure spanning 64 episodes at roughly 24 minutes each. It holds widespread critical acclaim with a 91% average rating across 3,760,325 tracked viewers and 2,355,890 community favorites.",
       "watchOrderGuide": "Watch Order Note: Enjoy Fullmetal Alchemist: Brotherhood as the main entry first, with \"Fullmetal Alchemist: Brotherhood OVA Collection\" available afterward as optional companion material.",
       "highlights": [
         "Primary Profile: Action · Adventure · Drama",
@@ -2227,5 +2228,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "b16a85e4ea7ed1ac"
+  "contentHash": "505c8c1cf33289ce"
 }
