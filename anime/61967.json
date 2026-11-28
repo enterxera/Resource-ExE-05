@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": true,
   "createdAt": "2026-11-28T15:37:39.821Z",
-  "updatedAt": "2026-11-28T15:37:39.821Z",
+  "updatedAt": "2026-11-28T16:40:38.040Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 9,
@@ -37,10 +37,10 @@
     "malScore": 8.89,
     "malRank": 26,
     "malPopularityRank": 1533,
-    "malMembers": 185765,
-    "malScoringUsers": 24927,
-    "popularity": 185765,
-    "favourites": 24927,
+    "malMembers": 185795,
+    "malScoringUsers": 24942,
+    "popularity": 185795,
+    "favourites": 24942,
     "trending": 0,
     "genres": [
       "Action",
@@ -59,7 +59,7 @@
     "nextAiringEpisode": {
       "airingAt": 1796479200,
       "episode": 10,
-      "timeUntilAiring": 598942
+      "timeUntilAiring": 595164
     },
     "siteUrl": "https://myanimelist.net/anime/61967",
     "tags": [
@@ -528,7 +528,7 @@
         "malScoringUsers": null,
         "popularity": 744996,
         "favourites": 42473,
-        "trending": 37,
+        "trending": 27,
         "genres": [
           "Action",
           "Adventure",
@@ -573,7 +573,7 @@
         "malScoringUsers": null,
         "popularity": 126734,
         "favourites": 4246,
-        "trending": 5,
+        "trending": 6,
         "genres": [
           "Action",
           "Adventure",
@@ -617,7 +617,7 @@
         "malScoringUsers": null,
         "popularity": 540522,
         "favourites": 33506,
-        "trending": 80,
+        "trending": 63,
         "genres": [
           "Action",
           "Adventure",
@@ -659,7 +659,7 @@
         "malScoringUsers": null,
         "popularity": 300801,
         "favourites": 7524,
-        "trending": 12,
+        "trending": 9,
         "genres": [
           "Action",
           "Comedy",
@@ -701,7 +701,7 @@
         "malScoringUsers": null,
         "popularity": 388611,
         "favourites": 14509,
-        "trending": 11,
+        "trending": 18,
         "genres": [
           "Action",
           "Adventure",
@@ -745,7 +745,7 @@
         "malScoringUsers": null,
         "popularity": 496113,
         "favourites": 13052,
-        "trending": 14,
+        "trending": 8,
         "genres": [
           "Action",
           "Drama",
@@ -788,7 +788,7 @@
         "malScoringUsers": null,
         "popularity": 190030,
         "favourites": 3744,
-        "trending": 3,
+        "trending": 8,
         "genres": [
           "Action",
           "Comedy",
@@ -830,7 +830,7 @@
         "malScoringUsers": null,
         "popularity": 216798,
         "favourites": 12264,
-        "trending": 3,
+        "trending": 5,
         "genres": [
           "Action",
           "Adventure",
@@ -872,7 +872,7 @@
         "malScoringUsers": null,
         "popularity": 185514,
         "favourites": 5897,
-        "trending": 7,
+        "trending": 6,
         "genres": [
           "Action",
           "Comedy",
@@ -916,7 +916,7 @@
         "malScoringUsers": null,
         "popularity": 189230,
         "favourites": 4674,
-        "trending": 2,
+        "trending": 5,
         "genres": [
           "Action",
           "Adventure",
@@ -959,7 +959,7 @@
         "malScoringUsers": null,
         "popularity": 773789,
         "favourites": 111295,
-        "trending": 169,
+        "trending": 198,
         "genres": [
           "Action",
           "Adventure",
@@ -979,7 +979,7 @@
         "nextAiringEpisode": {
           "airingAt": 1798985760,
           "episode": 1181,
-          "timeUntilAiring": 3105502
+          "timeUntilAiring": 3101724
         },
         "siteUrl": "https://myanimelist.net/anime/21"
       },
@@ -1031,7 +1031,7 @@
     ],
     "editorialSynopsis": {
       "summary": "Set apart by relentless kinetic momentum and arcane lore across richly imagined realms, Black Clover Season 2 delivers a focused television anime series experience from Fall 2026. Centered around Noelle Silva, Yuno, and Asta, the narrative explores key motifs such as magic, male protagonist, and shounen, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by Studio Pierrot with direction by Ayataka Tanemura, series composition from Keiichirou Oochi, and an original score composed by Minako Seki, the production spans an ongoing serialized format averaging 24 minutes per installment. It holds widespread critical acclaim with an 89% average rating across 185,765 tracked viewers and 24,927 community favorites.",
+      "productionBrief": "Animated by Studio Pierrot with direction by Ayataka Tanemura, series composition from Keiichirou Oochi, and an original score composed by Minako Seki, the production spans an ongoing serialized format averaging 24 minutes per installment. It holds widespread critical acclaim with an 89% average rating across 185,795 tracked viewers and 24,942 community favorites.",
       "watchOrderGuide": "Watch Order Note: Catch up with \"Black Clover\" prior to starting Black Clover Season 2 so returning character arcs and world events carry full weight.",
       "highlights": [
         "Primary Profile: Action · Fantasy · Shounen",
@@ -1529,5 +1529,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "45875174c1438e4e"
+  "contentHash": "9680ad0ac9e3b8cb"
 }
