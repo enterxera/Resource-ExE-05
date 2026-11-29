@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "malId": 57612,
+  "anilistId": 172192,
+  "status": "RELEASING",
+  "isComplete": true,
+  "createdAt": "2026-11-29T04:45:53.006Z",
+  "updatedAt": "2026-11-29T04:45:53.006Z",
+  "completeness": {
+    "episodeCount": 12,
+    "episodeStillsCount": 8,
+    "episodeOverviewsCount": 8,
+    "providersCount": 2,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": true,
+    "watchOrderStepsCount": 2,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 57612,
+    "idMal": 57612,
+    "anilistId": 172192,
+    "title": "A Returner's Magic Should Be Special Season 2",
+    "romajiTitle": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+    "nativeTitle": "帰還者の魔法は特別です 2期",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/ah6wYzvs50YeR5PpMUjWKCknako.png",
+    "format": "TV",
+    "status": "RELEASING",
+    "description": "Second season of Kikansha no Mahou wa Tokubetsu desu.",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 12,
+    "duration": 24,
+    "averageScore": 70,
+    "meanScore": 70,
+    "malScore": 6.95,
+    "malRank": 5196,
+    "malPopularityRank": 3235,
+    "malMembers": 64381,
+    "malScoringUsers": 4169,
+    "popularity": 64381,
+    "favourites": 4169,
+    "trending": 0,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "School",
+      "Time Travel"
+    ],
+    "source": "WEB_MANGA",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1740/160052l.webp",
+    "heroPoster": "https://cdn.myanimelist.net/images/anime/1740/160052l.webp",
+    "coverColor": "#f19328",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg 780w, https://image.tmdb.org/t/p/w1280/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg 1280w",
+    "studios": [
+      "Arvo Animation"
+    ],
+    "nextAiringEpisode": {
+      "airingAt": 1796226300,
+      "episode": 9,
+      "timeUntilAiring": 298752
+    },
+    "siteUrl": "https://myanimelist.net/anime/57612",
+    "tags": [
+      {
+        "name": "Male Protagonist",
+        "rank": 20
+      },
+      {
+        "name": "Magic",
+        "rank": 20
+      },
+      {
+        "name": "CGI",
+        "rank": 20
+      }
+    ],
+    "trailer": {
+      "id": "YBWOrQCB9r0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/YBWOrQCB9r0/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 100912,
+        "role": "Original Story",
+        "name": "Usonan",
+        "nativeName": "유소난"
+      },
+      {
+        "id": 129310,
+        "role": "Original Character Design",
+        "name": "Wookjakga",
+        "nativeName": "욱작가"
+      },
+      {
+        "id": 239620,
+        "role": "Director",
+        "name": "Taishi Kawaguchi",
+        "nativeName": "川口太詩"
+      },
+      {
+        "id": 106606,
+        "role": "Series Composition",
+        "name": "Takamitsu Kouno",
+        "nativeName": "鴻野貴光"
+      },
+      {
+        "id": 104676,
+        "role": "Character Design",
+        "name": "Hiromi Katou",
+        "nativeName": "加藤裕美"
+      },
+      {
+        "id": 276031,
+        "role": "Prop Design",
+        "name": "Shoutarou Hashiguchi",
+        "nativeName": "橋口翔太郎"
+      },
+      {
+        "id": 157586,
+        "role": "Art Director",
+        "name": "Daisuke Negishi",
+        "nativeName": "根岸大輔"
+      },
+      {
+        "id": 226861,
+        "role": "Art Design",
+        "name": "Tetsuo Imaizumi",
+        "nativeName": "今泉徹夫"
+      },
+      {
+        "id": 269292,
+        "role": "Art Design",
+        "name": "Satoshi Fujimoto",
+        "nativeName": "藤本智"
+      },
+      {
+        "id": 283986,
+        "role": "Art Design",
+        "name": "Taiga Saitou",
+        "nativeName": "齋藤太河"
+      },
+      {
+        "id": 285114,
+        "role": "Art Design",
+        "name": "Gaku Mukai",
+        "nativeName": "向井岳"
+      },
+      {
+        "id": 136435,
+        "role": "Color Design",
+        "name": "Aiko Matsuyama",
+        "nativeName": "松山愛子"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 141151,
+        "characterName": "Desir Herrman",
+        "characterNative": "데지르 아르망",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b141151-flvE2X91gtFN.png",
+        "role": "MAIN",
+        "voiceActorName": "Takuma Terashima",
+        "voiceActorNative": "寺島拓篤",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95494-HetCpJKbDy1B.png"
+      },
+      {
+        "characterId": 141152,
+        "characterName": "Romantica Eru",
+        "characterNative": "로맨티카 에루",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b141152-49gUbSBkFK4H.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Sayumi Suzushiro",
+        "voiceActorNative": "鈴代紗弓",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n126963-GnhNcLWFeKmy.png"
+      },
+      {
+        "characterId": 141153,
+        "characterName": "Pram Schneider",
+        "characterNative": "프람 슈나이저",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b141153-guaQhmP2ovAS.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Natsumi Fujiwara",
+        "voiceActorNative": "藤原夏海",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119740-EEZ5DErQhOht.png"
+      },
+      {
+        "characterId": 141154,
+        "characterName": "Azest Kingscrown",
+        "characterNative": "아제스 트킹스크라운",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b141154-EZh6Auf1rv50.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Asami Seto",
+        "voiceActorNative": "瀬戸麻沙美",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n106787-ojpoY7XEGYgc.jpg"
+      },
+      {
+        "characterId": 172080,
+        "characterName": "Zod Exarion",
+        "characterNative": "조드 엑사리온",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b172080-4bj2zD1C8JLl.png",
+        "role": "SUPPORTING",
+        "voiceActorName": null,
+        "voiceActorNative": null,
+        "voiceActorImage": null
+      }
+    ],
+    "relations": [
+      {
+        "id": 54852,
+        "relationType": "PREQUEL",
+        "title": "A Returner's Magic Should Be Special",
+        "format": "TV",
+        "episodes": 12,
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1222/145668l.jpg"
+      }
+    ],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - Into the Shadow",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eUVjpJOjKIzof4v2jpAjVWKHpiS.jpg",
+        "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
+        "site": "Crunchyroll",
+        "overview": "Desir and the others counterattack Esteban in the Shadow World's Evernatten to correct mistakes in history.",
+        "runtime": 24,
+        "airingAt": 1791417600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - Judgment",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qlsynqFZga28Wis2q3sT2hkwUxC.jpg",
+        "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
+        "site": "Crunchyroll",
+        "overview": "Having solved the conflict with Esteban, Desir and the others now must solve the refugee crisis.",
+        "runtime": 24,
+        "airingAt": 1792022400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - Yellow Ocean",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wXFuA7q9sgiQhFlkI2FFgSeuEnW.jpg",
+        "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
+        "site": "Crunchyroll",
+        "overview": "Desir and his party visit Prillecha Kingdom to do special training for the Yellow Ocean Championship.",
+        "runtime": 24,
+        "airingAt": 1792627200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - Beginning",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dOVcn2eDLCWChHGqnOspJwaTJ9E.jpg",
+        "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
+        "site": "Crunchyroll",
+        "overview": "While Romantica, Pram, and Azest advance in the championship, a man in a crow mask attacks the castle.",
+        "runtime": 24,
+        "airingAt": 1793232000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 5 - Error",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rhYfALuA75fidn4iOGgDw2lvYQm.jpg",
+        "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
+        "site": "Crunchyroll",
+        "overview": "Desir and his team confront Batour, Talka, and Sharina, who seem to work under the Crow Mask.",
+        "runtime": 24,
+        "airingAt": 1793836800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 6 - Arch Wizard",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y2CiwnwGoHAIBkIsL2ff7sPT9Zy.jpg",
+        "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
+        "site": "Crunchyroll",
+        "overview": "Dadeinuf appears out of nowhere, and the Crow Mask attacks Desir and the others.",
+        "runtime": 24,
+        "airingAt": 1794441600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 7 - Awakening",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qSbxGylXkQUKYQRrc8ld27e05GZ.jpg",
+        "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
+        "site": "Crunchyroll",
+        "overview": "Desir faces the Crow Mask, and Zod clashes against Dadeinuf. Then, a bigger threat appears in front of Desir.",
+        "runtime": 24,
+        "airingAt": 1795046400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 8 - Words of Destruction",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/Ag8VcLB08VYvOqm9vsCHnWglXjU.jpg",
+        "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
+        "site": "Crunchyroll",
+        "overview": "Desir activates Draconian magic to face Dadeinuf, striking a blow that can cost him his life.",
+        "runtime": 24,
+        "airingAt": 1795651200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 9 - New Hope",
+        "thumbnail": null,
+        "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
+        "site": "Crunchyroll",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": 1796256000,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 10 - Episode 10",
+        "thumbnail": null,
+        "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
+        "site": "Crunchyroll",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": 1796860800,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 11 - Episode 11",
+        "thumbnail": null,
+        "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
+        "site": "Crunchyroll",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": 1797465600,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 12 - Episode 12",
+        "thumbnail": null,
+        "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
+        "site": "Crunchyroll",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": 1798070400,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "133283-Crunchyroll",
+        "site": "Crunchyroll",
+        "displayName": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#F88B24",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      },
+      {
+        "id": "170586-Bilibili TV",
+        "site": "Bilibili TV",
+        "displayName": "Bilibili",
+        "url": "https://www.bilibili.tv/en/media/2432495",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#00A1D6",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/119-NCwGvCjFADGQ.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": {
+      "openings": [],
+      "endings": []
+    },
+    "sourceMaterial": {
+      "source": "WEB_MANGA",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": [],
+    "editorialSynopsis": {
+      "summary": "A Returner's Magic Should Be Special Season 2 is a Fall 2026 television anime series that weaves together high-stakes kinetic battles and mythic world mechanics. Centered around Desir Herrman, the narrative explores key motifs such as action and fantasy, adapting web manga material for the screen.",
+      "productionBrief": "Animated by Arvo Animation with direction by Taishi Kawaguchi and series composition from Takamitsu Kouno, the production spans a single-cour structure spanning 12 episodes at roughly 24 minutes each. It holds steady genre following with a 70% average rating across 64,381 tracked viewers and 4,169 community favorites.",
+      "watchOrderGuide": "Watch Order Note: Catch up with \"A Returner's Magic Should Be Special\" prior to starting A Returner's Magic Should Be Special Season 2 so returning character arcs and world events carry full weight.",
+      "highlights": [
+        "Primary Profile: Action · Fantasy · School",
+        "Animation Studio: Arvo Animation",
+        "Key Focus Cast: Desir Herrman",
+        "Series Continuity: Direct sequel / continuation of A Returner's Magic Should Be Special"
+      ],
+      "generatedBy": "EnterXEra Editorial Engine"
+    }
+  },
+  "watchOrder": {
+    "animeId": 57612,
+    "anchorMalId": 57612,
+    "anchorAnilistId": 172192,
+    "franchiseTitle": "A Returner's Magic Should Be Special",
+    "isStandalone": false,
+    "ordersDiffer": false,
+    "defaultOrder": "release",
+    "attachedViaParentTitle": null,
+    "releaseOrder": [
+      {
+        "id": 54852,
+        "anilistId": 163142,
+        "malId": 54852,
+        "stepNumber": 1,
+        "parallelLabel": null,
+        "title": "A Returner's Magic Should Be Special",
+        "romajiTitle": "Kikansha no Mahou wa Tokubetsu desu",
+        "format": "TV",
+        "status": "FINISHED",
+        "episodes": 12,
+        "duration": 24,
+        "season": "FALL",
+        "seasonYear": 2023,
+        "startYear": 2023,
+        "startMonth": 10,
+        "startDay": 8,
+        "averageScore": 69,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx163142-RjFeJrTnDA2B.png",
+        "siteUrl": "https://myanimelist.net/anime/54852",
+        "isCurrent": false,
+        "isUpcoming": false,
+        "relationToCurrent": "Start Here"
+      },
+      {
+        "id": 57612,
+        "anilistId": 172192,
+        "malId": 57612,
+        "stepNumber": 2,
+        "parallelLabel": null,
+        "title": "A Returner's Magic Should be Special Season 2",
+        "romajiTitle": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": null,
+        "duration": null,
+        "season": "FALL",
+        "seasonYear": 2026,
+        "startYear": 2026,
+        "startMonth": 10,
+        "startDay": 8,
+        "averageScore": 70,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172192-W7P5xEUaxF3y.jpg",
+        "siteUrl": "https://myanimelist.net/anime/57612",
+        "isCurrent": true,
+        "isUpcoming": false,
+        "relationToCurrent": "Current Entry"
+      }
+    ],
+    "chronologicalOrder": [
+      {
+        "id": 54852,
+        "anilistId": 163142,
+        "malId": 54852,
+        "stepNumber": 1,
+        "parallelLabel": null,
+        "title": "A Returner's Magic Should Be Special",
+        "romajiTitle": "Kikansha no Mahou wa Tokubetsu desu",
+        "format": "TV",
+        "status": "FINISHED",
+        "episodes": 12,
+        "duration": 24,
+        "season": "FALL",
+        "seasonYear": 2023,
+        "startYear": 2023,
+        "startMonth": 10,
+        "startDay": 8,
+        "averageScore": 69,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx163142-RjFeJrTnDA2B.png",
+        "siteUrl": "https://myanimelist.net/anime/54852",
+        "isCurrent": false,
+        "isUpcoming": false,
+        "relationToCurrent": "Start Here"
+      },
+      {
+        "id": 57612,
+        "anilistId": 172192,
+        "malId": 57612,
+        "stepNumber": 2,
+        "parallelLabel": null,
+        "title": "A Returner's Magic Should be Special Season 2",
+        "romajiTitle": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": null,
+        "duration": null,
+        "season": "FALL",
+        "seasonYear": 2026,
+        "startYear": 2026,
+        "startMonth": 10,
+        "startDay": 8,
+        "averageScore": 70,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172192-W7P5xEUaxF3y.jpg",
+        "siteUrl": "https://myanimelist.net/anime/57612",
+        "isCurrent": true,
+        "isUpcoming": false,
+        "relationToCurrent": "Current Entry"
+      }
+    ],
+    "movies": [],
+    "ovas": [],
+    "onas": [],
+    "specials": [],
+    "sideStories": [],
+    "alternatives": [],
+    "summaries": [],
+    "companions": []
+  },
+  "seasonEpisodes": {},
+  "contentHash": "ed3a35ac421db2fd"
+}
