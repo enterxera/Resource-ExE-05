@@ -1,0 +1,740 @@
+{
+  "schemaVersion": 1,
+  "characterId": 127212,
+  "malCharacterId": 163847,
+  "isComplete": true,
+  "createdAt": "2026-11-29T13:10:23.465Z",
+  "updatedAt": "2026-11-29T13:10:23.465Z",
+  "completeness": {
+    "hasDescription": true,
+    "descriptionLength": 678,
+    "hasImage": true,
+    "appearancesCount": 11,
+    "voiceActorsCount": 11,
+    "hasLore": true,
+    "abilitiesCount": 0,
+    "hasQid": true
+  },
+  "detail": {
+    "id": 127212,
+    "name": "Yuuji Itadori",
+    "nativeName": "虎杖悠仁",
+    "alternativeNames": [
+      "Sukuna's Vessel",
+      "The Tiger of West Junior High"
+    ],
+    "spoilerAliases": [],
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127212-FVm2tD0erQ5B.png",
+    "imageMedium": "https://s4.anilist.co/file/anilistcdn/character/medium/b127212-FVm2tD0erQ5B.png",
+    "description": "**Species:** Human\n**Occupation:** Sorcerer, Student, Vessel\n**Affiliation:** Jujutsu High\n\nYuuji is a fair person who cares greatly for not only his comrades but anyone he views as people with their own wills, despite how deep or shallow his connection to them is. He cares greatly for the \"value of a life\" and to this end, he will ensure that others receive a \"proper death.\" He is easy to anger in the face of pure cruelty and unfair judgment of other people.\nHe doesn't have the born talent required to use cursed techniques, but he has incredible athletic abilities and he is considered very strong for his age, as shown by when he easily beat a coach in Steel Ball Throw.",
+    "gender": "Male",
+    "age": "15",
+    "bloodType": null,
+    "dateOfBirth": {
+      "year": 2003,
+      "month": 3,
+      "day": 20
+    },
+    "favourites": 21201,
+    "siteUrl": "https://anilist.co/character/127212",
+    "animeAppearances": [
+      {
+        "id": 40748,
+        "anilistId": 113415,
+        "malId": 40748,
+        "type": "ANIME",
+        "title": "JUJUTSU KAISEN",
+        "romajiTitle": "Jujutsu Kaisen",
+        "nativeTitle": "呪術廻戦",
+        "format": "TV",
+        "status": "FINISHED",
+        "seasonYear": 2020,
+        "averageScore": 84,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx113415-LHBAeoZDIsnF.jpg",
+        "coverColor": "#e45d5d",
+        "characterRole": "MAIN",
+        "popularity": 1001945,
+        "siteUrl": "https://anilist.co/anime/113415",
+        "voiceActors": [
+          {
+            "id": 119319,
+            "name": "Junya Enoki",
+            "nativeName": "榎木淳弥",
+            "language": "Japanese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n119319-yIrrUOUaJuSm.png",
+            "siteUrl": "https://anilist.co/staff/119319"
+          },
+          {
+            "id": 195227,
+            "name": "Adam McArthur",
+            "nativeName": null,
+            "language": "English",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n195227-4a2bY1TzFIMQ.jpg",
+            "siteUrl": "https://anilist.co/staff/195227"
+          },
+          {
+            "id": 167062,
+            "name": "Dario Sansalone",
+            "nativeName": null,
+            "language": "Italian",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n167062-Nc7ROaLH8ViQ.jpg",
+            "siteUrl": "https://anilist.co/staff/167062"
+          },
+          {
+            "id": 100486,
+            "name": "Enzo Fortuny",
+            "nativeName": "Enzo Favio Fortuny Romero",
+            "language": "Spanish",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n100486-0Sv0euaLpbyh.jpg",
+            "siteUrl": "https://anilist.co/staff/100486"
+          },
+          {
+            "id": 182623,
+            "name": "Yuri Tupper",
+            "nativeName": null,
+            "language": "Portuguese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n182623-AjbRAWC6O9fS.jpg",
+            "siteUrl": "https://anilist.co/staff/182623"
+          },
+          {
+            "id": 163980,
+            "name": "Hervé Grull",
+            "nativeName": null,
+            "language": "French",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n163980-ekmHy5Zxtjhu.jpg",
+            "siteUrl": "https://anilist.co/staff/163980"
+          },
+          {
+            "id": 153913,
+            "name": "Jan Rohrbach",
+            "nativeName": null,
+            "language": "German",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n153913-3786wuRry9QN.jpg",
+            "siteUrl": "https://anilist.co/staff/153913"
+          },
+          {
+            "id": 376278,
+            "name": "Fauzan Achmad",
+            "nativeName": null,
+            "language": "Indonesian",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n376278-KsQn8byPCkN7.png",
+            "siteUrl": "https://anilist.co/staff/376278"
+          },
+          {
+            "id": 336435,
+            "name": "Vidit Kumar",
+            "nativeName": null,
+            "language": "Hindi",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg",
+            "siteUrl": "https://anilist.co/staff/336435"
+          }
+        ]
+      },
+      {
+        "id": 51009,
+        "anilistId": 145064,
+        "malId": 51009,
+        "type": "ANIME",
+        "title": "JUJUTSU KAISEN Season 2",
+        "romajiTitle": "Jujutsu Kaisen 2nd Season",
+        "nativeTitle": "呪術廻戦 第2期",
+        "format": "TV",
+        "status": "FINISHED",
+        "seasonYear": 2023,
+        "averageScore": 86,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx145064-hSNRJM03pvv1.jpg",
+        "coverColor": "#a178d6",
+        "characterRole": "MAIN",
+        "popularity": 511045,
+        "siteUrl": "https://anilist.co/anime/145064",
+        "voiceActors": [
+          {
+            "id": 119319,
+            "name": "Junya Enoki",
+            "nativeName": "榎木淳弥",
+            "language": "Japanese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n119319-yIrrUOUaJuSm.png",
+            "siteUrl": "https://anilist.co/staff/119319"
+          },
+          {
+            "id": 195227,
+            "name": "Adam McArthur",
+            "nativeName": null,
+            "language": "English",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n195227-4a2bY1TzFIMQ.jpg",
+            "siteUrl": "https://anilist.co/staff/195227"
+          },
+          {
+            "id": 167062,
+            "name": "Dario Sansalone",
+            "nativeName": null,
+            "language": "Italian",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n167062-Nc7ROaLH8ViQ.jpg",
+            "siteUrl": "https://anilist.co/staff/167062"
+          },
+          {
+            "id": 100486,
+            "name": "Enzo Fortuny",
+            "nativeName": "Enzo Favio Fortuny Romero",
+            "language": "Spanish",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n100486-0Sv0euaLpbyh.jpg",
+            "siteUrl": "https://anilist.co/staff/100486"
+          },
+          {
+            "id": 182623,
+            "name": "Yuri Tupper",
+            "nativeName": null,
+            "language": "Portuguese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n182623-AjbRAWC6O9fS.jpg",
+            "siteUrl": "https://anilist.co/staff/182623"
+          },
+          {
+            "id": 153913,
+            "name": "Jan Rohrbach",
+            "nativeName": null,
+            "language": "German",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n153913-3786wuRry9QN.jpg",
+            "siteUrl": "https://anilist.co/staff/153913"
+          },
+          {
+            "id": 331802,
+            "name": "Kittipong Supanart",
+            "nativeName": "กิตติพงศ์ ศุภนารถ",
+            "language": "Thai",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n331802-DkQFgGxieq5X.png",
+            "siteUrl": "https://anilist.co/staff/331802"
+          }
+        ]
+      },
+      {
+        "id": 57658,
+        "anilistId": 172463,
+        "malId": 57658,
+        "type": "ANIME",
+        "title": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
+        "romajiTitle": "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+        "nativeTitle": "呪術廻戦 死滅回游 前編",
+        "format": "TV",
+        "status": "FINISHED",
+        "seasonYear": 2026,
+        "averageScore": 86,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172463-LnXqHzt74SJL.jpg",
+        "coverColor": "#78aee4",
+        "characterRole": "MAIN",
+        "popularity": 277134,
+        "siteUrl": "https://anilist.co/anime/172463",
+        "voiceActors": [
+          {
+            "id": 119319,
+            "name": "Junya Enoki",
+            "nativeName": "榎木淳弥",
+            "language": "Japanese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n119319-yIrrUOUaJuSm.png",
+            "siteUrl": "https://anilist.co/staff/119319"
+          },
+          {
+            "id": 195227,
+            "name": "Adam McArthur",
+            "nativeName": null,
+            "language": "English",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n195227-4a2bY1TzFIMQ.jpg",
+            "siteUrl": "https://anilist.co/staff/195227"
+          },
+          {
+            "id": 167062,
+            "name": "Dario Sansalone",
+            "nativeName": null,
+            "language": "Italian",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n167062-Nc7ROaLH8ViQ.jpg",
+            "siteUrl": "https://anilist.co/staff/167062"
+          },
+          {
+            "id": 100486,
+            "name": "Enzo Fortuny",
+            "nativeName": "Enzo Favio Fortuny Romero",
+            "language": "Spanish",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n100486-0Sv0euaLpbyh.jpg",
+            "siteUrl": "https://anilist.co/staff/100486"
+          },
+          {
+            "id": 182623,
+            "name": "Yuri Tupper",
+            "nativeName": null,
+            "language": "Portuguese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n182623-AjbRAWC6O9fS.jpg",
+            "siteUrl": "https://anilist.co/staff/182623"
+          },
+          {
+            "id": 331943,
+            "name": "Alif Prasetya",
+            "nativeName": null,
+            "language": "Indonesian",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n331943-I7HsgbtyEcZS.jpg",
+            "siteUrl": "https://anilist.co/staff/331943"
+          }
+        ]
+      },
+      {
+        "id": 63824,
+        "anilistId": 209895,
+        "malId": 63824,
+        "type": "ANIME",
+        "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen",
+        "romajiTitle": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen",
+        "nativeTitle": "呪術廻戦 死滅回游 後編",
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "seasonYear": null,
+        "averageScore": null,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209895-vTRv4YqkdAbX.jpg",
+        "coverColor": null,
+        "characterRole": "MAIN",
+        "popularity": 28557,
+        "siteUrl": "https://anilist.co/anime/209895",
+        "voiceActors": [
+          {
+            "id": 119319,
+            "name": "Junya Enoki",
+            "nativeName": "榎木淳弥",
+            "language": "Japanese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n119319-yIrrUOUaJuSm.png",
+            "siteUrl": "https://anilist.co/staff/119319"
+          }
+        ]
+      },
+      {
+        "id": 62392,
+        "anilistId": 204066,
+        "malId": 62392,
+        "type": "ANIME",
+        "title": "JUJUTSU KAISEN: Execution -Shibuya Incident x The Culling Game Begins-",
+        "romajiTitle": "Jujutsu Kaisen: Shibuya Jihen Tokubetsu Henshuu-ban × Shimetsu Kaiyuu Senkou Jouei",
+        "nativeTitle": "呪術廻戦『渋谷事変 特別編集版』×『死滅回游 先行上映』",
+        "format": "MOVIE",
+        "status": "FINISHED",
+        "seasonYear": 2025,
+        "averageScore": 77,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204066-Gb5k7j6Cpbng.jpg",
+        "coverColor": "#e49335",
+        "characterRole": "MAIN",
+        "popularity": 23353,
+        "siteUrl": "https://anilist.co/anime/204066",
+        "voiceActors": [
+          {
+            "id": 119319,
+            "name": "Junya Enoki",
+            "nativeName": "榎木淳弥",
+            "language": "Japanese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n119319-yIrrUOUaJuSm.png",
+            "siteUrl": "https://anilist.co/staff/119319"
+          },
+          {
+            "id": 195227,
+            "name": "Adam McArthur",
+            "nativeName": null,
+            "language": "English",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n195227-4a2bY1TzFIMQ.jpg",
+            "siteUrl": "https://anilist.co/staff/195227"
+          }
+        ]
+      },
+      {
+        "id": 64080,
+        "anilistId": 211607,
+        "malId": 64080,
+        "type": "ANIME",
+        "title": "Jujutsu Kaisen Modulo PV",
+        "romajiTitle": "Jujutsu Kaisen Modulo PV",
+        "nativeTitle": "呪術廻戦≡ PV",
+        "format": "SPECIAL",
+        "status": "FINISHED",
+        "seasonYear": null,
+        "averageScore": 79,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211607-GYqNsXoE70Fy.png",
+        "coverColor": null,
+        "characterRole": "SUPPORTING",
+        "popularity": 3861,
+        "siteUrl": "https://anilist.co/anime/211607",
+        "voiceActors": [
+          {
+            "id": 119319,
+            "name": "Junya Enoki",
+            "nativeName": "榎木淳弥",
+            "language": "Japanese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n119319-yIrrUOUaJuSm.png",
+            "siteUrl": "https://anilist.co/staff/119319"
+          }
+        ]
+      },
+      {
+        "id": 59654,
+        "anilistId": 192809,
+        "malId": 59654,
+        "type": "ANIME",
+        "title": "JUJUTSU KAISEN: Hidden Inventory / Premature Death – The Movie",
+        "romajiTitle": "Jujutsu Kaisen: Kaigyoku・Gyokusetsu",
+        "nativeTitle": "呪術廻戦 懐玉・玉折",
+        "format": "MOVIE",
+        "status": "FINISHED",
+        "seasonYear": 2025,
+        "averageScore": 84,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx192809-wRlqABGsx2Qs.jpg",
+        "coverColor": "#43a1f1",
+        "characterRole": "BACKGROUND",
+        "popularity": 32558,
+        "siteUrl": "https://anilist.co/anime/192809",
+        "voiceActors": [
+          {
+            "id": 119319,
+            "name": "Junya Enoki",
+            "nativeName": "榎木淳弥",
+            "language": "Japanese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n119319-yIrrUOUaJuSm.png",
+            "siteUrl": "https://anilist.co/staff/119319"
+          }
+        ]
+      }
+    ],
+    "mangaAppearances": [
+      {
+        "id": 113138,
+        "anilistId": 101517,
+        "malId": 113138,
+        "type": "MANGA",
+        "title": "Jujutsu Kaisen",
+        "romajiTitle": "Jujutsu Kaisen",
+        "nativeTitle": "呪術廻戦",
+        "format": "MANGA",
+        "status": "FINISHED",
+        "seasonYear": null,
+        "averageScore": 80,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx101517-H3TdM3g5ZUe9.jpg",
+        "coverColor": "#e4a15d",
+        "characterRole": "MAIN",
+        "popularity": 257964,
+        "siteUrl": "https://anilist.co/manga/101517",
+        "voiceActors": []
+      },
+      {
+        "id": 133047,
+        "anilistId": 117042,
+        "malId": 133047,
+        "type": "MANGA",
+        "title": "Jujutsu Kaisen: Summer of Ashes, Autumn of Dust",
+        "romajiTitle": "Jujutsu Kaisen: Iku Natsu to Kaeru Aki",
+        "nativeTitle": "呪術廻戦  逝く夏と還る秋",
+        "format": "NOVEL",
+        "status": "FINISHED",
+        "seasonYear": null,
+        "averageScore": 73,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx117042-tt5usueAlKQ0.jpg",
+        "coverColor": "#f1e435",
+        "characterRole": "MAIN",
+        "popularity": 2741,
+        "siteUrl": "https://anilist.co/manga/117042",
+        "voiceActors": []
+      },
+      {
+        "id": 133048,
+        "anilistId": 117024,
+        "malId": 133048,
+        "type": "MANGA",
+        "title": "Jujutsu Kaisen: Thorny Road at Dawn",
+        "romajiTitle": "Jujutsu Kaisen: Yoake no Ibara Michi",
+        "nativeTitle": "呪術廻戦 夜明けのいばら道",
+        "format": "NOVEL",
+        "status": "FINISHED",
+        "seasonYear": null,
+        "averageScore": 71,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx117024-B5pfzB56ztF5.jpg",
+        "coverColor": "#f18643",
+        "characterRole": "MAIN",
+        "popularity": 2284,
+        "siteUrl": "https://anilist.co/manga/117024",
+        "voiceActors": []
+      },
+      {
+        "id": 186597,
+        "anilistId": 198372,
+        "malId": 186597,
+        "type": "MANGA",
+        "title": "Jujutsu Kaisen Modulo",
+        "romajiTitle": "Jujutsu Kaisen Modulo",
+        "nativeTitle": "呪術廻戦≡",
+        "format": "MANGA",
+        "status": "FINISHED",
+        "seasonYear": null,
+        "averageScore": 72,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx198372-uSHMdqSTQ3xo.jpg",
+        "coverColor": "#f1785d",
+        "characterRole": "SUPPORTING",
+        "popularity": 24787,
+        "siteUrl": "https://anilist.co/manga/198372",
+        "voiceActors": []
+      }
+    ],
+    "voiceActors": [
+      {
+        "id": 119319,
+        "name": "Junya Enoki",
+        "nativeName": "榎木淳弥",
+        "language": "Japanese",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n119319-yIrrUOUaJuSm.png",
+        "siteUrl": "https://anilist.co/staff/119319",
+        "mediaTitles": [
+          "JUJUTSU KAISEN",
+          "JUJUTSU KAISEN Season 2",
+          "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
+          "JUJUTSU KAISEN: Hidden Inventory / Premature Death – The Movie",
+          "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen",
+          "JUJUTSU KAISEN: Execution -Shibuya Incident x The Culling Game Begins-",
+          "Jujutsu Kaisen Modulo PV"
+        ]
+      },
+      {
+        "id": 195227,
+        "name": "Adam McArthur",
+        "nativeName": null,
+        "language": "English",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n195227-4a2bY1TzFIMQ.jpg",
+        "siteUrl": "https://anilist.co/staff/195227",
+        "mediaTitles": [
+          "JUJUTSU KAISEN",
+          "JUJUTSU KAISEN Season 2",
+          "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
+          "JUJUTSU KAISEN: Execution -Shibuya Incident x The Culling Game Begins-"
+        ]
+      },
+      {
+        "id": 100486,
+        "name": "Enzo Fortuny",
+        "nativeName": "Enzo Favio Fortuny Romero",
+        "language": "Spanish",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n100486-0Sv0euaLpbyh.jpg",
+        "siteUrl": "https://anilist.co/staff/100486",
+        "mediaTitles": [
+          "JUJUTSU KAISEN",
+          "JUJUTSU KAISEN Season 2",
+          "JUJUTSU KAISEN Season 3: The Culling Game Part 1"
+        ]
+      },
+      {
+        "id": 167062,
+        "name": "Dario Sansalone",
+        "nativeName": null,
+        "language": "Italian",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n167062-Nc7ROaLH8ViQ.jpg",
+        "siteUrl": "https://anilist.co/staff/167062",
+        "mediaTitles": [
+          "JUJUTSU KAISEN",
+          "JUJUTSU KAISEN Season 2",
+          "JUJUTSU KAISEN Season 3: The Culling Game Part 1"
+        ]
+      },
+      {
+        "id": 182623,
+        "name": "Yuri Tupper",
+        "nativeName": null,
+        "language": "Portuguese",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n182623-AjbRAWC6O9fS.jpg",
+        "siteUrl": "https://anilist.co/staff/182623",
+        "mediaTitles": [
+          "JUJUTSU KAISEN",
+          "JUJUTSU KAISEN Season 2",
+          "JUJUTSU KAISEN Season 3: The Culling Game Part 1"
+        ]
+      },
+      {
+        "id": 153913,
+        "name": "Jan Rohrbach",
+        "nativeName": null,
+        "language": "German",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n153913-3786wuRry9QN.jpg",
+        "siteUrl": "https://anilist.co/staff/153913",
+        "mediaTitles": [
+          "JUJUTSU KAISEN",
+          "JUJUTSU KAISEN Season 2"
+        ]
+      },
+      {
+        "id": 331943,
+        "name": "Alif Prasetya",
+        "nativeName": null,
+        "language": "Indonesian",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n331943-I7HsgbtyEcZS.jpg",
+        "siteUrl": "https://anilist.co/staff/331943",
+        "mediaTitles": [
+          "JUJUTSU KAISEN Season 3: The Culling Game Part 1"
+        ]
+      },
+      {
+        "id": 376278,
+        "name": "Fauzan Achmad",
+        "nativeName": null,
+        "language": "Indonesian",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n376278-KsQn8byPCkN7.png",
+        "siteUrl": "https://anilist.co/staff/376278",
+        "mediaTitles": [
+          "JUJUTSU KAISEN"
+        ]
+      },
+      {
+        "id": 163980,
+        "name": "Hervé Grull",
+        "nativeName": null,
+        "language": "French",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n163980-ekmHy5Zxtjhu.jpg",
+        "siteUrl": "https://anilist.co/staff/163980",
+        "mediaTitles": [
+          "JUJUTSU KAISEN"
+        ]
+      },
+      {
+        "id": 331802,
+        "name": "Kittipong Supanart",
+        "nativeName": "กิตติพงศ์ ศุภนารถ",
+        "language": "Thai",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n331802-DkQFgGxieq5X.png",
+        "siteUrl": "https://anilist.co/staff/331802",
+        "mediaTitles": [
+          "JUJUTSU KAISEN Season 2"
+        ]
+      },
+      {
+        "id": 336435,
+        "name": "Vidit Kumar",
+        "nativeName": null,
+        "language": "Hindi",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg",
+        "siteUrl": "https://anilist.co/staff/336435",
+        "mediaTitles": [
+          "JUJUTSU KAISEN"
+        ]
+      }
+    ],
+    "flagshipMedia": {
+      "id": 40748,
+      "anilistId": 113415,
+      "malId": 40748,
+      "type": "ANIME",
+      "title": "JUJUTSU KAISEN",
+      "romajiTitle": "Jujutsu Kaisen",
+      "nativeTitle": "呪術廻戦",
+      "format": "TV",
+      "status": "FINISHED",
+      "seasonYear": 2020,
+      "averageScore": 84,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx113415-LHBAeoZDIsnF.jpg",
+      "coverColor": "#e45d5d",
+      "characterRole": "MAIN",
+      "popularity": 1001945,
+      "siteUrl": "https://anilist.co/anime/113415",
+      "voiceActors": [
+        {
+          "id": 119319,
+          "name": "Junya Enoki",
+          "nativeName": "榎木淳弥",
+          "language": "Japanese",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n119319-yIrrUOUaJuSm.png",
+          "siteUrl": "https://anilist.co/staff/119319"
+        },
+        {
+          "id": 195227,
+          "name": "Adam McArthur",
+          "nativeName": null,
+          "language": "English",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n195227-4a2bY1TzFIMQ.jpg",
+          "siteUrl": "https://anilist.co/staff/195227"
+        },
+        {
+          "id": 167062,
+          "name": "Dario Sansalone",
+          "nativeName": null,
+          "language": "Italian",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n167062-Nc7ROaLH8ViQ.jpg",
+          "siteUrl": "https://anilist.co/staff/167062"
+        },
+        {
+          "id": 100486,
+          "name": "Enzo Fortuny",
+          "nativeName": "Enzo Favio Fortuny Romero",
+          "language": "Spanish",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n100486-0Sv0euaLpbyh.jpg",
+          "siteUrl": "https://anilist.co/staff/100486"
+        },
+        {
+          "id": 182623,
+          "name": "Yuri Tupper",
+          "nativeName": null,
+          "language": "Portuguese",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n182623-AjbRAWC6O9fS.jpg",
+          "siteUrl": "https://anilist.co/staff/182623"
+        },
+        {
+          "id": 163980,
+          "name": "Hervé Grull",
+          "nativeName": null,
+          "language": "French",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n163980-ekmHy5Zxtjhu.jpg",
+          "siteUrl": "https://anilist.co/staff/163980"
+        },
+        {
+          "id": 153913,
+          "name": "Jan Rohrbach",
+          "nativeName": null,
+          "language": "German",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n153913-3786wuRry9QN.jpg",
+          "siteUrl": "https://anilist.co/staff/153913"
+        },
+        {
+          "id": 376278,
+          "name": "Fauzan Achmad",
+          "nativeName": null,
+          "language": "Indonesian",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n376278-KsQn8byPCkN7.png",
+          "siteUrl": "https://anilist.co/staff/376278"
+        },
+        {
+          "id": 336435,
+          "name": "Vidit Kumar",
+          "nativeName": null,
+          "language": "Hindi",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg",
+          "siteUrl": "https://anilist.co/staff/336435"
+        }
+      ]
+    }
+  },
+  "lore": {
+    "characterId": 127212,
+    "qid": "Q105037387",
+    "malCharacterId": 163847,
+    "abilities": [],
+    "equipment": [],
+    "occupations": [
+      "Jujutsu Sorcerer",
+      "Exorcist",
+      "Student"
+    ],
+    "affiliations": [],
+    "ranks": [],
+    "clans": [],
+    "creators": [
+      "Gege Akutami"
+    ],
+    "mentors": [
+      "Satoru Gojo"
+    ],
+    "students": [],
+    "eyeColor": "Light brown",
+    "hairColor": "Pink",
+    "height": null,
+    "weight": null,
+    "originPlace": null,
+    "universe": "Jujutsu Kaisen universe",
+    "wikipediaTitle": "Yuji Itadori",
+    "malFavorites": null,
+    "galleryImages": []
+  },
+  "contentHash": "c67335ec3bc88d48"
+}
