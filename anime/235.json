@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": true,
   "createdAt": "2026-11-29T05:40:01.269Z",
-  "updatedAt": "2026-11-29T05:40:01.269Z",
+  "updatedAt": "2026-11-29T07:37:37.270Z",
   "completeness": {
     "episodeCount": 1224,
     "episodeStillsCount": 1223,
@@ -39,10 +39,10 @@
     "malScore": 8.18,
     "malRank": 496,
     "malPopularityRank": 736,
-    "malMembers": 383905,
-    "malScoringUsers": 172200,
-    "popularity": 383905,
-    "favourites": 172200,
+    "malMembers": 383908,
+    "malScoringUsers": 172202,
+    "popularity": 383908,
+    "favourites": 172202,
     "trending": 0,
     "genres": [
       "Adventure",
@@ -63,7 +63,7 @@
     "nextAiringEpisode": {
       "airingAt": 1796461200,
       "episode": 1222,
-      "timeUntilAiring": 530404
+      "timeUntilAiring": 523358
     },
     "siteUrl": "https://myanimelist.net/anime/235",
     "tags": [
@@ -295,66 +295,6 @@
         "voiceActorName": "Wataru Takagi",
         "voiceActorNative": "高木渉",
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95133-cqDtu078voZ1.png"
-      },
-      {
-        "characterId": 4252,
-        "characterName": "Mitsuhiko Tsuburaya",
-        "characterNative": "円谷光彦",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b4252-eHo7i4WDIdQv.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Ikue Ootani",
-        "voiceActorNative": "大谷育江",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95128-9YWpE1d2U8Sj.png"
-      },
-      {
-        "characterId": 4253,
-        "characterName": "Juzo Megure",
-        "characterNative": "目暮十三",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/4253.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Chafuurin",
-        "voiceActorNative": "茶風林",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95831-yMEQTpN1WEtp.jpg"
-      },
-      {
-        "characterId": 5351,
-        "characterName": "Eisuke Hondou",
-        "characterNative": "本堂瑛祐",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/5351.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Junko Noda",
-        "voiceActorNative": "野田順子",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95277-hcE9l52SPjNP.jpg"
-      },
-      {
-        "characterId": 6305,
-        "characterName": "Gin",
-        "characterNative": "ジン",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b6305-Oz8cBjsAE3Ae.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Yukitoshi Hori",
-        "voiceActorNative": "堀之紀",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n96123-NX5sJ29RPyUC.png"
-      },
-      {
-        "characterId": 6306,
-        "characterName": "Vodka",
-        "characterNative": "ウォッカ",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b6306-zNmkrOdL8YlF.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Fumihiko Tachiki",
-        "voiceActorNative": "立木文彦",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95284-k97k9dULn4vr.png"
-      },
-      {
-        "characterId": 6307,
-        "characterName": "Vermouth",
-        "characterNative": "ベルモット",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b6307-enm7W6Cus3FF.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Mami Koyama",
-        "voiceActorNative": "小山茉美",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95571-QuL7zlRwRcxa.png"
       }
     ],
     "relations": [
@@ -380,7 +320,7 @@
         "title": "Case Closed Movie 03: The Last Wizard of the Century",
         "format": "MOVIE",
         "episodes": 1,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1831/94317l.jpg"
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1831/94317l.webp"
       },
       {
         "id": 1363,
@@ -396,7 +336,7 @@
         "title": "Case Closed Movie 05: Countdown to Heaven",
         "format": "MOVIE",
         "episodes": 1,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1144/92654l.webp"
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1144/92654l.jpg"
       },
       {
         "id": 1365,
@@ -444,7 +384,7 @@
         "title": "Detective Conan Movie 09: Strategy Above the Depths",
         "format": "MOVIE",
         "episodes": 1,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/8/20983l.jpg"
+        "coverImage": "https://cdn.myanimelist.net/images/anime/8/20983l.webp"
       },
       {
         "id": 1506,
@@ -15421,7 +15361,7 @@
           "Shounen"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1/407l.jpg",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1/407l.webp",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -15452,9 +15392,9 @@
         "malScore": 8.04,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 617181,
+        "malMembers": 617186,
         "malScoringUsers": null,
-        "popularity": 617181,
+        "popularity": 617186,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -15506,7 +15446,7 @@
           "Shounen"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1771/92118l.webp",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1771/92118l.jpg",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -15537,9 +15477,9 @@
         "malScore": 8.04,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 1502480,
+        "malMembers": 1502494,
         "malScoringUsers": null,
-        "popularity": 1502480,
+        "popularity": 1502494,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -15548,7 +15488,7 @@
           "Slice of Life"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/13/50521l.webp",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/13/50521l.jpg",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -15634,7 +15574,7 @@
           "Supernatural"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/12/20930l.webp",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/12/20930l.jpg",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -15665,9 +15605,9 @@
         "malScore": 7.46,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 252206,
+        "malMembers": 252205,
         "malScoringUsers": null,
-        "popularity": 252206,
+        "popularity": 252205,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -15796,7 +15736,7 @@
     ],
     "editorialSynopsis": {
       "summary": "Blending a journey across uncharted territory and wry situational wit, Case Closed stands out within Winter 1996 as a compelling television anime series. Centered around Conan Edogawa, Kogorou Mouri, and Ran Mouri, the narrative explores key motifs such as detective, crime, and age regression, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by TMS Entertainment with direction by Kenji Kodama and an original score composed by Katsuo Oono, the production spans an ongoing serialized format averaging 25 minutes per installment. It holds strong audience approval with an 82% average rating across 383,905 tracked viewers and 172,200 community favorites.",
+      "productionBrief": "Animated by TMS Entertainment with direction by Kenji Kodama and an original score composed by Katsuo Oono, the production spans an ongoing serialized format averaging 25 minutes per installment. It holds strong audience approval with an 82% average rating across 383,908 tracked viewers and 172,202 community favorites.",
       "watchOrderGuide": "Watch Order Note: Enjoy Case Closed as the main entry first, with \"Case Closed Movie 01: The Time Bombed Skyscraper\" available afterward as optional companion material.",
       "highlights": [
         "Primary Profile: Adventure · Comedy · Detective",
@@ -23050,5 +22990,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "c24091f74523f318"
+  "contentHash": "28ae82202cf3f80e"
 }
