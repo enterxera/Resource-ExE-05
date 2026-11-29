@@ -1,0 +1,625 @@
+{
+  "schemaVersion": 1,
+  "characterId": 176754,
+  "malCharacterId": 184947,
+  "isComplete": true,
+  "createdAt": "2026-11-29T13:09:06.830Z",
+  "updatedAt": "2026-11-29T13:09:06.830Z",
+  "completeness": {
+    "hasDescription": true,
+    "descriptionLength": 747,
+    "hasImage": true,
+    "appearancesCount": 9,
+    "voiceActorsCount": 10,
+    "hasLore": true,
+    "abilitiesCount": 1,
+    "hasQid": true
+  },
+  "detail": {
+    "id": 176754,
+    "name": "Frieren",
+    "nativeName": "フリーレン",
+    "alternativeNames": [],
+    "spoilerAliases": [],
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b176754-PCnpqIOkjhFk.png",
+    "imageMedium": "https://s4.anilist.co/file/anilistcdn/character/medium/b176754-PCnpqIOkjhFk.png",
+    "description": "Frieren is the protagonist of _Sousou no Frieren_ and [Fern](https://anilist.co/character/183965)'s master. She was the Mage of the Hero Party and traveled alongside Hero [Himmel](https://anilist.co/character/184311/Himmel), Warrior [Eisen](https://anilist.co/character/184312/Eisen), and Priest [Heiter](https://anilist.co/character/184310/Heiter) in a 10-year journey to defeat the Demon King. \n\nShe was a magic prodigy at a young age, with an impressive quantity of mana, which caught the interest of [Flamme](https://anilist.co/character/219733/Flamme), a human wizard who taught her everything there is to know about magic and mana control until she passed away. Frieren persists in collecting magic knowledge no matter how trivial it may be.",
+    "gender": "Female",
+    "age": "1000+",
+    "bloodType": null,
+    "dateOfBirth": null,
+    "favourites": 22786,
+    "siteUrl": "https://anilist.co/character/176754",
+    "animeAppearances": [
+      {
+        "id": 52991,
+        "anilistId": 154587,
+        "malId": 52991,
+        "type": "ANIME",
+        "title": "Frieren: Beyond Journey’s End",
+        "romajiTitle": "Sousou no Frieren",
+        "nativeTitle": "葬送のフリーレン",
+        "format": "TV",
+        "status": "FINISHED",
+        "seasonYear": 2023,
+        "averageScore": 90,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx154587-qQTzQnEJJ3oB.jpg",
+        "coverColor": "#bbf1a1",
+        "characterRole": "MAIN",
+        "popularity": 503331,
+        "siteUrl": "https://anilist.co/anime/154587",
+        "voiceActors": [
+          {
+            "id": 112215,
+            "name": "Atsumi Tanezaki",
+            "nativeName": "種﨑敦美",
+            "language": "Japanese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n112215-kfABGD8W2YSJ.jpg",
+            "siteUrl": "https://anilist.co/staff/112215"
+          },
+          {
+            "id": 119697,
+            "name": "Mallorie Rodak",
+            "nativeName": null,
+            "language": "English",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/24697-qQBZowFoHEye.jpg",
+            "siteUrl": "https://anilist.co/staff/119697"
+          },
+          {
+            "id": 165900,
+            "name": "Ji-Hyun Lee",
+            "nativeName": "이지현",
+            "language": "Korean",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n165900-9ErlCQyqTe21.png",
+            "siteUrl": "https://anilist.co/staff/165900"
+          },
+          {
+            "id": 153465,
+            "name": "Martina Felli",
+            "nativeName": null,
+            "language": "Italian",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n153465-ObheXDGsjhst.jpg",
+            "siteUrl": "https://anilist.co/staff/153465"
+          },
+          {
+            "id": 182231,
+            "name": "Erika Ugalde",
+            "nativeName": "Erika Ugalde Cervantes",
+            "language": "Spanish",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n182231-AXClncMZZahT.png",
+            "siteUrl": "https://anilist.co/staff/182231"
+          },
+          {
+            "id": 185758,
+            "name": "Jacque Souza",
+            "nativeName": null,
+            "language": "Portuguese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n185758-3ADD3k36LRIp.jpg",
+            "siteUrl": "https://anilist.co/staff/185758"
+          },
+          {
+            "id": 116893,
+            "name": "Marie Nonnenmacher",
+            "nativeName": null,
+            "language": "French",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/21893.jpg",
+            "siteUrl": "https://anilist.co/staff/116893"
+          },
+          {
+            "id": 140688,
+            "name": "Julia Casper",
+            "nativeName": null,
+            "language": "German",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg",
+            "siteUrl": "https://anilist.co/staff/140688"
+          },
+          {
+            "id": 324686,
+            "name": "Sansanee Tinkeeradit",
+            "nativeName": "ศันสนีย์ ติณห์กีรดิศ",
+            "language": "Thai",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n324686-Qf65n7MqUruL.jpg",
+            "siteUrl": "https://anilist.co/staff/324686"
+          },
+          {
+            "id": 335253,
+            "name": "Haniya Raisha",
+            "nativeName": null,
+            "language": "Indonesian",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n335253-Exi4W1GKwfhv.jpg",
+            "siteUrl": "https://anilist.co/staff/335253"
+          }
+        ]
+      },
+      {
+        "id": 59978,
+        "anilistId": 182255,
+        "malId": 59978,
+        "type": "ANIME",
+        "title": "Frieren: Beyond Journey’s End Season 2",
+        "romajiTitle": "Sousou no Frieren 2nd Season",
+        "nativeTitle": "葬送のフリーレン 第2期",
+        "format": "TV",
+        "status": "FINISHED",
+        "seasonYear": 2026,
+        "averageScore": 87,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx182255-butzrqd4I0aC.jpg",
+        "coverColor": "#5dc9f1",
+        "characterRole": "MAIN",
+        "popularity": 239628,
+        "siteUrl": "https://anilist.co/anime/182255",
+        "voiceActors": [
+          {
+            "id": 112215,
+            "name": "Atsumi Tanezaki",
+            "nativeName": "種﨑敦美",
+            "language": "Japanese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n112215-kfABGD8W2YSJ.jpg",
+            "siteUrl": "https://anilist.co/staff/112215"
+          },
+          {
+            "id": 119697,
+            "name": "Mallorie Rodak",
+            "nativeName": null,
+            "language": "English",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/24697-qQBZowFoHEye.jpg",
+            "siteUrl": "https://anilist.co/staff/119697"
+          },
+          {
+            "id": 165900,
+            "name": "Ji-Hyun Lee",
+            "nativeName": "이지현",
+            "language": "Korean",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n165900-9ErlCQyqTe21.png",
+            "siteUrl": "https://anilist.co/staff/165900"
+          },
+          {
+            "id": 153465,
+            "name": "Martina Felli",
+            "nativeName": null,
+            "language": "Italian",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n153465-ObheXDGsjhst.jpg",
+            "siteUrl": "https://anilist.co/staff/153465"
+          },
+          {
+            "id": 185758,
+            "name": "Jacque Souza",
+            "nativeName": null,
+            "language": "Portuguese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n185758-3ADD3k36LRIp.jpg",
+            "siteUrl": "https://anilist.co/staff/185758"
+          },
+          {
+            "id": 140688,
+            "name": "Julia Casper",
+            "nativeName": null,
+            "language": "German",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg",
+            "siteUrl": "https://anilist.co/staff/140688"
+          }
+        ]
+      },
+      {
+        "id": 56885,
+        "anilistId": 170068,
+        "malId": 56885,
+        "type": "ANIME",
+        "title": "Sousou no Frieren: ●● no Mahou",
+        "romajiTitle": "Sousou no Frieren: ●● no Mahou",
+        "nativeTitle": "葬送のフリーレン ～●●の魔法～",
+        "format": "ONA",
+        "status": "FINISHED",
+        "seasonYear": 2023,
+        "averageScore": 73,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx170068-ijY3tCP8KoWP.jpg",
+        "coverColor": "#bbd678",
+        "characterRole": "MAIN",
+        "popularity": 11355,
+        "siteUrl": "https://anilist.co/anime/170068",
+        "voiceActors": [
+          {
+            "id": 112215,
+            "name": "Atsumi Tanezaki",
+            "nativeName": "種﨑敦美",
+            "language": "Japanese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n112215-kfABGD8W2YSJ.jpg",
+            "siteUrl": "https://anilist.co/staff/112215"
+          }
+        ]
+      },
+      {
+        "id": 56805,
+        "anilistId": 169811,
+        "malId": 56805,
+        "type": "ANIME",
+        "title": "The Brave",
+        "romajiTitle": "Yuusha",
+        "nativeTitle": "勇者",
+        "format": "MUSIC",
+        "status": "FINISHED",
+        "seasonYear": null,
+        "averageScore": 80,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169811-tsuH0SJVJy40.jpg",
+        "coverColor": null,
+        "characterRole": "MAIN",
+        "popularity": 5266,
+        "siteUrl": "https://anilist.co/anime/169811",
+        "voiceActors": []
+      },
+      {
+        "id": 189513,
+        "anilistId": 189513,
+        "malId": null,
+        "type": "ANIME",
+        "title": "Sousou no Frieren: ●● no Mahou Part 2",
+        "romajiTitle": "Sousou no Frieren: ●● no Mahou Part 2",
+        "nativeTitle": "葬送のフリーレン ～●●の魔法～ 2クール",
+        "format": "ONA",
+        "status": "FINISHED",
+        "seasonYear": 2025,
+        "averageScore": 71,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189513-1R9Sryve0K53.png",
+        "coverColor": "#aee45d",
+        "characterRole": "MAIN",
+        "popularity": 4794,
+        "siteUrl": "https://anilist.co/anime/189513",
+        "voiceActors": [
+          {
+            "id": 112215,
+            "name": "Atsumi Tanezaki",
+            "nativeName": "種﨑敦美",
+            "language": "Japanese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n112215-kfABGD8W2YSJ.jpg",
+            "siteUrl": "https://anilist.co/staff/112215"
+          }
+        ]
+      },
+      {
+        "id": 206425,
+        "anilistId": 206425,
+        "malId": null,
+        "type": "ANIME",
+        "title": "Sousou no Frieren: ●● no Mahou Part 3",
+        "romajiTitle": "Sousou no Frieren: ●● no Mahou Part 3",
+        "nativeTitle": "葬送のフリーレン ～●●の魔法～ 3クール",
+        "format": "ONA",
+        "status": "FINISHED",
+        "seasonYear": 2026,
+        "averageScore": 70,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b206425-WOwXsfDbHZwb.jpg",
+        "coverColor": "#d6d678",
+        "characterRole": "MAIN",
+        "popularity": 2455,
+        "siteUrl": "https://anilist.co/anime/206425",
+        "voiceActors": [
+          {
+            "id": 112215,
+            "name": "Atsumi Tanezaki",
+            "nativeName": "種﨑敦美",
+            "language": "Japanese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n112215-kfABGD8W2YSJ.jpg",
+            "siteUrl": "https://anilist.co/staff/112215"
+          }
+        ]
+      }
+    ],
+    "mangaAppearances": [
+      {
+        "id": 126287,
+        "anilistId": 118586,
+        "malId": 126287,
+        "type": "MANGA",
+        "title": "Frieren: Beyond Journey’s End",
+        "romajiTitle": "Sousou no Frieren",
+        "nativeTitle": "葬送のフリーレン",
+        "format": "MANGA",
+        "status": "RELEASING",
+        "seasonYear": null,
+        "averageScore": 87,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx118586-CXKgWikBFQgS.jpg",
+        "coverColor": "#e4ae5d",
+        "characterRole": "MAIN",
+        "popularity": 87353,
+        "siteUrl": "https://anilist.co/manga/118586",
+        "voiceActors": []
+      },
+      {
+        "id": 164432,
+        "anilistId": 173310,
+        "malId": 164432,
+        "type": "MANGA",
+        "title": "Sousou no Frieren Anthology",
+        "romajiTitle": "Sousou no Frieren Anthology",
+        "nativeTitle": "葬送のフリーレン アンソロジ",
+        "format": "MANGA",
+        "status": "FINISHED",
+        "seasonYear": null,
+        "averageScore": 68,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx173310-IWXoTriCztvp.jpg",
+        "coverColor": "#f1bb50",
+        "characterRole": "MAIN",
+        "popularity": 1646,
+        "siteUrl": "https://anilist.co/manga/173310",
+        "voiceActors": []
+      },
+      {
+        "id": 169340,
+        "anilistId": 179850,
+        "malId": 169340,
+        "type": "MANGA",
+        "title": "Frieren: Beyond Journey’s End ~Prelude~",
+        "romajiTitle": "Shousetsu Sousou no Frieren ~Zensou～",
+        "nativeTitle": "小説 葬送のフリーレン　～前奏～",
+        "format": "NOVEL",
+        "status": "FINISHED",
+        "seasonYear": null,
+        "averageScore": 70,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx179850-zraVuNgk4XCI.jpg",
+        "coverColor": "#285d86",
+        "characterRole": "MAIN",
+        "popularity": 747,
+        "siteUrl": "https://anilist.co/manga/179850",
+        "voiceActors": []
+      }
+    ],
+    "voiceActors": [
+      {
+        "id": 112215,
+        "name": "Atsumi Tanezaki",
+        "nativeName": "種﨑敦美",
+        "language": "Japanese",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n112215-kfABGD8W2YSJ.jpg",
+        "siteUrl": "https://anilist.co/staff/112215",
+        "mediaTitles": [
+          "Frieren: Beyond Journey’s End",
+          "Frieren: Beyond Journey’s End Season 2",
+          "Sousou no Frieren: ●● no Mahou",
+          "Sousou no Frieren: ●● no Mahou Part 2",
+          "Sousou no Frieren: ●● no Mahou Part 3"
+        ]
+      },
+      {
+        "id": 119697,
+        "name": "Mallorie Rodak",
+        "nativeName": null,
+        "language": "English",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/24697-qQBZowFoHEye.jpg",
+        "siteUrl": "https://anilist.co/staff/119697",
+        "mediaTitles": [
+          "Frieren: Beyond Journey’s End",
+          "Frieren: Beyond Journey’s End Season 2"
+        ]
+      },
+      {
+        "id": 165900,
+        "name": "Ji-Hyun Lee",
+        "nativeName": "이지현",
+        "language": "Korean",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n165900-9ErlCQyqTe21.png",
+        "siteUrl": "https://anilist.co/staff/165900",
+        "mediaTitles": [
+          "Frieren: Beyond Journey’s End",
+          "Frieren: Beyond Journey’s End Season 2"
+        ]
+      },
+      {
+        "id": 182231,
+        "name": "Erika Ugalde",
+        "nativeName": "Erika Ugalde Cervantes",
+        "language": "Spanish",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n182231-AXClncMZZahT.png",
+        "siteUrl": "https://anilist.co/staff/182231",
+        "mediaTitles": [
+          "Frieren: Beyond Journey’s End"
+        ]
+      },
+      {
+        "id": 185758,
+        "name": "Jacque Souza",
+        "nativeName": null,
+        "language": "Portuguese",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n185758-3ADD3k36LRIp.jpg",
+        "siteUrl": "https://anilist.co/staff/185758",
+        "mediaTitles": [
+          "Frieren: Beyond Journey’s End",
+          "Frieren: Beyond Journey’s End Season 2"
+        ]
+      },
+      {
+        "id": 140688,
+        "name": "Julia Casper",
+        "nativeName": null,
+        "language": "German",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg",
+        "siteUrl": "https://anilist.co/staff/140688",
+        "mediaTitles": [
+          "Frieren: Beyond Journey’s End",
+          "Frieren: Beyond Journey’s End Season 2"
+        ]
+      },
+      {
+        "id": 153465,
+        "name": "Martina Felli",
+        "nativeName": null,
+        "language": "Italian",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n153465-ObheXDGsjhst.jpg",
+        "siteUrl": "https://anilist.co/staff/153465",
+        "mediaTitles": [
+          "Frieren: Beyond Journey’s End",
+          "Frieren: Beyond Journey’s End Season 2"
+        ]
+      },
+      {
+        "id": 335253,
+        "name": "Haniya Raisha",
+        "nativeName": null,
+        "language": "Indonesian",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n335253-Exi4W1GKwfhv.jpg",
+        "siteUrl": "https://anilist.co/staff/335253",
+        "mediaTitles": [
+          "Frieren: Beyond Journey’s End"
+        ]
+      },
+      {
+        "id": 116893,
+        "name": "Marie Nonnenmacher",
+        "nativeName": null,
+        "language": "French",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/21893.jpg",
+        "siteUrl": "https://anilist.co/staff/116893",
+        "mediaTitles": [
+          "Frieren: Beyond Journey’s End"
+        ]
+      },
+      {
+        "id": 324686,
+        "name": "Sansanee Tinkeeradit",
+        "nativeName": "ศันสนีย์ ติณห์กีรดิศ",
+        "language": "Thai",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n324686-Qf65n7MqUruL.jpg",
+        "siteUrl": "https://anilist.co/staff/324686",
+        "mediaTitles": [
+          "Frieren: Beyond Journey’s End"
+        ]
+      }
+    ],
+    "flagshipMedia": {
+      "id": 52991,
+      "anilistId": 154587,
+      "malId": 52991,
+      "type": "ANIME",
+      "title": "Frieren: Beyond Journey’s End",
+      "romajiTitle": "Sousou no Frieren",
+      "nativeTitle": "葬送のフリーレン",
+      "format": "TV",
+      "status": "FINISHED",
+      "seasonYear": 2023,
+      "averageScore": 90,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx154587-qQTzQnEJJ3oB.jpg",
+      "coverColor": "#bbf1a1",
+      "characterRole": "MAIN",
+      "popularity": 503331,
+      "siteUrl": "https://anilist.co/anime/154587",
+      "voiceActors": [
+        {
+          "id": 112215,
+          "name": "Atsumi Tanezaki",
+          "nativeName": "種﨑敦美",
+          "language": "Japanese",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n112215-kfABGD8W2YSJ.jpg",
+          "siteUrl": "https://anilist.co/staff/112215"
+        },
+        {
+          "id": 119697,
+          "name": "Mallorie Rodak",
+          "nativeName": null,
+          "language": "English",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/24697-qQBZowFoHEye.jpg",
+          "siteUrl": "https://anilist.co/staff/119697"
+        },
+        {
+          "id": 165900,
+          "name": "Ji-Hyun Lee",
+          "nativeName": "이지현",
+          "language": "Korean",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n165900-9ErlCQyqTe21.png",
+          "siteUrl": "https://anilist.co/staff/165900"
+        },
+        {
+          "id": 153465,
+          "name": "Martina Felli",
+          "nativeName": null,
+          "language": "Italian",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n153465-ObheXDGsjhst.jpg",
+          "siteUrl": "https://anilist.co/staff/153465"
+        },
+        {
+          "id": 182231,
+          "name": "Erika Ugalde",
+          "nativeName": "Erika Ugalde Cervantes",
+          "language": "Spanish",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n182231-AXClncMZZahT.png",
+          "siteUrl": "https://anilist.co/staff/182231"
+        },
+        {
+          "id": 185758,
+          "name": "Jacque Souza",
+          "nativeName": null,
+          "language": "Portuguese",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n185758-3ADD3k36LRIp.jpg",
+          "siteUrl": "https://anilist.co/staff/185758"
+        },
+        {
+          "id": 116893,
+          "name": "Marie Nonnenmacher",
+          "nativeName": null,
+          "language": "French",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/21893.jpg",
+          "siteUrl": "https://anilist.co/staff/116893"
+        },
+        {
+          "id": 140688,
+          "name": "Julia Casper",
+          "nativeName": null,
+          "language": "German",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg",
+          "siteUrl": "https://anilist.co/staff/140688"
+        },
+        {
+          "id": 324686,
+          "name": "Sansanee Tinkeeradit",
+          "nativeName": "ศันสนีย์ ติณห์กีรดิศ",
+          "language": "Thai",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n324686-Qf65n7MqUruL.jpg",
+          "siteUrl": "https://anilist.co/staff/324686"
+        },
+        {
+          "id": 335253,
+          "name": "Haniya Raisha",
+          "nativeName": null,
+          "language": "Indonesian",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n335253-Exi4W1GKwfhv.jpg",
+          "siteUrl": "https://anilist.co/staff/335253"
+        }
+      ]
+    }
+  },
+  "lore": {
+    "characterId": 176754,
+    "qid": "Q104144455",
+    "malCharacterId": 184947,
+    "abilities": [
+      "superhuman longevity"
+    ],
+    "equipment": [],
+    "occupations": [
+      "Magician",
+      "Monster hunter",
+      "Floral designer",
+      "Restorer of books, manuscripts, documents, and ephemera",
+      "City founder",
+      "Teacher",
+      "Adventurer"
+    ],
+    "affiliations": [],
+    "ranks": [],
+    "clans": [],
+    "creators": [],
+    "mentors": [
+      "Flamme"
+    ],
+    "students": [
+      "Fern"
+    ],
+    "eyeColor": "Green",
+    "hairColor": "White",
+    "height": null,
+    "weight": null,
+    "originPlace": null,
+    "universe": "Frieren universe",
+    "wikipediaTitle": "Frieren (character)",
+    "malFavorites": null,
+    "galleryImages": []
+  },
+  "contentHash": "067152a964452b8c"
+}
