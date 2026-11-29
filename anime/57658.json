@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-29T00:12:56.643Z",
-  "updatedAt": "2026-11-29T00:12:56.643Z",
+  "updatedAt": "2026-11-29T13:09:59.640Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -15,6 +15,8 @@
     "hasBackdrop": true,
     "hasWatchOrder": true,
     "watchOrderStepsCount": 7,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
     "seasonKeys": []
   },
   "detail": {
@@ -37,10 +39,10 @@
     "malScore": 8.57,
     "malRank": 130,
     "malPopularityRank": 425,
-    "malMembers": 606264,
-    "malScoringUsers": 323644,
-    "popularity": 606264,
-    "favourites": 323644,
+    "malMembers": 606457,
+    "malScoringUsers": 323787,
+    "popularity": 606457,
+    "favourites": 323787,
     "trending": 0,
     "genres": [
       "Action",
@@ -48,10 +50,10 @@
       "Supernatural"
     ],
     "source": "MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1659/154920l.jpg",
-    "heroPoster": "https://image.tmdb.org/t/p/w500/fHpKWq9ayzSk8nSwqRuaAUemRKh.jpg",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1659/154920l.webp",
+    "heroPoster": "https://cdn.myanimelist.net/images/anime/1659/154920l.webp",
     "coverColor": "#78aee4",
-    "bannerImage": "https://image.tmdb.org/t/p/w1280/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg",
+    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/172463-3J2o3qQZadFJ.jpg",
     "bannerSrcSet": "https://image.tmdb.org/t/p/w780/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg 780w, https://image.tmdb.org/t/p/w1280/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg 1280w",
     "studios": [
       "MAPPA"
@@ -291,6 +293,66 @@
         "voiceActorName": "Rie Kugimiya",
         "voiceActorNative": "釘宮理恵",
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95008-2y0EeuSTHIri.png"
+      },
+      {
+        "characterId": 158154,
+        "characterName": "Shouko Ieiri",
+        "characterNative": "家入硝子",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b158154-UCqbiULli62P.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Aya Endou",
+        "voiceActorNative": "遠藤綾",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95054-USmUajnl3bnT.jpg"
+      },
+      {
+        "characterId": 189237,
+        "characterName": "Masamichi Yaga",
+        "characterNative": "夜蛾正道",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b189237-ZxNJwVPL8DvW.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Takaya Kuroda",
+        "voiceActorNative": "黒田崇矢",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n96122-mE58m4OYsIeQ.png"
+      },
+      {
+        "characterId": 196502,
+        "characterName": "Yuki Tsukumo",
+        "characterNative": "九十九由基",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b196502-aBvtPFr9lGm2.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Noriko Hidaka",
+        "voiceActorNative": "日高のり子",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95181-VZKOK4WN0UuO.png"
+      },
+      {
+        "characterId": 197584,
+        "characterName": "Kinji Hakari",
+        "characterNative": "秤金次",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b197584-fK7Jc6DLfx7e.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kazuya Nakai",
+        "voiceActorNative": "中井和哉",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95123-54LrTiD9kGwY.jpg"
+      },
+      {
+        "characterId": 200765,
+        "characterName": "Setsuko Sasaki",
+        "characterNative": "佐々木せつこ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b200765-xQLkNIRUGuQw.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Mariya Ise",
+        "voiceActorNative": "伊瀬茉莉也",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95655-cR519BXmteKA.png"
+      },
+      {
+        "characterId": 200767,
+        "characterName": "Takeshi Iguchi",
+        "characterNative": "井口たけし",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b200767-bTqPLS2Jpiqf.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Takahiro Sumi",
+        "voiceActorNative": "鷲見昂大",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n129947-Ztk8UaIlIQbC.jpg"
       }
     ],
     "relations": [
@@ -321,7 +383,7 @@
     ],
     "streamingEpisodes": [
       {
-        "title": "Episode 1 - Execution",
+        "title": "Episode 1",
         "thumbnail": "https://image.tmdb.org/t/p/w500/v1n7UJLQCDSZU6opoKi4pantkP.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
@@ -333,7 +395,7 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 2 - One More Time",
+        "title": "Episode 2",
         "thumbnail": "https://image.tmdb.org/t/p/w500/mVTNtGCnwuE1ayDQ4YellOGAqZ.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
@@ -345,7 +407,7 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 3 - About the Culling Game",
+        "title": "Episode 3",
         "thumbnail": "https://image.tmdb.org/t/p/w500/buHU8HMXtQIVirrrERclsvNhBkh.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
@@ -357,19 +419,19 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 4 - Perfect Preparation",
+        "title": "Episode 4",
         "thumbnail": "https://image.tmdb.org/t/p/w500/kGNQcoL2zigPdrlDkZ40rh9tH95.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
         "overview": "After going to collect their Cursed Tools, Maki awakens her true potential & slaughters the whole Zen'in Clan.",
-        "runtime": 28,
+        "runtime": 24,
         "airingAt": 1769126400,
         "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       },
       {
-        "title": "Episode 5 - Passion",
+        "title": "Episode 5",
         "thumbnail": "https://image.tmdb.org/t/p/w500/iB7beiAcT76F49mIjY81en0CLcx.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
@@ -381,7 +443,7 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 6 - Cog",
+        "title": "Episode 6",
         "thumbnail": "https://image.tmdb.org/t/p/w500/nhktJ4DxPVV8qMswwBg4GY9klZk.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
@@ -393,7 +455,7 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 7 - Tokyo Colony No. 1",
+        "title": "Episode 7",
         "thumbnail": "https://image.tmdb.org/t/p/w500/5o3IoYM0iwz0Zy2AdU5tEf3h5Ic.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
@@ -405,7 +467,7 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 8 - Tokyo Colony No. 1 (2)",
+        "title": "Episode 8",
         "thumbnail": "https://image.tmdb.org/t/p/w500/dmvtvvYetrxgH217Qlgi5pgofzP.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
@@ -417,7 +479,7 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 9 - Tokyo Colony No. 1 (3)",
+        "title": "Episode 9",
         "thumbnail": "https://image.tmdb.org/t/p/w500/vK5i4rioPM3JmX6LWu1SDBBf8fU.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
@@ -429,7 +491,7 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 10 - Tokyo Colony No. 1 (4)",
+        "title": "Episode 10",
         "thumbnail": "https://image.tmdb.org/t/p/w500/dTxospdYJYATOY15svZiexTD6Uc.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
@@ -441,7 +503,7 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 11 - Tokyo Colony No. 1 (5)",
+        "title": "Episode 11",
         "thumbnail": "https://image.tmdb.org/t/p/w500/cDtoVcO4zDWj3UhJQq7nf41xSg.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
@@ -453,12 +515,12 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 12 - Sendai Colony",
+        "title": "Episode 12",
         "thumbnail": "https://image.tmdb.org/t/p/w500/3A5kRJKO3ziU0cBVMBjzaaEhvSD.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
         "overview": "Okkotsu fights three powerful sorcerers in Sendai Colony.",
-        "runtime": 29,
+        "runtime": 24,
         "airingAt": 1774569600,
         "isUpcoming": false,
         "inSiteEmbedUrl": null,
@@ -584,9 +646,9 @@
         "malScore": 9.03,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 3266791,
+        "malMembers": 3266944,
         "malScoringUsers": null,
-        "popularity": 3266791,
+        "popularity": 3266944,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -627,9 +689,9 @@
         "malScore": 7.33,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 338108,
+        "malMembers": 338119,
         "malScoringUsers": null,
-        "popularity": 338108,
+        "popularity": 338119,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -639,7 +701,7 @@
           "Visual Arts"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/4/80752l.webp",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/4/80752l.jpg",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -670,9 +732,9 @@
         "malScore": 8.36,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 593123,
+        "malMembers": 593153,
         "malScoringUsers": null,
-        "popularity": 593123,
+        "popularity": 593153,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -715,9 +777,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 257124,
+        "popularity": 257367,
         "favourites": 19716,
-        "trending": 15,
+        "trending": 8,
         "genres": [
           "Action",
           "Drama",
@@ -761,7 +823,7 @@
         "malScoringUsers": null,
         "popularity": 540522,
         "favourites": 33517,
-        "trending": 71,
+        "trending": 59,
         "genres": [
           "Action",
           "Adventure",
@@ -801,9 +863,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 216798,
+        "popularity": 216937,
         "favourites": 12271,
-        "trending": 8,
+        "trending": 7,
         "genres": [
           "Action",
           "Adventure",
@@ -845,7 +907,7 @@
         "malScoringUsers": null,
         "popularity": 162167,
         "favourites": 9199,
-        "trending": 10,
+        "trending": 3,
         "genres": [
           "Action",
           "Adventure",
@@ -886,9 +948,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 657192,
+        "popularity": 657532,
         "favourites": 36933,
-        "trending": 27,
+        "trending": 24,
         "genres": [
           "Action",
           "Drama",
@@ -931,7 +993,7 @@
         "malScoringUsers": null,
         "popularity": 138058,
         "favourites": 4551,
-        "trending": 4,
+        "trending": 2,
         "genres": [
           "Action",
           "Adventure",
@@ -973,7 +1035,7 @@
         "malScoringUsers": null,
         "popularity": 354511,
         "favourites": 12322,
-        "trending": 3,
+        "trending": 7,
         "genres": [
           "Action",
           "Drama",
@@ -1014,9 +1076,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 376103,
+        "popularity": 376297,
         "favourites": 12052,
-        "trending": 16,
+        "trending": 9,
         "genres": [
           "Action",
           "Adventure",
@@ -1057,9 +1119,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 86106,
+        "popularity": 86170,
         "favourites": 2475,
-        "trending": 3,
+        "trending": 4,
         "genres": [
           "Action",
           "Adventure",
@@ -1080,10 +1142,41 @@
         "siteUrl": "https://myanimelist.net/anime/55830"
       }
     ],
+    "themeSongs": {
+      "openings": [],
+      "endings": []
+    },
+    "sourceMaterial": {
+      "source": "MANGA",
+      "title": "Jujutsu Kaisen",
+      "format": "MANGA",
+      "status": "FINISHED",
+      "volumes": 30,
+      "chapters": 272,
+      "malId": 113138
+    },
+    "ageRating": null,
+    "externalLinks": [
+      {
+        "site": "Official Site",
+        "url": "https://jujutsukaisen.jp/",
+        "category": "official"
+      },
+      {
+        "site": "X (Twitter)",
+        "url": "https://twitter.com/animejujutsu",
+        "category": "social"
+      },
+      {
+        "site": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/57658",
+        "category": "info"
+      }
+    ],
     "awards": [],
     "editorialSynopsis": {
       "summary": "Blending choreographed combat sequences and paranormal encounters, Jujutsu Kaisen: The Culling Game Part 1 stands out within Winter 2026 as a compelling television anime series. Centered around Megumi Fushiguro, Yuuji Itadori, and Yuuta Okkotsu, the narrative explores key motifs such as curses, urban fantasy, and urban, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by MAPPA with direction by Shouta Goshozono and series composition from Hiroshi Seko, the production spans a single-cour structure spanning 12 episodes at roughly 24 minutes each. It holds widespread critical acclaim with an 86% average rating across 606,264 tracked viewers and 323,644 community favorites.",
+      "productionBrief": "Animated by MAPPA with direction by Shouta Goshozono and series composition from Hiroshi Seko, the production spans a single-cour structure spanning 12 episodes at roughly 24 minutes each. It holds widespread critical acclaim with an 86% average rating across 606,457 tracked viewers and 323,787 community favorites.",
       "watchOrderGuide": "Watch Order Note: This installment continues directly from \"Jujutsu Kaisen Season 2\". Viewers should finish the preceding entry first before proceeding onward to \"Jujutsu Kaisen: The Culling Game Part 2\".",
       "highlights": [
         "Primary Profile: Action · Shounen · Supernatural",
@@ -1746,5 +1839,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "44b390b14415a682"
+  "contentHash": "c956620425672cd0"
 }
