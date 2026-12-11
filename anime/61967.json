@@ -5,16 +5,18 @@
   "status": "RELEASING",
   "isComplete": true,
   "createdAt": "2026-11-28T15:37:39.821Z",
-  "updatedAt": "2026-11-28T16:40:38.040Z",
+  "updatedAt": "2026-12-11T08:06:29.915Z",
   "completeness": {
     "episodeCount": 12,
-    "episodeStillsCount": 9,
-    "episodeOverviewsCount": 8,
+    "episodeStillsCount": 11,
+    "episodeOverviewsCount": 10,
     "providersCount": 3,
     "hasTitleLogo": true,
     "hasBackdrop": true,
     "hasWatchOrder": true,
     "watchOrderStepsCount": 2,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
     "seasonKeys": []
   },
   "detail": {
@@ -36,11 +38,11 @@
     "meanScore": 89,
     "malScore": 8.89,
     "malRank": 26,
-    "malPopularityRank": 1533,
-    "malMembers": 185795,
-    "malScoringUsers": 24942,
-    "popularity": 185795,
-    "favourites": 24942,
+    "malPopularityRank": 1489,
+    "malMembers": 192928,
+    "malScoringUsers": 27881,
+    "popularity": 192928,
+    "favourites": 27881,
     "trending": 0,
     "genres": [
       "Action",
@@ -57,9 +59,9 @@
       "Studio Pierrot"
     ],
     "nextAiringEpisode": {
-      "airingAt": 1796479200,
-      "episode": 10,
-      "timeUntilAiring": 595164
+      "airingAt": 1797084000,
+      "episode": 11,
+      "timeUntilAiring": 107617
     },
     "siteUrl": "https://myanimelist.net/anime/61967",
     "tags": [
@@ -207,6 +209,16 @@
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n123286-TfHayiK4hqbk.png"
       },
       {
+        "characterId": 124433,
+        "characterName": "Finral Roulacase",
+        "characterNative": "フィンラル・ルーラケイス",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b124433-QyoZrgIUsSpd.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Jun Fukuyama",
+        "voiceActorNative": "福山潤",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95086-cwKYmhOFNtH5.png"
+      },
+      {
         "characterId": 124434,
         "characterName": "Charlotte Roselei",
         "characterNative": "シャーロット・ローズレイ",
@@ -227,6 +239,36 @@
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95006-hoLuiZANeD3Q.png"
       },
       {
+        "characterId": 124437,
+        "characterName": "Klaus Lunettes",
+        "characterNative": "クラウス・リュネット",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b124437-3C1plJbD8jSn.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Takuma Terashima",
+        "voiceActorNative": "寺島拓篤",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95494-HetCpJKbDy1B.png"
+      },
+      {
+        "characterId": 124438,
+        "characterName": "Mimosa Vermillion",
+        "characterNative": "ミモザ・ヴァーミリオン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b124438-nTvKfJaMD4d5.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Asuka Nishi",
+        "voiceActorNative": "西明日香",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n105707-PoRJUc5rbNbv.jpg"
+      },
+      {
+        "characterId": 124439,
+        "characterName": "Magna Swing",
+        "characterNative": "マグナ・スウィング",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b124439-EqjbyC8GOKW0.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Genki Muro",
+        "voiceActorNative": "室元気",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n108055-xpbp6CAEStk2.jpg"
+      },
+      {
         "characterId": 124440,
         "characterName": "Yami Sukehiro",
         "characterNative": "ヤミ・スケヒロ",
@@ -245,6 +287,26 @@
         "voiceActorName": "Kousuke Toriumi",
         "voiceActorNative": "鳥海浩輔",
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95097-BhSegy6KBLbE.png"
+      },
+      {
+        "characterId": 124447,
+        "characterName": "Charmy Pappitson",
+        "characterNative": "チャーミー・パピットソン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b124447-2J1PKMgWETNT.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kiyono Yasuno",
+        "voiceActorNative": "安野希世乃",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n107711-xaS7giEK9UIU.png"
+      },
+      {
+        "characterId": 124449,
+        "characterName": "Luck Voltia",
+        "characterNative": "ラック・ボルティア",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b124449-yLXJfZah72SL.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Ayumu Murase",
+        "voiceActorNative": "村瀬歩",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n110919-zz5dq39kyzNC.png"
       },
       {
         "characterId": 124456,
@@ -277,6 +339,16 @@
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95655-cR519BXmteKA.png"
       },
       {
+        "characterId": 124459,
+        "characterName": "Zora Ideale",
+        "characterNative": "ゾラ・イデアーレ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b124459-UggsjRUfNtko.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Hikaru Midorikawa",
+        "voiceActorNative": "緑川光",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95112-c275OLptkSYO.png"
+      },
+      {
         "characterId": 124460,
         "characterName": "Sekke Bronzazza",
         "characterNative": "セッケ・ブロンザッザ",
@@ -285,16 +357,6 @@
         "voiceActorName": "Ryouta Oosaka",
         "voiceActorNative": "逢坂良太",
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n110743-k2SgQwU0JD33.png"
-      },
-      {
-        "characterId": 124477,
-        "characterName": "Rades Spirito",
-        "characterNative": "ラデス・スピーリト",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b124477-wKePCmpoa3e0.png",
-        "role": "SUPPORTING",
-        "voiceActorName": null,
-        "voiceActorNative": null,
-        "voiceActorImage": null
       }
     ],
     "relations": [
@@ -409,7 +471,7 @@
         "thumbnail": "https://image.tmdb.org/t/p/w500/bwqFZHqtTh4Qxat8tzcNQEi1lsS.jpg",
         "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
         "site": "Crunchyroll",
-        "overview": null,
+        "overview": "Yuno finishes his battle with Zenon.",
         "runtime": 24,
         "airingAt": 1795824000,
         "isUpcoming": false,
@@ -417,24 +479,24 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 10 - Episode 10",
-        "thumbnail": null,
+        "title": "Episode 10 - Slash of the Unchosen",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8Y0ijXEJHt07JNf40Js4NDIJY0n.jpg",
         "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
         "site": "Crunchyroll",
-        "overview": null,
-        "runtime": 25,
+        "overview": "The gate to the second level of the underworld opens.",
+        "runtime": 24,
         "airingAt": 1796428800,
-        "isUpcoming": true,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       },
       {
         "title": "Episode 11 - Episode 11",
-        "thumbnail": null,
+        "thumbnail": "https://artworks.thetvdb.com/banners/v4/episode/12006285/screencap/6b1ab4a95757d.jpg",
         "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
         "site": "Crunchyroll",
         "overview": null,
-        "runtime": 25,
+        "runtime": 24,
         "airingAt": 1797033600,
         "isUpcoming": true,
         "inSiteEmbedUrl": null,
@@ -526,9 +588,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 744996,
-        "favourites": 42473,
-        "trending": 27,
+        "popularity": 747904,
+        "favourites": 42623,
+        "trending": 21,
         "genres": [
           "Action",
           "Adventure",
@@ -571,9 +633,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 126734,
-        "favourites": 4246,
-        "trending": 6,
+        "popularity": 127875,
+        "favourites": 4261,
+        "trending": 5,
         "genres": [
           "Action",
           "Adventure",
@@ -592,48 +654,6 @@
         ],
         "nextAiringEpisode": null,
         "siteUrl": "https://myanimelist.net/anime/59983"
-      },
-      {
-        "id": 269,
-        "idMal": 269,
-        "anilistId": 269,
-        "title": "Bleach",
-        "romajiTitle": "BLEACH",
-        "nativeTitle": "BLEACH",
-        "titleLogo": null,
-        "format": "TV",
-        "status": "FINISHED",
-        "description": "Ichigo Kurosaki is a rather normal high school student apart from the fact he has the ability to see ghosts. This ability never impacted his life in a major way until the day he encounters the Shinigami Kuchiki Rukia, who saves him and his family's lives from a Hollow, a corrupt spirit that devours human souls. \n\nWounded during the fight against the Hollow, Rukia chooses the only option available to defeat the monster and passes her Shinigami powers to Ichigo. Now forced to act as a substitute until Rukia recovers, Ichigo hunts down the Hollows that plague his town.",
-        "season": "FALL",
-        "seasonYear": 2004,
-        "episodes": 366,
-        "duration": 24,
-        "averageScore": 79,
-        "meanScore": 79,
-        "malScore": null,
-        "malRank": null,
-        "malPopularityRank": null,
-        "malMembers": null,
-        "malScoringUsers": null,
-        "popularity": 540522,
-        "favourites": 33506,
-        "trending": 63,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Supernatural"
-        ],
-        "source": "MANGA",
-        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx269-d2GmRkJbMopq.png",
-        "heroPoster": null,
-        "coverColor": "#f1a150",
-        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/269-08ar2HJOUAuL.jpg",
-        "bannerSrcSet": null,
-        "studios": [
-          "Studio Pierrot"
-        ],
-        "nextAiringEpisode": null,
-        "siteUrl": "https://myanimelist.net/anime/269"
       },
       {
         "id": 52211,
@@ -657,9 +677,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 300801,
-        "favourites": 7524,
-        "trending": 9,
+        "popularity": 302876,
+        "favourites": 7573,
+        "trending": 4,
         "genres": [
           "Action",
           "Comedy",
@@ -676,6 +696,48 @@
         ],
         "nextAiringEpisode": null,
         "siteUrl": "https://myanimelist.net/anime/52211"
+      },
+      {
+        "id": 269,
+        "idMal": 269,
+        "anilistId": 269,
+        "title": "Bleach",
+        "romajiTitle": "BLEACH",
+        "nativeTitle": "BLEACH",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "Ichigo Kurosaki is a rather normal high school student apart from the fact he has the ability to see ghosts. This ability never impacted his life in a major way until the day he encounters the Shinigami Kuchiki Rukia, who saves him and his family's lives from a Hollow, a corrupt spirit that devours human souls. \n\nWounded during the fight against the Hollow, Rukia chooses the only option available to defeat the monster and passes her Shinigami powers to Ichigo. Now forced to act as a substitute until Rukia recovers, Ichigo hunts down the Hollows that plague his town.",
+        "season": "FALL",
+        "seasonYear": 2004,
+        "episodes": 366,
+        "duration": 24,
+        "averageScore": 79,
+        "meanScore": 79,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 543124,
+        "favourites": 33717,
+        "trending": 47,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Supernatural"
+        ],
+        "source": "MANGA",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx269-d2GmRkJbMopq.png",
+        "heroPoster": null,
+        "coverColor": "#f1a150",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/269-08ar2HJOUAuL.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "Studio Pierrot"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/269"
       },
       {
         "id": 6702,
@@ -699,9 +761,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 388611,
-        "favourites": 14509,
-        "trending": 18,
+        "popularity": 390044,
+        "favourites": 14570,
+        "trending": 15,
         "genres": [
           "Action",
           "Adventure",
@@ -720,49 +782,6 @@
         ],
         "nextAiringEpisode": null,
         "siteUrl": "https://myanimelist.net/anime/6702"
-      },
-      {
-        "id": 38671,
-        "idMal": 38671,
-        "anilistId": 105310,
-        "title": "Fire Force",
-        "romajiTitle": "Enen no Shouboutai",
-        "nativeTitle": "炎炎ノ消防隊",
-        "titleLogo": null,
-        "format": "TV",
-        "status": "FINISHED",
-        "description": "Year 198 of the Solar Era in Tokyo, special fire brigades are fighting against a phenomenon called spontaneous human combustion where human beings are turned into living infernos called \"Infernals.” While the Infernals are first-generation cases of spontaneous human combustion, later generations possess the ability to manipulate flames while retaining human form. Shinra Kusakabe, a youth who gained the nickname Devil’s Footprints for his ability to ignite his feet at will, joins the Special Fire Force Company 8 which composes of other flames users as they work to extinguish any Infernals they encounter. As a faction that is creating Infernals appears, Shinra begins to uncover the truth behind a mysterious fire that caused the death of his family twelve years ago.\n\n (Source: Official Website)",
-        "season": "SUMMER",
-        "seasonYear": 2019,
-        "episodes": 24,
-        "duration": 24,
-        "averageScore": 76,
-        "meanScore": 76,
-        "malScore": null,
-        "malRank": null,
-        "malPopularityRank": null,
-        "malMembers": null,
-        "malScoringUsers": null,
-        "popularity": 496113,
-        "favourites": 13052,
-        "trending": 8,
-        "genres": [
-          "Action",
-          "Drama",
-          "Sci-Fi",
-          "Supernatural"
-        ],
-        "source": "MANGA",
-        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx105310-2PKUvoaA6fTn.jpg",
-        "heroPoster": null,
-        "coverColor": "#f1bb28",
-        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/105310-ygGL9yweZM2Q.jpg",
-        "bannerSrcSet": null,
-        "studios": [
-          "david production"
-        ],
-        "nextAiringEpisode": null,
-        "siteUrl": "https://myanimelist.net/anime/38671"
       },
       {
         "id": 55813,
@@ -786,9 +805,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 190030,
-        "favourites": 3744,
-        "trending": 8,
+        "popularity": 191341,
+        "favourites": 3778,
+        "trending": 7,
         "genres": [
           "Action",
           "Comedy",
@@ -805,6 +824,49 @@
         ],
         "nextAiringEpisode": null,
         "siteUrl": "https://myanimelist.net/anime/55813"
+      },
+      {
+        "id": 38671,
+        "idMal": 38671,
+        "anilistId": 105310,
+        "title": "Fire Force",
+        "romajiTitle": "Enen no Shouboutai",
+        "nativeTitle": "炎炎ノ消防隊",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "Year 198 of the Solar Era in Tokyo, special fire brigades are fighting against a phenomenon called spontaneous human combustion where human beings are turned into living infernos called \"Infernals.” While the Infernals are first-generation cases of spontaneous human combustion, later generations possess the ability to manipulate flames while retaining human form. Shinra Kusakabe, a youth who gained the nickname Devil’s Footprints for his ability to ignite his feet at will, joins the Special Fire Force Company 8 which composes of other flames users as they work to extinguish any Infernals they encounter. As a faction that is creating Infernals appears, Shinra begins to uncover the truth behind a mysterious fire that caused the death of his family twelve years ago.\n\n (Source: Official Website)",
+        "season": "SUMMER",
+        "seasonYear": 2019,
+        "episodes": 24,
+        "duration": 24,
+        "averageScore": 76,
+        "meanScore": 76,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 498050,
+        "favourites": 13097,
+        "trending": 5,
+        "genres": [
+          "Action",
+          "Drama",
+          "Sci-Fi",
+          "Supernatural"
+        ],
+        "source": "MANGA",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx105310-2PKUvoaA6fTn.jpg",
+        "heroPoster": null,
+        "coverColor": "#f1bb28",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/105310-ygGL9yweZM2Q.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "david production"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/38671"
       },
       {
         "id": 41467,
@@ -828,9 +890,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 216798,
-        "favourites": 12264,
-        "trending": 5,
+        "popularity": 218119,
+        "favourites": 12334,
+        "trending": 8,
         "genres": [
           "Action",
           "Adventure",
@@ -870,9 +932,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 185514,
-        "favourites": 5897,
-        "trending": 6,
+        "popularity": 187016,
+        "favourites": 5938,
+        "trending": 2,
         "genres": [
           "Action",
           "Comedy",
@@ -914,9 +976,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 189230,
-        "favourites": 4674,
-        "trending": 5,
+        "popularity": 189764,
+        "favourites": 4687,
+        "trending": 3,
         "genres": [
           "Action",
           "Adventure",
@@ -934,6 +996,48 @@
         ],
         "nextAiringEpisode": null,
         "siteUrl": "https://myanimelist.net/anime/22043"
+      },
+      {
+        "id": 60636,
+        "idMal": 60636,
+        "anilistId": 185874,
+        "title": "BLEACH: Thousand-Year Blood War - The Calamity",
+        "romajiTitle": "BLEACH: Sennen Kessen-hen - Kashin-tan",
+        "nativeTitle": "BLEACH 千年血戦篇-禍進譚-",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "Destruction looms at the end of the Thousand-Year Blood War between the Soul Reapers and Quincies… as the death of the Soul King mirrors the collapse of the Three Worlds, distortions and omens of destruction start to appear in all realms. \n\nFierce battles erupt throughout the Wahr Welt between the Thirteen Court Guard Squads and the Royal Guard. Ichigo learns about Uryuu's true intentions and renews his determination to protect the world together, as friends who trust each other. Yhwach has surpassed even his own ability, The Almighty...\n\nThe fierce battle for the survival of the Three Worlds approaches its end. Beyond the chaos of calamity, what lies in wait—despair or hope?\n\n(Source: VIZ Media, edited)",
+        "season": "SUMMER",
+        "seasonYear": 2026,
+        "episodes": 10,
+        "duration": 24,
+        "averageScore": 88,
+        "meanScore": 88,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 104527,
+        "favourites": 5051,
+        "trending": 13,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Supernatural"
+        ],
+        "source": "MANGA",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185874-aU3e6tBT6wwA.jpg",
+        "heroPoster": null,
+        "coverColor": null,
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185874-IdGyh1EBG91I.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "PIERROT FILMS"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/60636"
       },
       {
         "id": 21,
@@ -957,9 +1061,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 773789,
-        "favourites": 111295,
-        "trending": 198,
+        "popularity": 776698,
+        "favourites": 111602,
+        "trending": 97,
         "genres": [
           "Action",
           "Adventure",
@@ -979,59 +1083,46 @@
         "nextAiringEpisode": {
           "airingAt": 1798985760,
           "episode": 1181,
-          "timeUntilAiring": 3101724
+          "timeUntilAiring": 2009377
         },
         "siteUrl": "https://myanimelist.net/anime/21"
-      },
-      {
-        "id": 35972,
-        "idMal": 35972,
-        "anilistId": 99749,
-        "title": "Fairy Tail Final Season",
-        "romajiTitle": "FAIRY TAIL (2018)",
-        "nativeTitle": "FAIRY TAIL (2018)",
-        "titleLogo": null,
-        "format": "TV",
-        "status": "FINISHED",
-        "description": "Fairy Tail has been disbanded. A year later, Lucy comes into contact with Natsu and Happy. The three of them try to find the other former members' whereabouts to reconstruct the guild as they seek the real reason behind the guild's disbandment.\n\n(Source: Anime News Network)",
-        "season": "FALL",
-        "seasonYear": 2018,
-        "episodes": 51,
-        "duration": 24,
-        "averageScore": 75,
-        "meanScore": 75,
-        "malScore": null,
-        "malRank": null,
-        "malPopularityRank": null,
-        "malMembers": null,
-        "malScoringUsers": null,
-        "popularity": 144389,
-        "favourites": 4052,
-        "trending": 1,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Comedy",
-          "Fantasy"
-        ],
-        "source": "MANGA",
-        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx99749-tvz2LCPdMyrp.jpg",
-        "heroPoster": null,
-        "coverColor": "#0d6be4",
-        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/99749-8rflrxLAcLai.jpg",
-        "bannerSrcSet": null,
-        "studios": [
-          "A-1 Pictures",
-          "Bridge",
-          "CloverWorks"
-        ],
-        "nextAiringEpisode": null,
-        "siteUrl": "https://myanimelist.net/anime/35972"
       }
     ],
+    "themeSongs": {
+      "openings": [],
+      "endings": []
+    },
+    "sourceMaterial": {
+      "source": "MANGA",
+      "title": "Black Clover",
+      "format": "MANGA",
+      "status": "FINISHED",
+      "volumes": 38,
+      "chapters": 392,
+      "malId": 86337
+    },
+    "ageRating": null,
+    "externalLinks": [
+      {
+        "site": "Official Site",
+        "url": "http://bclover.jp/",
+        "category": "official"
+      },
+      {
+        "site": "X (Twitter)",
+        "url": "https://twitter.com/bclover_PR",
+        "category": "social"
+      },
+      {
+        "site": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/61967",
+        "category": "info"
+      }
+    ],
+    "awards": [],
     "editorialSynopsis": {
       "summary": "Set apart by relentless kinetic momentum and arcane lore across richly imagined realms, Black Clover Season 2 delivers a focused television anime series experience from Fall 2026. Centered around Noelle Silva, Yuno, and Asta, the narrative explores key motifs such as magic, male protagonist, and shounen, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by Studio Pierrot with direction by Ayataka Tanemura, series composition from Keiichirou Oochi, and an original score composed by Minako Seki, the production spans an ongoing serialized format averaging 24 minutes per installment. It holds widespread critical acclaim with an 89% average rating across 185,795 tracked viewers and 24,942 community favorites.",
+      "productionBrief": "Animated by Studio Pierrot with direction by Ayataka Tanemura, series composition from Keiichirou Oochi, and an original score composed by Minako Seki, the production spans an ongoing serialized format averaging 24 minutes per installment. It holds widespread critical acclaim with an 89% average rating across 192,928 tracked viewers and 27,881 community favorites.",
       "watchOrderGuide": "Watch Order Note: Catch up with \"Black Clover\" prior to starting Black Clover Season 2 so returning character arcs and world events carry full weight.",
       "highlights": [
         "Primary Profile: Action · Fantasy · Shounen",
@@ -1529,5 +1620,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "9680ad0ac9e3b8cb"
+  "contentHash": "0829b9f0701944b5"
 }
