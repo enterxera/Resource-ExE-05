@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-29T00:18:58.849Z",
-  "updatedAt": "2026-11-29T00:18:58.849Z",
+  "updatedAt": "2026-12-11T08:05:46.816Z",
   "completeness": {
     "episodeCount": 37,
     "episodeStillsCount": 37,
@@ -15,6 +15,8 @@
     "hasBackdrop": true,
     "hasWatchOrder": true,
     "watchOrderStepsCount": 1,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
     "seasonKeys": []
   },
   "detail": {
@@ -35,12 +37,12 @@
     "averageScore": 86,
     "meanScore": 86,
     "malScore": 8.62,
-    "malRank": 103,
+    "malRank": 102,
     "malPopularityRank": 2,
-    "malMembers": 4396289,
-    "malScoringUsers": 3070487,
-    "popularity": 4396289,
-    "favourites": 3070487,
+    "malMembers": 4401196,
+    "malScoringUsers": 3073826,
+    "popularity": 4401196,
+    "favourites": 3073826,
     "trending": 0,
     "genres": [
       "Psychological",
@@ -77,11 +79,11 @@
         "rank": 91
       },
       {
-        "name": "Male Protagonist",
+        "name": "Noir",
         "rank": 90
       },
       {
-        "name": "Noir",
+        "name": "Male Protagonist",
         "rank": 90
       },
       {
@@ -234,6 +236,36 @@
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95004-qWQQHGzY3wqr.png"
       },
       {
+        "characterId": 1906,
+        "characterName": "Touta Matsuda",
+        "characterNative": "松田桃太",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/n1906-JCWKEGGook3Z.png",
+        "role": "MAIN",
+        "voiceActorName": "Ryou Naitou",
+        "voiceActorNative": "内藤玲",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95293-WMdddQNhHOt1.jpg"
+      },
+      {
+        "characterId": 1927,
+        "characterName": "Souichirou Yagami",
+        "characterNative": "夜神総一郎",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b1927-iaIWrFITyeJw.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Naoya Uchida",
+        "voiceActorNative": "内田直哉",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95338-hoqbedi0LHZf.png"
+      },
+      {
+        "characterId": 3767,
+        "characterName": "Shuuichi Aizawa",
+        "characterNative": "相沢周市",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/n3767-pSbmazo2I7ZD.png",
+        "role": "MAIN",
+        "voiceActorName": "Keiji Fujiwara",
+        "voiceActorNative": "藤原啓治",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95063-xAsEUzspuLMG.jpg"
+      },
+      {
         "characterId": 1904,
         "characterName": "Teru Mikami",
         "characterNative": "魅上照",
@@ -254,26 +286,6 @@
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95294-AN7KQALYLR9w.jpg"
       },
       {
-        "characterId": 1906,
-        "characterName": "Touta Matsuda",
-        "characterNative": "松田桃太",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/n1906-JCWKEGGook3Z.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Ryou Naitou",
-        "voiceActorNative": "内藤玲",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95293-WMdddQNhHOt1.jpg"
-      },
-      {
-        "characterId": 1927,
-        "characterName": "Souichirou Yagami",
-        "characterNative": "夜神総一郎",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b1927-iaIWrFITyeJw.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Naoya Uchida",
-        "voiceActorNative": "内田直哉",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95338-hoqbedi0LHZf.png"
-      },
-      {
         "characterId": 1928,
         "characterName": "Kyosuke Higuchi",
         "characterNative": "火口卿介",
@@ -292,6 +304,56 @@
         "voiceActorName": "Hirofumi Nojima",
         "voiceActorNative": "野島裕史",
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95341-SOsBuzcMtYe8.png"
+      },
+      {
+        "characterId": 1930,
+        "characterName": "Arayoshi Hatori",
+        "characterNative": "葉鳥新義",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/n1930-1ILYLHyqkMQb.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yukitoshi Tokumoto",
+        "voiceActorNative": "徳本恭敏",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95806-LcRWC7JTOFnx.jpg"
+      },
+      {
+        "characterId": 1931,
+        "characterName": "Masahiko Kida",
+        "characterNative": "樹多正彦",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/n1931-kJH9pspSPKMJ.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Masaki Aizawa",
+        "voiceActorNative": "相沢まさき",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95807-aXQRtwu8StXS.jpg"
+      },
+      {
+        "characterId": 1932,
+        "characterName": "Tierry Morello",
+        "characterNative": "ティエリ・モレロ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/n1932-eeWL3KSOTlVx.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Takuya Kirimoto",
+        "voiceActorNative": "桐本拓哉",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95296-fYLp5Ff3eDI3.png"
+      },
+      {
+        "characterId": 1933,
+        "characterName": "Mary Kenwood",
+        "characterNative": "メリー・ケンウッド",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/n1933-WNDtxqOr1d51.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Miki Nagasawa",
+        "voiceActorNative": "長沢美樹",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95209-9RHgLGkMrska.png"
+      },
+      {
+        "characterId": 2179,
+        "characterName": "Quillsh Wammy",
+        "characterNative": "キルシュワイミー",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/n2179-qF49l5qEurt5.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kiyoshi Kobayashi",
+        "voiceActorNative": "小林清志",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95339-lEIGi2vIa2hN.png"
       }
     ],
     "relations": [
@@ -339,7 +401,7 @@
       },
       {
         "title": "Episode 3 - Dealings",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/k0g0yiL74LSp8JodQVjted6YMJf.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uPXAfzDIM5GsRAGblVh0to7IWGz.jpg",
         "url": "https://www.youtube.com/watch?v=LbnuvvHjfNE&list=PLDDFkfLheQ9hzlWtnCSla1DicLZkllriY",
         "site": "vizmedia",
         "overview": "Ryuk, the Shinigami, or god of death, who dropped the Death Note into the human world, warns Light that someone is on his trail. Light is troubled that he can’t find out the identity of his tracker, and Ryuk suggests an amazing deal...",
@@ -375,7 +437,7 @@
       },
       {
         "title": "Episode 6 - Unraveling",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/5J62ABo9G1OrTYbLeShozI5uBwg.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bveAkdNB4pUVI83EZKkzXU2s67H.jpg",
         "url": "https://www.youtube.com/watch?v=4p6ZFEfqO88&list=PLDDFkfLheQ9hzlWtnCSla1DicLZkllriY",
         "site": "vizmedia",
         "overview": "Light meets a woman at the Police Department with an urgent message for the Kira task force. As son of the chief investigator, Light listens to her story, and is startled to discover she may have information that could lead to his arrest.",
@@ -387,7 +449,7 @@
       },
       {
         "title": "Episode 7 - Overcast",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/1VouuwwuJmZa2j5RbNTV62qQy3J.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/Agh1CzWSniQtZdKX74W0ApiloXi.jpg",
         "url": "https://www.youtube.com/watch?v=6-l9g0nmAgI&list=PLDDFkfLheQ9hzlWtnCSla1DicLZkllriY",
         "site": "vizmedia",
         "overview": "Light uses the Death Note to try to get rid of the woman who could get him captured, and is shocked when it doesn’t work. Realizing she must have given him an alias, he’s only got minutes to find out her real name before she tells her story to the task force.",
@@ -399,7 +461,7 @@
       },
       {
         "title": "Episode 8 - Glare",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/smXhV1fvWJrDtGB1MV8N3lIt5JY.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cgRdDVEuy9qpmdsghRaSl4WCykQ.jpg",
         "url": "https://www.youtube.com/watch?v=VYUs0kqRHBU&list=PLDDFkfLheQ9hzlWtnCSla1DicLZkllriY",
         "site": "vizmedia",
         "overview": "L insists on setting up bugs and cameras in the homes of Chief Yagami and Deputy Director Kitamura—whom Raye Penber was tracking. But Light is a step ahead as usual—he knows he’s being watched.",
@@ -423,7 +485,7 @@
       },
       {
         "title": "Episode 10 - Doubt",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/iaXRsMzritInUDbQGUXG3ej3sTS.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xtiH3MHFPSG436nzIxZODcU38zk.jpg",
         "url": "https://www.youtube.com/watch?v=67feMD69oS8&list=PLDDFkfLheQ9hzlWtnCSla1DicLZkllriY",
         "site": "vizmedia",
         "overview": "L's suspicion of Light deepens, compelling him to invite Light into the investigation. But then a phone call alerts them that Soichiro Yagami has suffered a heart attack!",
@@ -591,7 +653,7 @@
       },
       {
         "title": "Episode 24 - Revival",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/CKYPx0O7WMESZysE6XbxauKky3.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lpTHx9b39t5ouwlqzb3MFY3jPmU.jpg",
         "url": "https://www.crunchyroll.com/death-note/episode-24-revival-791692",
         "site": "Crunchyroll",
         "overview": "While Higuchi is finally captured, Light inadvertently regains his memories as Kira.",
@@ -711,7 +773,7 @@
       },
       {
         "title": "Episode 34 - Vigilance",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/pJgzs8RJXFI1TD6Jp5kwbz65kqV.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ePBYKn0Y1OFH1PRy7KmvbSde82W.jpg",
         "url": "https://www.crunchyroll.com/death-note/episode-34-vigilance-791712",
         "site": "Crunchyroll",
         "overview": "Aizawa figures out what's going on and tells Near, who already knows about the notes. Near instructs Aizawa to continue watching Light, and then puts in motion a plan to separate Misa from Light.",
@@ -1061,9 +1123,9 @@
         "malScore": 8.71,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 2528698,
+        "malMembers": 2531624,
         "malScoringUsers": null,
-        "popularity": 2528698,
+        "popularity": 2531624,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1107,9 +1169,9 @@
         "malScore": 8.9,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 1377661,
+        "malMembers": 1380286,
         "malScoringUsers": null,
-        "popularity": 1377661,
+        "popularity": 1380286,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1121,7 +1183,7 @@
           "Suspense"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/10/18793l.webp",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/10/18793l.jpg",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -1152,9 +1214,9 @@
         "malScore": 8.08,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 1308454,
+        "malMembers": 1309804,
         "malScoringUsers": null,
-        "popularity": 1308454,
+        "popularity": 1309804,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1164,7 +1226,7 @@
           "Suspense"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1417/117422l.webp",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1417/117422l.jpg",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -1195,9 +1257,9 @@
         "malScore": 7.37,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 2167544,
+        "malMembers": 2169056,
         "malScoringUsers": null,
-        "popularity": 2167544,
+        "popularity": 2169056,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1242,9 +1304,9 @@
         "malScore": 8.32,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 1774534,
+        "malMembers": 1775914,
         "malScoringUsers": null,
-        "popularity": 1774534,
+        "popularity": 1775914,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1288,9 +1350,9 @@
         "malScore": 8.17,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 522587,
+        "malMembers": 523275,
         "malScoringUsers": null,
-        "popularity": 522587,
+        "popularity": 523275,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1303,7 +1365,7 @@
           "Suspense"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1464/108330l.webp",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1464/108330l.jpg",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -1334,9 +1396,9 @@
         "malScore": 8.92,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 1997365,
+        "malMembers": 1999526,
         "malScoringUsers": null,
-        "popularity": 1997365,
+        "popularity": 1999526,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1379,9 +1441,9 @@
         "malScore": 8.13,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 1948812,
+        "malMembers": 1950291,
         "malScoringUsers": null,
-        "popularity": 1948812,
+        "popularity": 1950291,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1424,9 +1486,9 @@
         "malScore": 8.32,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 261089,
+        "malMembers": 261313,
         "malScoringUsers": null,
-        "popularity": 261089,
+        "popularity": 261313,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1469,9 +1531,9 @@
         "malScore": 8.46,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 2195348,
+        "malMembers": 2197415,
         "malScoringUsers": null,
-        "popularity": 2195348,
+        "popularity": 2197415,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1515,8 +1577,8 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 511469,
-        "favourites": 18556,
+        "popularity": 513251,
+        "favourites": 18629,
         "trending": 10,
         "genres": [
           "Action",
@@ -1559,9 +1621,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 125056,
-        "favourites": 2226,
-        "trending": 3,
+        "popularity": 125467,
+        "favourites": 2230,
+        "trending": 1,
         "genres": [
           "Drama",
           "Horror",
@@ -1583,10 +1645,36 @@
         "siteUrl": "https://myanimelist.net/anime/41619"
       }
     ],
+    "themeSongs": {
+      "openings": [],
+      "endings": []
+    },
+    "sourceMaterial": {
+      "source": "MANGA",
+      "title": "Death Note",
+      "format": "MANGA",
+      "status": "FINISHED",
+      "volumes": 12,
+      "chapters": 108,
+      "malId": 21
+    },
+    "ageRating": null,
+    "externalLinks": [
+      {
+        "site": "Official Site",
+        "url": "http://www.ntv.co.jp/deathnote/",
+        "category": "official"
+      },
+      {
+        "site": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/1535",
+        "category": "info"
+      }
+    ],
     "awards": [],
     "editorialSynopsis": {
       "summary": "Set apart by deep psychological introspection and otherworldly phenomena bleeding into daily life, Death Note delivers a focused television anime series experience from Fall 2006. Centered around L Lawliet, Ryuk, and Light Yagami, the narrative explores key motifs such as crime, detective, and anti-hero, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by Madhouse with direction by Tetsurou Araki and series composition from Toshiki Inoue, the production spans a 37-episode structure spanning 37 episodes at roughly 23 minutes each. It holds widespread critical acclaim with an 86% average rating across 4,396,289 tracked viewers and 3,070,487 community favorites.",
+      "productionBrief": "Animated by Madhouse with direction by Tetsurou Araki and series composition from Toshiki Inoue, the production spans a 37-episode structure spanning 37 episodes at roughly 23 minutes each. It holds widespread critical acclaim with an 86% average rating across 4,401,196 tracked viewers and 3,073,826 community favorites.",
       "watchOrderGuide": "Watch Order Note: Death Note stands as a self-contained tv entry—no prior franchise viewing is required before watching Episode 1.",
       "highlights": [
         "Primary Profile: Psychological · Shounen · Supernatural",
@@ -1706,5 +1794,5 @@
     "companions": []
   },
   "seasonEpisodes": {},
-  "contentHash": "ab3a4eb0821f3d15"
+  "contentHash": "6cf1f1f52dccfb84"
 }
