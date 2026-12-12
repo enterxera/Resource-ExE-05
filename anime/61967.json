@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": true,
   "createdAt": "2026-11-28T15:37:39.821Z",
-  "updatedAt": "2026-12-11T09:35:49.712Z",
+  "updatedAt": "2026-12-12T06:24:20.733Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 11,
@@ -38,11 +38,11 @@
     "meanScore": 89,
     "malScore": 8.89,
     "malRank": 26,
-    "malPopularityRank": 1489,
-    "malMembers": 192946,
-    "malScoringUsers": 27892,
-    "popularity": 192946,
-    "favourites": 27892,
+    "malPopularityRank": 1487,
+    "malMembers": 193335,
+    "malScoringUsers": 28075,
+    "popularity": 193335,
+    "favourites": 28075,
     "trending": 0,
     "genres": [
       "Action",
@@ -61,7 +61,7 @@
     "nextAiringEpisode": {
       "airingAt": 1797084000,
       "episode": 11,
-      "timeUntilAiring": 103068
+      "timeUntilAiring": 27345
     },
     "siteUrl": "https://myanimelist.net/anime/61967",
     "tags": [
@@ -101,7 +101,7 @@
     "trailer": {
       "id": "4MYo8FfiXMA",
       "site": "youtube",
-      "thumbnail": null
+      "thumbnail": "https://i.ytimg.com/vi/4MYo8FfiXMA/hqdefault.jpg"
     },
     "staff": [
       {
@@ -588,9 +588,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 747904,
-        "favourites": 42623,
-        "trending": 21,
+        "popularity": 748128,
+        "favourites": 42631,
+        "trending": 34,
         "genres": [
           "Action",
           "Adventure",
@@ -634,8 +634,8 @@
         "malMembers": null,
         "malScoringUsers": null,
         "popularity": 127957,
-        "favourites": 4261,
-        "trending": 5,
+        "favourites": 4259,
+        "trending": 7,
         "genres": [
           "Action",
           "Adventure",
@@ -677,9 +677,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 302876,
-        "favourites": 7573,
-        "trending": 4,
+        "popularity": 303029,
+        "favourites": 7574,
+        "trending": 10,
         "genres": [
           "Action",
           "Comedy",
@@ -719,9 +719,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 543124,
-        "favourites": 33717,
-        "trending": 47,
+        "popularity": 543328,
+        "favourites": 33735,
+        "trending": 55,
         "genres": [
           "Action",
           "Adventure",
@@ -761,9 +761,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 390044,
-        "favourites": 14570,
-        "trending": 15,
+        "popularity": 390140,
+        "favourites": 14575,
+        "trending": 13,
         "genres": [
           "Action",
           "Adventure",
@@ -805,9 +805,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 191341,
-        "favourites": 3778,
-        "trending": 7,
+        "popularity": 191441,
+        "favourites": 3780,
+        "trending": 9,
         "genres": [
           "Action",
           "Comedy",
@@ -847,9 +847,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 498050,
+        "popularity": 498195,
         "favourites": 13097,
-        "trending": 5,
+        "trending": 11,
         "genres": [
           "Action",
           "Drama",
@@ -890,9 +890,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 218119,
-        "favourites": 12334,
-        "trending": 8,
+        "popularity": 218212,
+        "favourites": 12338,
+        "trending": 5,
         "genres": [
           "Action",
           "Adventure",
@@ -933,8 +933,8 @@
         "malMembers": null,
         "malScoringUsers": null,
         "popularity": 187131,
-        "favourites": 5938,
-        "trending": 2,
+        "favourites": 5940,
+        "trending": 9,
         "genres": [
           "Action",
           "Comedy",
@@ -976,9 +976,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 189764,
-        "favourites": 4687,
-        "trending": 3,
+        "popularity": 189804,
+        "favourites": 4688,
+        "trending": 5,
         "genres": [
           "Action",
           "Adventure",
@@ -1020,8 +1020,8 @@
         "malMembers": null,
         "malScoringUsers": null,
         "popularity": 104603,
-        "favourites": 5051,
-        "trending": 13,
+        "favourites": 5058,
+        "trending": 19,
         "genres": [
           "Action",
           "Adventure",
@@ -1061,9 +1061,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 776698,
-        "favourites": 111602,
-        "trending": 97,
+        "popularity": 776953,
+        "favourites": 111620,
+        "trending": 124,
         "genres": [
           "Action",
           "Adventure",
@@ -1083,7 +1083,7 @@
         "nextAiringEpisode": {
           "airingAt": 1798985760,
           "episode": 1181,
-          "timeUntilAiring": 2004828
+          "timeUntilAiring": 1929104
         },
         "siteUrl": "https://myanimelist.net/anime/21"
       }
@@ -1119,7 +1119,19 @@
         "category": "info"
       }
     ],
-    "awards": []
+    "awards": [],
+    "editorialSynopsis": {
+      "summary": "Set apart by relentless kinetic momentum and arcane lore across richly imagined realms, Black Clover Season 2 delivers a focused television anime series experience from Fall 2026. Centered around Noelle Silva, Yuno, and Asta, the narrative explores key motifs such as magic, male protagonist, and shounen, adapting a serialized manga property for the screen.",
+      "productionBrief": "Animated by Studio Pierrot with direction by Ayataka Tanemura, series composition from Keiichirou Oochi, and an original score composed by Minako Seki, the production spans an ongoing serialized format averaging 24 minutes per installment. It holds widespread critical acclaim with an 89% average rating across 193,335 tracked viewers and 28,075 community favorites.",
+      "watchOrderGuide": "Watch Order Note: Catch up with \"Black Clover\" prior to starting Black Clover Season 2 so returning character arcs and world events carry full weight.",
+      "highlights": [
+        "Primary Profile: Action · Fantasy · Shounen",
+        "Animation Studio: Studio Pierrot",
+        "Key Focus Cast: Noelle Silva, Yuno, Asta",
+        "Series Continuity: Direct sequel / continuation of Black Clover"
+      ],
+      "generatedBy": "EnterXEra Editorial Engine"
+    }
   },
   "watchOrder": {
     "animeId": 61967,
@@ -1608,5 +1620,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "3d295cad7fa7aee4"
+  "contentHash": "6549453ff225a593"
 }
