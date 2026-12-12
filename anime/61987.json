@@ -5,16 +5,18 @@
   "status": "RELEASING",
   "isComplete": true,
   "createdAt": "2026-11-28T15:57:39.774Z",
-  "updatedAt": "2026-11-28T17:22:24.265Z",
+  "updatedAt": "2026-12-12T06:02:05.008Z",
   "completeness": {
     "episodeCount": 12,
-    "episodeStillsCount": 9,
-    "episodeOverviewsCount": 9,
+    "episodeStillsCount": 11,
+    "episodeOverviewsCount": 11,
     "providersCount": 2,
     "hasTitleLogo": true,
     "hasBackdrop": true,
     "hasWatchOrder": true,
     "watchOrderStepsCount": 4,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
     "seasonKeys": []
   },
   "detail": {
@@ -34,13 +36,13 @@
     "duration": 24,
     "averageScore": 86,
     "meanScore": 86,
-    "malScore": 8.59,
-    "malRank": 119,
-    "malPopularityRank": 1226,
-    "malMembers": 238851,
-    "malScoringUsers": 23108,
-    "popularity": 238851,
-    "favourites": 23108,
+    "malScore": 8.58,
+    "malRank": 123,
+    "malPopularityRank": 1181,
+    "malMembers": 248269,
+    "malScoringUsers": 26931,
+    "popularity": 248269,
+    "favourites": 26931,
     "trending": 0,
     "genres": [
       "Drama",
@@ -58,9 +60,9 @@
       "OLM"
     ],
     "nextAiringEpisode": {
-      "airingAt": 1796392800,
-      "episode": 10,
-      "timeUntilAiring": 506263
+      "airingAt": 1797602400,
+      "episode": 12,
+      "timeUntilAiring": 547081
     },
     "siteUrl": "https://myanimelist.net/anime/61987",
     "tags": [
@@ -73,8 +75,16 @@
         "rank": 97
       },
       {
+        "name": "Work",
+        "rank": 95
+      },
+      {
         "name": "Politics",
-        "rank": 91
+        "rank": 94
+      },
+      {
+        "name": "Historical",
+        "rank": 84
       },
       {
         "name": "Ancient China",
@@ -85,16 +95,8 @@
         "rank": 81
       },
       {
-        "name": "Royal Affairs",
-        "rank": 79
-      },
-      {
-        "name": "Survival",
-        "rank": 79
-      },
-      {
-        "name": "Historical",
-        "rank": 77
+        "name": "Prostitution",
+        "rank": 80
       }
     ],
     "trailer": {
@@ -198,6 +200,16 @@
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n128426-uB8KFqVLbogF.png"
       },
       {
+        "characterId": 36309,
+        "characterName": "Narrator",
+        "characterNative": "ナレーター",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b36309-6KM0riV4lqfN.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Sumi Shimamoto",
+        "voiceActorNative": "島本須美",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95425-wEl09IWpLxIA.png"
+      },
+      {
         "characterId": 144110,
         "characterName": "Koutei",
         "characterNative": "皇帝",
@@ -296,6 +308,56 @@
         "voiceActorName": "Hiroki Nanami",
         "voiceActorNative": "七海ひろき",
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n151342-XKmi9w02EzHU.jpg"
+      },
+      {
+        "characterId": 274195,
+        "characterName": "Lihaku",
+        "characterNative": "李白",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b274195-TyGcY0uiMpx4.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kenji Akabane",
+        "voiceActorNative": "赤羽根健治",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n102512-3nVZNCewjZYm.png"
+      },
+      {
+        "characterId": 323687,
+        "characterName": "Rikuson",
+        "characterNative": "陸孫",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b323687-JlH1KOS7n11C.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kouki Uchiyama",
+        "voiceActorNative": "内山昂輝",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n96764-yJWGrhjanDJQ.png"
+      },
+      {
+        "characterId": 327822,
+        "characterName": "Basen",
+        "characterNative": "馬閃",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b327822-QGtwgIM2lxUq.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Tatsumaru Tachibana",
+        "voiceActorNative": "橘龍丸",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n137436-Nm5rgzlEknqg.png"
+      },
+      {
+        "characterId": 327823,
+        "characterName": "Kanan",
+        "characterNative": "河南",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b327823-9grxiqeHyEHp.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Umeka Shouji",
+        "voiceActorNative": "庄司宇芽香",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n102262-NLLVI1VqqIsa.png"
+      },
+      {
+        "characterId": 363535,
+        "characterName": "Kyou-u",
+        "characterNative": "響迂",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b363535-QzPNoetEggdD.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Natsumi Fujiwara",
+        "voiceActorNative": "藤原夏海",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119740-EEZ5DErQhOht.png"
       }
     ],
     "relations": [
@@ -305,7 +367,7 @@
         "title": "The Apothecary Diaries Season 2",
         "format": "TV",
         "episodes": 24,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1025/147458l.webp"
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1025/147458l.jpg"
       },
       {
         "id": 62841,
@@ -459,30 +521,30 @@
       },
       {
         "title": "Episode 10 - The Western Capital",
-        "thumbnail": null,
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7QuFUpDZxCp9HioDXmbDMnGuepq.jpg",
         "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
         "site": "Crunchyroll",
-        "overview": null,
+        "overview": "Maomao attends banquets at the Western Capital. Both good food and suspicious conspiracies exist there.",
         "runtime": 24,
         "airingAt": 1796342400,
-        "isUpcoming": true,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       },
       {
-        "title": "Episode 11 - Episode 11",
-        "thumbnail": null,
+        "title": "Episode 11 - The Banquet",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sUFwfiSj5i2q3iXjOeI0iMaXhbL.jpg",
         "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
         "site": "Crunchyroll",
-        "overview": null,
+        "overview": "Maomao and Lahan speak to the emissary from Shaoh. Many of the issues worrying Maomao seem to pile together.",
         "runtime": 24,
         "airingAt": 1796947200,
-        "isUpcoming": true,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       },
       {
-        "title": "Episode 12 - Episode 12",
+        "title": "Episode 12 - The Imperial Brother and the Princess of La",
         "thumbnail": null,
         "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
         "site": "Crunchyroll",
@@ -549,9 +611,9 @@
         "malScore": 7.76,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 753346,
+        "malMembers": 754136,
         "malScoringUsers": null,
-        "popularity": 753346,
+        "popularity": 754136,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -594,8 +656,8 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 55157,
-        "favourites": 1829,
+        "popularity": 56351,
+        "favourites": 1870,
         "trending": 5,
         "genres": [
           "Drama",
@@ -630,15 +692,15 @@
         "episodes": 24,
         "duration": 23,
         "averageScore": 87,
-        "meanScore": 88,
+        "meanScore": 87,
         "malScore": null,
         "malRank": null,
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 348526,
-        "favourites": 28731,
-        "trending": 33,
+        "popularity": 352006,
+        "favourites": 29021,
+        "trending": 29,
         "genres": [
           "Drama",
           "Mystery"
@@ -678,9 +740,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 47799,
-        "favourites": 1000,
-        "trending": 2,
+        "popularity": 48132,
+        "favourites": 1007,
+        "trending": 3,
         "genres": [
           "Drama",
           "Fantasy",
@@ -721,9 +783,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 49557,
-        "favourites": 1513,
-        "trending": 5,
+        "popularity": 50261,
+        "favourites": 1545,
+        "trending": 3,
         "genres": [
           "Adventure",
           "Drama"
@@ -762,9 +824,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 503032,
-        "favourites": 57375,
-        "trending": 27,
+        "popularity": 506841,
+        "favourites": 57867,
+        "trending": 16,
         "genres": [
           "Adventure",
           "Drama",
@@ -804,9 +866,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 222575,
-        "favourites": 8519,
-        "trending": 3,
+        "popularity": 223435,
+        "favourites": 8548,
+        "trending": 0,
         "genres": [
           "Action",
           "Adventure",
@@ -849,8 +911,8 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 23476,
-        "favourites": 459,
+        "popularity": 23642,
+        "favourites": 460,
         "trending": 0,
         "genres": [
           "Action",
@@ -892,8 +954,8 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 17942,
-        "favourites": 272,
+        "popularity": 18023,
+        "favourites": 276,
         "trending": 1,
         "genres": [
           "Adventure",
@@ -936,8 +998,8 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 6240,
-        "favourites": 81,
+        "popularity": 6268,
+        "favourites": 84,
         "trending": 0,
         "genres": [
           "Adventure",
@@ -980,9 +1042,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 20093,
-        "favourites": 519,
-        "trending": 1,
+        "popularity": 20208,
+        "favourites": 521,
+        "trending": 0,
         "genres": [
           "Comedy",
           "Romance",
@@ -1015,14 +1077,14 @@
         "seasonYear": 2024,
         "episodes": 12,
         "duration": 23,
-        "averageScore": 69,
+        "averageScore": 70,
         "meanScore": 75,
         "malScore": null,
         "malRank": null,
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 983,
+        "popularity": 990,
         "favourites": 21,
         "trending": 0,
         "genres": [
@@ -1043,10 +1105,46 @@
         "siteUrl": "https://myanimelist.net/anime/57995"
       }
     ],
+    "themeSongs": {
+      "openings": [],
+      "endings": []
+    },
+    "sourceMaterial": {
+      "source": "LIGHT_NOVEL",
+      "title": "The Apothecary Diaries",
+      "format": "NOVEL",
+      "status": "RELEASING",
+      "volumes": null,
+      "chapters": null,
+      "malId": 86769
+    },
+    "ageRating": null,
+    "externalLinks": [
+      {
+        "site": "Official Site",
+        "url": "https://kusuriyanohitorigoto.jp/season3/",
+        "category": "official"
+      },
+      {
+        "site": "X (Twitter)",
+        "url": "https://twitter.com/kusuriya_PR",
+        "category": "social"
+      },
+      {
+        "site": "TikTok",
+        "url": "https://www.tiktok.com/@kusuriya_pr",
+        "category": "social"
+      },
+      {
+        "site": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/61987",
+        "category": "info"
+      }
+    ],
     "awards": [],
     "editorialSynopsis": {
-      "summary": "Blending intimate interpersonal tension, The Apothecary Diaries Season 3 stands out within Fall 2026 as a compelling television anime series. Centered around Maomao and Jinshi, the narrative explores key motifs such as medicine, female protagonist, and politics, adapting an acclaimed light novel series for the screen.",
-      "productionBrief": "Animated by OLM with direction by Akinori Fudesaka and series composition from Norihiro Naganuma, the production spans a single-cour structure spanning 12 episodes at roughly 24 minutes each. It holds widespread critical acclaim with an 86% average rating across 238,851 tracked viewers and 23,108 community favorites.",
+      "summary": "Blending intimate interpersonal tension, The Apothecary Diaries Season 3 stands out within Fall 2026 as a compelling television anime series. Centered around Maomao and Jinshi, the narrative explores key motifs such as medicine, female protagonist, and work, adapting an acclaimed light novel series for the screen.",
+      "productionBrief": "Animated by OLM with direction by Akinori Fudesaka and series composition from Norihiro Naganuma, the production spans a single-cour structure spanning 12 episodes at roughly 24 minutes each. It holds widespread critical acclaim with an 86% average rating across 248,269 tracked viewers and 26,931 community favorites.",
       "watchOrderGuide": "Watch Order Note: This installment continues directly from \"The Apothecary Diaries Season 2\". Viewers should finish the preceding entry first before proceeding onward to \"The Apothecary Diaries Season 3 Part 2\".",
       "highlights": [
         "Primary Profile: Drama · Historical · Medical",
@@ -1270,11 +1368,11 @@
         "title": "The Apothecary Diaries: The Late Lady’s Treasure",
         "romajiTitle": "Kusuriya no Hitorigoto: Bouhi no Hihou",
         "format": "MOVIE",
-        "status": "NOT_YET_RELEASED",
+        "status": "FINISHED",
         "episodes": 1,
-        "duration": null,
+        "duration": 119,
         "seasonYear": 2026,
-        "averageScore": null,
+        "averageScore": 75,
         "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200929-dx3hnftE7K7C.jpg",
         "relationType": "SIDE STORY",
         "relatedToTitle": "The Apothecary Diaries Season 3",
@@ -1313,7 +1411,7 @@
         "episodes": 24,
         "duration": 2,
         "seasonYear": 2025,
-        "averageScore": 68,
+        "averageScore": 69,
         "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b186148-Tx8InzoohmXs.png",
         "relationType": "SIDE STORY",
         "relatedToTitle": "The Apothecary Diaries Season 2",
@@ -1406,7 +1504,7 @@
         "episodes": 24,
         "duration": 2,
         "seasonYear": 2025,
-        "averageScore": 68,
+        "averageScore": 69,
         "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b186148-Tx8InzoohmXs.png",
         "relationType": "SIDE STORY",
         "relatedToTitle": "The Apothecary Diaries Season 2",
@@ -1420,11 +1518,11 @@
         "title": "The Apothecary Diaries: The Late Lady’s Treasure",
         "romajiTitle": "Kusuriya no Hitorigoto: Bouhi no Hihou",
         "format": "MOVIE",
-        "status": "NOT_YET_RELEASED",
+        "status": "FINISHED",
         "episodes": 1,
-        "duration": null,
+        "duration": 119,
         "seasonYear": 2026,
-        "averageScore": null,
+        "averageScore": 75,
         "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200929-dx3hnftE7K7C.jpg",
         "relationType": "SIDE STORY",
         "relatedToTitle": "The Apothecary Diaries Season 3",
@@ -1645,7 +1743,7 @@
         "episodes": 24,
         "duration": 2,
         "seasonYear": 2025,
-        "averageScore": 68,
+        "averageScore": 69,
         "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b186148-Tx8InzoohmXs.png",
         "relationType": "SIDE STORY",
         "relatedToTitle": "The Apothecary Diaries Season 2",
@@ -1659,11 +1757,11 @@
         "title": "The Apothecary Diaries: The Late Lady’s Treasure",
         "romajiTitle": "Kusuriya no Hitorigoto: Bouhi no Hihou",
         "format": "MOVIE",
-        "status": "NOT_YET_RELEASED",
+        "status": "FINISHED",
         "episodes": 1,
-        "duration": null,
+        "duration": 119,
         "seasonYear": 2026,
-        "averageScore": null,
+        "averageScore": 75,
         "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200929-dx3hnftE7K7C.jpg",
         "relationType": "SIDE STORY",
         "relatedToTitle": "The Apothecary Diaries Season 3",
@@ -1691,5 +1789,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "18b3c9afdbd0f263"
+  "contentHash": "a487485e5b18aa08"
 }
