@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": true,
   "createdAt": "2026-11-28T15:57:39.774Z",
-  "updatedAt": "2026-12-12T06:02:24.424Z",
+  "updatedAt": "2026-12-12T06:40:13.715Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 11,
@@ -41,10 +41,10 @@
     "malScore": 8.58,
     "malRank": 123,
     "malPopularityRank": 1181,
-    "malMembers": 248269,
-    "malScoringUsers": 26931,
-    "popularity": 248269,
-    "favourites": 26931,
+    "malMembers": 248280,
+    "malScoringUsers": 26933,
+    "popularity": 248280,
+    "favourites": 26933,
     "trending": 0,
     "genres": [
       "Drama",
@@ -64,7 +64,7 @@
     "nextAiringEpisode": {
       "airingAt": 1797602400,
       "episode": 12,
-      "timeUntilAiring": 547081
+      "timeUntilAiring": 544791
     },
     "siteUrl": "https://myanimelist.net/anime/61987",
     "tags": [
@@ -1146,7 +1146,7 @@
     "awards": [],
     "editorialSynopsis": {
       "summary": "Blending intimate interpersonal tension, The Apothecary Diaries Season 3 stands out within Fall 2026 as a compelling television anime series. Centered around Maomao and Jinshi, the narrative explores key motifs such as medicine, female protagonist, and work, adapting an acclaimed light novel series for the screen.",
-      "productionBrief": "Animated by OLM with direction by Akinori Fudesaka and series composition from Norihiro Naganuma, the production spans a single-cour structure spanning 12 episodes at roughly 24 minutes each. It holds widespread critical acclaim with an 86% average rating across 248,269 tracked viewers and 26,931 community favorites.",
+      "productionBrief": "Animated by OLM with direction by Akinori Fudesaka and series composition from Norihiro Naganuma, the production spans a single-cour structure spanning 12 episodes at roughly 24 minutes each. It holds widespread critical acclaim with an 86% average rating across 248,280 tracked viewers and 26,933 community favorites.",
       "watchOrderGuide": "Watch Order Note: This installment continues directly from \"The Apothecary Diaries Season 2\". Viewers should finish the preceding entry first before proceeding onward to \"The Apothecary Diaries Season 3 Part 2\".",
       "highlights": [
         "Primary Profile: Drama · Historical · Medical",
@@ -1967,5 +1967,5 @@
       ]
     }
   },
-  "contentHash": "efc2a96405d6ede1"
+  "contentHash": "660e90a7d8bbac18"
 }
