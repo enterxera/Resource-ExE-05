@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": true,
   "createdAt": "2026-11-28T15:57:39.774Z",
-  "updatedAt": "2026-12-12T06:02:05.008Z",
+  "updatedAt": "2026-12-12T06:02:24.424Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 11,
@@ -17,7 +17,9 @@
     "watchOrderStepsCount": 4,
     "hasThemeSongs": false,
     "hasSourceMaterial": true,
-    "seasonKeys": []
+    "seasonKeys": [
+      "62841"
+    ]
   },
   "detail": {
     "id": 61987,
@@ -1788,6 +1790,182 @@
       }
     ]
   },
-  "seasonEpisodes": {},
-  "contentHash": "a487485e5b18aa08"
+  "seasonEpisodes": {
+    "62841": {
+      "id": 62841,
+      "title": "The Apothecary Diaries Season 3 Part 2",
+      "titleLogo": "/api/img?url=https%3A%2F%2Fartworks.thetvdb.com%2Fbanners%2Fv4%2Fseries%2F431162%2Fclearlogo%2F66ad3ffb7e098.png",
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "episodesCount": 12,
+      "duration": null,
+      "sourceLabel": "Verified TMDB Episode Stills & Streaming Links",
+      "siteUrl": "https://myanimelist.net/anime/62841",
+      "streamingProviders": [
+        {
+          "id": "159908-Crunchyroll",
+          "site": "Crunchyroll",
+          "displayName": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
+          "accessTier": "freemium",
+          "tierLabel": "Free Tier / Ads",
+          "color": "#F88B24",
+          "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+          "language": null,
+          "youtubePlaylistId": null,
+          "youtubeChannelName": null,
+          "youtubePlaylistTitle": null,
+          "embedUrl": null,
+          "isTrailerOnly": false
+        }
+      ],
+      "episodes": [
+        {
+          "title": "Episode 1 - Maomao",
+          "thumbnail": "https://image.tmdb.org/t/p/w500/ggj0UKd4j5uwYPEuuS9KmO76Lcn.jpg",
+          "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
+          "site": "Crunchyroll",
+          "overview": "After being kidnapped and forced to work as a servant in the rear palace, former apothecary Maomao inadvertently draws the attention of the higher ranks when she investigates what's causing the emperor's infant heirs to fall mysteriously ill.",
+          "runtime": 23,
+          "airingAt": 1697932800,
+          "isUpcoming": false,
+          "inSiteEmbedUrl": null,
+          "inSiteProvider": null
+        },
+        {
+          "title": "Episode 2 - Chilly Apothecary",
+          "thumbnail": "https://image.tmdb.org/t/p/w500/pYC0kEvnKtVm50uD2rBmtrZZnix.jpg",
+          "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
+          "site": "Crunchyroll",
+          "overview": "Maomao tries to settle into her promotion to lady-in-waiting and food taster, but struggles to fend off both boredom and the overly-familiar Jinshi. That is, until she gets an assignment of her dreams: to concoct an aphrodisiac.",
+          "runtime": 23,
+          "airingAt": 1697932800,
+          "isUpcoming": false,
+          "inSiteEmbedUrl": null,
+          "inSiteProvider": null
+        },
+        {
+          "title": "Episode 3 - The Unsettling Matter of the Spirit",
+          "thumbnail": "https://image.tmdb.org/t/p/w500/nfrCtoX4yRh7WyF9unECvML4dyG.jpg",
+          "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
+          "site": "Crunchyroll",
+          "overview": "Tasked with investigating a ghostly woman dancing nightly on the palace walls, Maomao finds a sleepwalking Concubine Fuyou. But with no medicinal cure for sleepwalking, she's forced to dig deeper to find the real reason behind Fuyou's affliction.",
+          "runtime": 23,
+          "airingAt": 1697932800,
+          "isUpcoming": false,
+          "inSiteEmbedUrl": null,
+          "inSiteProvider": null
+        },
+        {
+          "title": "Episode 4 - The Threat",
+          "thumbnail": "https://image.tmdb.org/t/p/w500/56uZXOtpTuUvyuYGEpSLNJtJOBO.jpg",
+          "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
+          "site": "Crunchyroll",
+          "overview": "Under direct orders from the emperor himself, Maomao tries to care for an ailing Concubine Lihua, but finds her work impeded by Lihua's own ladies-in-waiting.",
+          "runtime": 23,
+          "airingAt": 1698537600,
+          "isUpcoming": false,
+          "inSiteEmbedUrl": null,
+          "inSiteProvider": null
+        },
+        {
+          "title": "Episode 5 - Covert Operations",
+          "thumbnail": "https://image.tmdb.org/t/p/w500/45h60UAouIJHiKRCI8zx6Vb38Nh.jpg",
+          "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
+          "site": "Crunchyroll",
+          "overview": "A eunuch stricken by a curse comes begging for aid. Meanwhile, the rear palace buzzes with excitement as everyone prepares for the upcoming garden party, and Gyokuyou's ladies-in-waiting aren't about to let Maomao get away without dressing her up.",
+          "runtime": 23,
+          "airingAt": 1699142400,
+          "isUpcoming": false,
+          "inSiteEmbedUrl": null,
+          "inSiteProvider": null
+        },
+        {
+          "title": "Episode 6 - The Garden Party",
+          "thumbnail": "https://image.tmdb.org/t/p/w500/lk1dC3AFErQwPjaKlHHc6f7g7rz.jpg",
+          "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
+          "site": "Crunchyroll",
+          "overview": "Maomao does her best to navigate the complex social situations at the garden party, including meeting the other Upper First rank concubines. But once she settles down to do her work as a food-taster, she discovers a surprise in a bowl of soup.",
+          "runtime": 23,
+          "airingAt": 1699747200,
+          "isUpcoming": false,
+          "inSiteEmbedUrl": null,
+          "inSiteProvider": null
+        },
+        {
+          "title": "Episode 7 - Homecoming",
+          "thumbnail": "https://image.tmdb.org/t/p/w500/5wBAUmOAlu9z2chOoqke2wwI6G9.jpg",
+          "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
+          "site": "Crunchyroll",
+          "overview": "Gaoshun goes to Maomao to get her help in resolving the events of the garden party. Later, Xiaolan explains the purpose of the hairpins Maomao was gifted, and Maomao makes a deal with Lihaku in order to finally visit home.",
+          "runtime": 23,
+          "airingAt": 1700352000,
+          "isUpcoming": false,
+          "inSiteEmbedUrl": null,
+          "inSiteProvider": null
+        },
+        {
+          "title": "Episode 8 - Wheat Stalks",
+          "thumbnail": "https://image.tmdb.org/t/p/w500/j9m1E9HOJVl4pjnJRhjH445EYmx.jpg",
+          "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
+          "site": "Crunchyroll",
+          "overview": "Maomao's peaceful morning at home is interrupted when she's called in to investigate an apparent double suicide at one of the local brothels.",
+          "runtime": 23,
+          "airingAt": 1700956800,
+          "isUpcoming": false,
+          "inSiteEmbedUrl": null,
+          "inSiteProvider": null
+        },
+        {
+          "title": "Episode 9 - Suicide or Murder?",
+          "thumbnail": "https://image.tmdb.org/t/p/w500/u9rreY8RcnIsmx8kvCDhEy1BvXz.jpg",
+          "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
+          "site": "Crunchyroll",
+          "overview": "An older acquaintance of Jinshi's dies while drinking at a party. A servant's body turns up in a moat. Both deaths are written off as self-inflicted, but Maomao's keen observations tell her that there's more to both stories.",
+          "runtime": 23,
+          "airingAt": 1701561600,
+          "isUpcoming": false,
+          "inSiteEmbedUrl": null,
+          "inSiteProvider": null
+        },
+        {
+          "title": "Episode 10 - Honey",
+          "thumbnail": "https://image.tmdb.org/t/p/w500/brTsGje2MKuCHQuj8UVF1VjTSUv.jpg",
+          "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
+          "site": "Crunchyroll",
+          "overview": "A tea party hosted by Lady Gyokuyou puts the politics of the rear palace at the forefront, and Maomao learns something new about Lady Lishu. His true intentions unclear, Jinshi sends Maomao to work for Lady Ah-Duo.",
+          "runtime": 23,
+          "airingAt": 1702166400,
+          "isUpcoming": false,
+          "inSiteEmbedUrl": null,
+          "inSiteProvider": null
+        },
+        {
+          "title": "Episode 11 - Reducing Two to One",
+          "thumbnail": "https://image.tmdb.org/t/p/w500/9K1ZNqTYK8ty1Olj2jGJAZ3l4y3.jpg",
+          "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
+          "site": "Crunchyroll",
+          "overview": "Maomao confronts Fengming about the dark secret she's been hiding from her noble Lady Ah-Duo.",
+          "runtime": 23,
+          "airingAt": 1702771200,
+          "isUpcoming": false,
+          "inSiteEmbedUrl": null,
+          "inSiteProvider": null
+        },
+        {
+          "title": "Episode 12 - The Eunuch and the Courtesan",
+          "thumbnail": "https://image.tmdb.org/t/p/w500/xa9CovqvQIgYENhpHdqun3JTn4A.jpg",
+          "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
+          "site": "Crunchyroll",
+          "overview": "Discovering that Maomao's kidnappers were connected to Fengming's family, Jinshi is faced with a choice between keeping Maomao in the rear palace where he can be near her or releasing her from her service.",
+          "runtime": 23,
+          "airingAt": 1703376000,
+          "isUpcoming": false,
+          "inSiteEmbedUrl": null,
+          "inSiteProvider": null
+        }
+      ]
+    }
+  },
+  "contentHash": "efc2a96405d6ede1"
 }
