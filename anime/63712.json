@@ -1,0 +1,1070 @@
+{
+  "schemaVersion": 1,
+  "malId": 63712,
+  "anilistId": 209219,
+  "status": "RELEASING",
+  "isComplete": true,
+  "createdAt": "2026-12-13T06:22:33.183Z",
+  "updatedAt": "2026-12-13T06:22:33.183Z",
+  "completeness": {
+    "episodeCount": 12,
+    "episodeStillsCount": 10,
+    "episodeOverviewsCount": 10,
+    "providersCount": 4,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": true,
+    "watchOrderStepsCount": 1,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 63712,
+    "idMal": 63712,
+    "anilistId": 209219,
+    "title": "So What's Wrong with Getting Reborn as a Goblin?",
+    "romajiTitle": "Tensei Goblin dakedo Shitsumon Aru?",
+    "nativeTitle": "転生ゴブリンだけど質問ある？",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/rrfcUelVro1vO4vR9ZjE2vrUKNe.png",
+    "format": "TV",
+    "status": "RELEASING",
+    "description": "Office worker Akira Yagami's altruistic nature usually gets him the short end of the stick. When he dies after saving a kid from oncoming traffic...he reincarnates in another world as a goblin?! Normally, goblins only live for seven days, but Akira's newfound powers let him defy the species' normal life span... and are the key to his path to becoming the strongest goblin ever!\n\n(Source: Yen Press)",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 12,
+    "duration": 24,
+    "averageScore": 65,
+    "meanScore": 65,
+    "malScore": 6.5,
+    "malRank": 8170,
+    "malPopularityRank": 4503,
+    "malMembers": 35072,
+    "malScoringUsers": 5686,
+    "popularity": 35072,
+    "favourites": 5686,
+    "trending": 0,
+    "genres": [
+      "Fantasy",
+      "Isekai",
+      "Reincarnation",
+      "Seinen"
+    ],
+    "source": "WEB_MANGA",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1760/159941l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/3EMDTHdIMRRKbNCjTkAGg1hMiCG.jpg",
+    "coverColor": "#a1c950",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/3knNVqZlEdwYPwYBWQechjvRzx0.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/3knNVqZlEdwYPwYBWQechjvRzx0.jpg 780w, https://image.tmdb.org/t/p/w1280/3knNVqZlEdwYPwYBWQechjvRzx0.jpg 1280w",
+    "studios": [
+      "Bakkka"
+    ],
+    "nextAiringEpisode": {
+      "airingAt": 1797253200,
+      "episode": 11,
+      "timeUntilAiring": 110253
+    },
+    "siteUrl": "https://myanimelist.net/anime/63712",
+    "tags": [
+      {
+        "name": "Goblin",
+        "rank": 100
+      },
+      {
+        "name": "Reincarnation",
+        "rank": 85
+      },
+      {
+        "name": "Isekai",
+        "rank": 75
+      },
+      {
+        "name": "Female Harem",
+        "rank": 70
+      },
+      {
+        "name": "Magic",
+        "rank": 53
+      },
+      {
+        "name": "Seinen",
+        "rank": 30
+      },
+      {
+        "name": "Nudity",
+        "rank": 26
+      }
+    ],
+    "trailer": {
+      "id": "ynr8tFWrK4c",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/ynr8tFWrK4c/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 124275,
+        "role": "Original Story",
+        "name": "Nazuna Miki",
+        "nativeName": "三木なずな"
+      },
+      {
+        "id": 126650,
+        "role": "Original Character Design",
+        "name": "Tsukasa Araki",
+        "nativeName": "荒木宰"
+      },
+      {
+        "id": 129076,
+        "role": "Director",
+        "name": "Ryouta Kawahara",
+        "nativeName": "河原龍太"
+      },
+      {
+        "id": 121829,
+        "role": "Series Composition",
+        "name": "Yuuichirou Momose",
+        "nativeName": "百瀬祐一郎"
+      },
+      {
+        "id": 120017,
+        "role": "Character Design",
+        "name": "Hiroyuki Saita",
+        "nativeName": "齊田博之"
+      },
+      {
+        "id": 119938,
+        "role": "Sound Director",
+        "name": "Hiroto Morishita",
+        "nativeName": "森下広人"
+      },
+      {
+        "id": 393615,
+        "role": "Music",
+        "name": "Takenoko Boy",
+        "nativeName": "タケノコ少年"
+      },
+      {
+        "id": 121829,
+        "role": "Script",
+        "name": "Yuuichirou Momose",
+        "nativeName": "百瀬祐一郎"
+      },
+      {
+        "id": 137858,
+        "role": "Theme Song Performance (OP)",
+        "name": "Sou",
+        "nativeName": "そう"
+      },
+      {
+        "id": 404450,
+        "role": "Theme Song Arrangement (OP)",
+        "name": "sabio",
+        "nativeName": null
+      },
+      {
+        "id": 404450,
+        "role": "Theme Song Lyrics (OP)",
+        "name": "sabio",
+        "nativeName": null
+      },
+      {
+        "id": 404450,
+        "role": "Theme Song Composition (OP)",
+        "name": "sabio",
+        "nativeName": null
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 393612,
+        "characterName": "Chloe",
+        "characterNative": "クロエ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b393612-ntsarQKj4et3.png",
+        "role": "MAIN",
+        "voiceActorName": "Azusa Tachibana",
+        "voiceActorNative": "橘杏咲",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n337852-tQCDWWlBYpg5.png"
+      },
+      {
+        "characterId": 393613,
+        "characterName": "Karen",
+        "characterNative": "カレン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b393613-x1DO68FHkI8Z.png",
+        "role": "MAIN",
+        "voiceActorName": "Youko Hikasa",
+        "voiceActorNative": "日笠陽子",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n102263-aaPZtNXVUljW.jpg"
+      },
+      {
+        "characterId": 393614,
+        "characterName": "Akira",
+        "characterNative": "アキラ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b393614-p4wlc4vmVHFS.png",
+        "role": "MAIN",
+        "voiceActorName": "Kikunosuke Toya",
+        "voiceActorNative": "戸谷菊之介",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n284463-w0qcBQXvlz3Z.png"
+      },
+      {
+        "characterId": 399124,
+        "characterName": "Simon",
+        "characterNative": "シモン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Banjou Ginga",
+        "voiceActorNative": "銀河万丈",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95330-PHDm9uDhKAsT.png"
+      },
+      {
+        "characterId": 399125,
+        "characterName": "Eirene",
+        "characterNative": "エイレーネ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Sayumi Suzushiro",
+        "voiceActorNative": "鈴代紗弓",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n126963-GnhNcLWFeKmy.png"
+      },
+      {
+        "characterId": 399126,
+        "characterName": "Eunomia",
+        "characterNative": "エウノミア",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Wakana Kuramochi",
+        "voiceActorNative": "倉持若菜",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n224605-hnWbaMungUK8.jpg"
+      },
+      {
+        "characterId": 399127,
+        "characterName": "Dike",
+        "characterNative": "ディケ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Mao Ichimichi",
+        "voiceActorNative": "市道真央",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n118510-iMUv5D7W99C1.png"
+      },
+      {
+        "characterId": 404678,
+        "characterName": "Albert",
+        "characterNative": "アルバート",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Natsuki Hanae",
+        "voiceActorNative": "花江夏樹",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n111635-L385UcjTKCBq.png"
+      },
+      {
+        "characterId": 404679,
+        "characterName": "Tenchi Kaibyaku",
+        "characterNative": "天地開闢",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yukari Tamura",
+        "voiceActorNative": "田村ゆかり",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95027-Zm9onZDUN7ih.jpg"
+      },
+      {
+        "characterId": 404680,
+        "characterName": "Izyz",
+        "characterNative": "イズイーズ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Hiro Shimono",
+        "voiceActorNative": "下野紘",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95356-PFaZRlI9oJ56.png"
+      },
+      {
+        "characterId": 409307,
+        "characterName": "Rokudaime Masamune",
+        "characterNative": "六代目マサムネ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Rin Mizuki",
+        "voiceActorNative": "水希凜",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n298381-cjfmvYeJ5Edw.jpg"
+      },
+      {
+        "characterId": 409308,
+        "characterName": "Shodai Kinokuniya",
+        "characterNative": "初代キノクニヤ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yukina Shutou",
+        "voiceActorNative": "首藤志奈",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n153582-JAGk8KWqoeC6.png"
+      },
+      {
+        "characterId": 409309,
+        "characterName": "Rokudaime Echigoya",
+        "characterNative": "六代目エチゴヤ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yumiri Hanamori",
+        "voiceActorNative": "花守ゆみり",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n116543-ugu1HZWiQkqi.jpg"
+      },
+      {
+        "characterId": 409310,
+        "characterName": "Yondaime Echigoya",
+        "characterNative": "四代目エチゴヤ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kentarou Tone",
+        "voiceActorNative": "利根健太朗",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n105571-Ck9wy1fxMy3N.png"
+      },
+      {
+        "characterId": 409311,
+        "characterName": "Yondaime Masamune",
+        "characterNative": "四代目マサムネ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Natsumi Hioka",
+        "voiceActorNative": "日岡なつみ",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n112777-ZK3Jxr4CpZiC.png"
+      },
+      {
+        "characterId": 409312,
+        "characterName": "Rokudaime Hanzou",
+        "characterNative": "六代目ハンゾウ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Anna Nagase",
+        "voiceActorNative": "永瀬アンナ",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n182100-drkeWjMKToYg.png"
+      },
+      {
+        "characterId": 409313,
+        "characterName": "Nanadaime Echigoya",
+        "characterNative": "七代目エチゴヤ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yume Miyamoto",
+        "voiceActorNative": "宮本侑芽",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n104510-oH5QEIjKmv5J.jpg"
+      },
+      {
+        "characterId": 409314,
+        "characterName": "Nanadaime Hanzou",
+        "characterNative": "七代目ハンゾウ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Mariya Ise",
+        "voiceActorNative": "伊瀬茉莉也",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95655-cR519BXmteKA.png"
+      }
+    ],
+    "relations": [
+      {
+        "id": 65257,
+        "relationType": "OTHER",
+        "title": "Little Us",
+        "format": "MUSIC",
+        "episodes": 1,
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1111/160688l.jpg"
+      }
+    ],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - So What's Wrong with Getting Reborn as a Goblin?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gIPj1uS5N2v6dzPRRSe4Mfz9VhJ.jpg",
+        "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA",
+        "site": "Ani-One Asia · YouTube",
+        "overview": "After reincarnating in another world as a mere goblin, Akira's skills from his former life serve him well.",
+        "runtime": 24,
+        "airingAt": 1791158400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - So What's Wrong with Meeting a Sly Old Fox?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uBevjBmO6B4JGkPaxuVBY8Svvn5.jpg",
+        "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA",
+        "site": "Ani-One Asia · YouTube",
+        "overview": "The local border count turns out to defy expectations when Akira goes to parley with him.",
+        "runtime": 24,
+        "airingAt": 1791763200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - So What's Wrong with Negotiating with Humans?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eRGxK6qSOx6QvNLDCyCiOlzK0uR.jpg",
+        "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA",
+        "site": "Ani-One Asia · YouTube",
+        "overview": "The goblins are growing more powerful, so Akira seeks to improve public opinion of them amongst humans.",
+        "runtime": 24,
+        "airingAt": 1792368000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - So What's Wrong with Being an Assassination Target?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/d1m5fWmG3LFopJ17sEaEZ7ob4Eo.jpg",
+        "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA",
+        "site": "Ani-One Asia · YouTube",
+        "overview": "Various attempts on Akira's life prompt him to reach a new understanding with Karen and Simon.",
+        "runtime": 24,
+        "airingAt": 1792972800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 5 - So What's Wrong with Being Disliked by an Adolescent Elf?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2QzgR4RmFIJ8mVmxk7PiMZUhLJg.jpg",
+        "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA",
+        "site": "Ani-One Asia · YouTube",
+        "overview": "When Eunomia gets jealous of her sister Diké giving Akira attention, will anything persuade her otherwise?",
+        "runtime": 24,
+        "airingAt": 1793577600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 6 - So What's Wrong with Waging Wardrobe Warfare?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/HW5bBtvWQO3cpKyjYLqVSOL8N5.jpg",
+        "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA",
+        "site": "Ani-One Asia · YouTube",
+        "overview": "Echigoya is attacked by a human with a goblin vendetta, and Akira responds by using drastic measures.",
+        "runtime": 24,
+        "airingAt": 1794182400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 7 - So What's Wrong with Wanting to Move Up in the World for My People's Sake?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9oHJUN3z3g2bAkBFxZmb7SrhpLf.jpg",
+        "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA",
+        "site": "Ani-One Asia · YouTube",
+        "overview": "Akira has a long talk with Simon about how best to advance his position within human society.",
+        "runtime": 24,
+        "airingAt": 1795392000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 8 - So What's Wrong with Being Attacked by the Creator?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/d1SDb3DsOFd5oclf4SIkaPgAatG.jpg",
+        "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA",
+        "site": "Ani-One Asia · YouTube",
+        "overview": "A mysterious woman comes to the goblin village looking for someone, and she might be too much to handle.",
+        "runtime": 24,
+        "airingAt": 1795996800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 9 - So What's Wrong with a Noble Picking a Fight with Me?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5F7DTATDkhGQOAewtpAZxQyA3aN.jpg",
+        "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA",
+        "site": "Ani-One Asia · YouTube",
+        "overview": "Count Kignas declares war against Simon, but it might be that Akira is his true target.",
+        "runtime": 24,
+        "airingAt": 1796601600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 10 - Kizoku ni Kenka Urareteru kedo Shitsumon Aru?",
+        "thumbnail": "https://artworks.thetvdb.com/banners/v4/episode/12020436/screencap/6b16adfa8e485.jpg",
+        "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA",
+        "site": "Ani-One Asia · YouTube",
+        "overview": "Count Kignas declares war against Simon, but it might be that Akira is his true target.",
+        "runtime": 24,
+        "airingAt": 1797206400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 11 - Episode 11",
+        "thumbnail": null,
+        "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA",
+        "site": "Ani-One Asia · YouTube",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": 1797253200,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 12 - Episode 12",
+        "thumbnail": null,
+        "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA",
+        "site": "Ani-One Asia · YouTube",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": 1797858000,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "170572-YouTube",
+        "site": "YouTube",
+        "displayName": "Ani-One Asia · YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA",
+        "accessTier": "free",
+        "tierLabel": "Free · Official YouTube",
+        "color": "#FF0000",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/13-ZwR1Xwgtyrwa.png",
+        "language": null,
+        "youtubePlaylistId": "PLYld27spJ0aA",
+        "youtubeChannelName": "Ani-One Asia",
+        "youtubePlaylistTitle": "So What's Wrong With Getting Reborn As A Goblin?｜轉生哥布林有問題嗎？【Ani-One Asia】",
+        "embedUrl": "https://www.youtube.com/embed/videoseries?list=PLYld27spJ0aA&autoplay=1&rel=0",
+        "isTrailerOnly": false
+      },
+      {
+        "id": "168632-Crunchyroll",
+        "site": "Crunchyroll",
+        "displayName": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00384010/so-whats-wrong-with-getting-reborn-as-a-goblin",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#F88B24",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      },
+      {
+        "id": "170573-Bilibili TV",
+        "site": "Bilibili TV",
+        "displayName": "Bilibili",
+        "url": "https://www.bilibili.tv/en/media/2433441",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#00A1D6",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/119-NCwGvCjFADGQ.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      },
+      {
+        "id": "170574-iQ",
+        "site": "iQ",
+        "displayName": "iQIYI",
+        "url": "https://www.iq.com/album/ffeb3x9fd5",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#00CC36",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/122-EPBJ2E0oPt5C.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [
+      {
+        "id": 56690,
+        "idMal": 56690,
+        "anilistId": null,
+        "title": "Re:Monster",
+        "romajiTitle": "Re:Monster",
+        "nativeTitle": "Re:Monster",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "No synopsis available for this title yet.",
+        "season": "SPRING",
+        "seasonYear": 2024,
+        "episodes": 12,
+        "duration": null,
+        "averageScore": 65,
+        "meanScore": 65,
+        "malScore": 6.53,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": 199360,
+        "malScoringUsers": null,
+        "popularity": 199360,
+        "favourites": 0,
+        "trending": 0,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy",
+          "Isekai",
+          "Reincarnation"
+        ],
+        "source": null,
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1523/141680l.jpg",
+        "heroPoster": null,
+        "coverColor": null,
+        "bannerImage": null,
+        "bannerSrcSet": null,
+        "studios": [
+          "Studio Deen"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/56690"
+      },
+      {
+        "id": 37430,
+        "idMal": 37430,
+        "anilistId": null,
+        "title": "That Time I Got Reincarnated as a Slime",
+        "romajiTitle": "Tensei shitara Slime Datta Ken",
+        "nativeTitle": "転生したらスライムだった件",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "No synopsis available for this title yet.",
+        "season": "FALL",
+        "seasonYear": 2018,
+        "episodes": 24,
+        "duration": null,
+        "averageScore": 81,
+        "meanScore": 81,
+        "malScore": 8.12,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": 1700106,
+        "malScoringUsers": null,
+        "popularity": 1700106,
+        "favourites": 0,
+        "trending": 0,
+        "genres": [
+          "Action",
+          "Comedy",
+          "Fantasy",
+          "Isekai",
+          "Reincarnation",
+          "Shounen"
+        ],
+        "source": null,
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1069/123309l.jpg",
+        "heroPoster": null,
+        "coverColor": null,
+        "bannerImage": null,
+        "bannerSrcSet": null,
+        "studios": [
+          "8bit"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/37430"
+      },
+      {
+        "id": 37984,
+        "idMal": 37984,
+        "anilistId": 103632,
+        "title": "So I'm a Spider, So What?",
+        "romajiTitle": "Kumo desu ga, Nani ka?",
+        "nativeTitle": "蜘蛛ですが、なにか？",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "I, the protagonist, was just an ordinary high school girl, but suddenly I was reincarnated as a spider monster in a fantasy world. Not only that, but I awakened in a dungeon filled with vicious monsters. Armed with only my human knowledge and my overwhelming positivity, I'm forced to use spiderwebs and traps to defeat far stronger monsters just to stay alive... So begins the labyrinth survival story of a girl with incredible mental strength living as one of the lowest-ranked beasts!\n\n(Source: Crunchyroll)",
+        "season": "WINTER",
+        "seasonYear": 2021,
+        "episodes": 24,
+        "duration": 24,
+        "averageScore": 72,
+        "meanScore": 72,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 159022,
+        "favourites": 4194,
+        "trending": 5,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Fantasy",
+          "Mystery"
+        ],
+        "source": "LIGHT_NOVEL",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx103632-2wsy9wFUdm1C.jpg",
+        "heroPoster": null,
+        "coverColor": "#bbc9f1",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/103632-N4ssExnvLw74.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "Millepensee",
+          "exsa"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/37984"
+      },
+      {
+        "id": 37210,
+        "idMal": 37210,
+        "anilistId": 101004,
+        "title": "How NOT to Summon a Demon Lord",
+        "romajiTitle": "Isekai Maou to Shoukan Shoujo no Dorei Majutsu",
+        "nativeTitle": "異世界魔王と召喚少女の奴隷魔術",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "In the MMORPG Cross Reverie, Takuma Sakamoto is so powerful that he is lauded as the “Demon Lord” by other players. One day, he is summoned to another world – but with the same appearance he had in the game! There, he meets two girls who both proclaim themselves to be his Summoner. They had performed an Enslavement Ritual to turn him into their Summon... but that's when Takuma's passive ability <> activated! Instead, it was the girls who had become enslaved! Though Takuma may have been the strongest Sorcerer there was, he had no idea how to talk with other people. That's when he makes his choice: to act based on his persona from the game!\n\n“Amazing? But of course... I am Diablo, the being known and feared as the Demon Lord!”\n\nSo begins a tale of adventure with an earth-shakingly powerful Demon Lord (or at least someone who acts like one) taking on another world!\n\n(Source: J-Novel Club)",
+        "season": "SUMMER",
+        "seasonYear": 2018,
+        "episodes": 12,
+        "duration": 24,
+        "averageScore": 66,
+        "meanScore": 66,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 212256,
+        "favourites": 3148,
+        "trending": 2,
+        "genres": [
+          "Comedy",
+          "Ecchi",
+          "Fantasy"
+        ],
+        "source": "LIGHT_NOVEL",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx101004-rJLBIWGypbYK.png",
+        "heroPoster": null,
+        "coverColor": "#f1bb1a",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101004-D0uuwlijGA0y.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "Ajiado"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/37210"
+      },
+      {
+        "id": 62078,
+        "idMal": 62078,
+        "anilistId": 196218,
+        "title": "The Frontier Lord Begins with Zero Subjects",
+        "romajiTitle": "Ryoumin 0-Nin Start no Henkyou Ryoushu-sama",
+        "nativeTitle": "領民0人スタートの辺境領主様",
+        "titleLogo": null,
+        "format": "ONA",
+        "status": "FINISHED",
+        "description": "The war is over, and hero Dias is finally rewarded with land of his own—only to discover it's a barren frontier with no people, no villages, and no sign of civilization. With nothing but endless grassland ahead of him, Dias sets out to build a domain from the ground up. But after meeting Alna, a mysterious girl with a blue horn, his lonely frontier is about to spring to life. \n\n(Source: Crunchyroll)\n\nNote: Ryoumin 0-Nin Start no Henkyou Ryoushu-sama streamed a week advance of the TV broadcast on Prime Video beginning July 3rd, 2026. Regular broadcasting began on July 10th, 2026.",
+        "season": "SUMMER",
+        "seasonYear": 2026,
+        "episodes": 12,
+        "duration": 25,
+        "averageScore": 68,
+        "meanScore": 68,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 37228,
+        "favourites": 568,
+        "trending": 2,
+        "genres": [
+          "Action",
+          "Comedy",
+          "Drama",
+          "Fantasy",
+          "Romance",
+          "Slice of Life"
+        ],
+        "source": "LIGHT_NOVEL",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196218-UsdTTCrwpDIN.jpg",
+        "heroPoster": null,
+        "coverColor": "#febb50",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/196218-lX0y9T76KQkC.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "animation studio42"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/62078"
+      },
+      {
+        "id": 38297,
+        "idMal": 38297,
+        "anilistId": 104252,
+        "title": "Demon Lord, Retry!",
+        "romajiTitle": "Maou-sama, Retry!",
+        "nativeTitle": "魔王様、リトライ!",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "The story centers on Akira Ono, a regular guy who works at a company that manages an online game. He often plays the game as his character \"Maou\" (Dark Lord). But one day, when he logs on, he is whisked into the game's fantasy world as his character. There, he meets a one-legged girl, and begins his adventures alongside her. But as he is a powerful \"Dark Lord,\" various nations and holy maidens journey to defeat him, and he stirs up trouble everywhere he goes.\n\n(Source: Anime News Network)",
+        "season": "SUMMER",
+        "seasonYear": 2019,
+        "episodes": 12,
+        "duration": 24,
+        "averageScore": 63,
+        "meanScore": 63,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 80387,
+        "favourites": 1105,
+        "trending": 1,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Fantasy"
+        ],
+        "source": "LIGHT_NOVEL",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx104252-DTFPQy0uae3o.png",
+        "heroPoster": null,
+        "coverColor": "#4393e4",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/104252-qeVvmiAPExqQ.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "EKACHI EPILKA"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/38297"
+      },
+      {
+        "id": 58473,
+        "idMal": 58473,
+        "anilistId": 176158,
+        "title": "Beheneko: The Elf-Girl's Cat is Secretly an S-Ranked Monster!",
+        "romajiTitle": "S-Rank Monster no \"Behemoth\" Dakedo, Neko to Machigawarete Elf Musume no Pet to Shite Kurashitemasu",
+        "nativeTitle": "Ｓランクモンスターの《ベヒーモス》だけど、猫と間違われてエルフ娘の騎士（ペット）として暮らしてます",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "Nobody asked to be a cat!\n\nAfter dying in a fight against the forces of evil, a knight is shocked to discover that instead of being reborn as a hero of humanity, he starts his new life as a behemoth-one of the most powerful monsters in the world! The only problem is that a baby behemoth looks an awful lot like...an adorable house cat?! Things grow even more confusing when a beautiful elf adventurer rescues him from the brink of death rather than finishing him off. This house-cat-slash-knight's baffling journey is just getting started...\n\n(Source: Yen Press)",
+        "season": "WINTER",
+        "seasonYear": 2025,
+        "episodes": 12,
+        "duration": 24,
+        "averageScore": 56,
+        "meanScore": 56,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 36088,
+        "favourites": 532,
+        "trending": 0,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Ecchi",
+          "Fantasy"
+        ],
+        "source": "LIGHT_NOVEL",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176158-nQ6EtQp76q6d.jpg",
+        "heroPoster": null,
+        "coverColor": "#e4bb5d",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/176158-gl9eDziks1ly.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "Zero-G",
+          "Saber Works"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/58473"
+      },
+      {
+        "id": 56923,
+        "idMal": 56923,
+        "anilistId": 170130,
+        "title": "Chillin' in Another World with Level 2 Super Cheat Powers",
+        "romajiTitle": "Lv2 Kara Cheat datta Moto Yuusha Kouho no Mattari Isekai Life",
+        "nativeTitle": "Lv2からチートだった元勇者候補のまったり異世界ライフ",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "The Magical Kingdom of Klyrode summons hundreds of heroes from other worlds every year to fight in their war against the Dark One and his army of powerful demons. Banaza is one of those heroes, summoned from the Royal Capital Paluma, but something’s not right—Banaza is only an average merchant. He has no magic, no fighting ability, and his stats are abysmal. Worse, a mishap leaves him unable to return home! Rejected as a hero and stranded in another world, abandoned to the far reaches of the kingdom by a cruel king who just wants him gone, Banaza’s fate looks pretty bleak. But what will happen once the failed hero candidate finds himself with super cheat powers once he hits level two?\n\n(Source: J-Novel Club)",
+        "season": "SPRING",
+        "seasonYear": 2024,
+        "episodes": 12,
+        "duration": 24,
+        "averageScore": 69,
+        "meanScore": 69,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 108420,
+        "favourites": 2692,
+        "trending": 5,
+        "genres": [
+          "Adventure",
+          "Fantasy",
+          "Romance"
+        ],
+        "source": "LIGHT_NOVEL",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx170130-tvhn13WYQ2qM.jpg",
+        "heroPoster": null,
+        "coverColor": "#50a1e4",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/170130-UfSdfrNR4BU8.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "J.C.STAFF"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/56923"
+      }
+    ],
+    "themeSongs": {
+      "openings": [],
+      "endings": []
+    },
+    "sourceMaterial": {
+      "source": "WEB_MANGA",
+      "title": "So What's Wrong with Getting Reborn as a Goblin?",
+      "format": "MANGA",
+      "status": "RELEASING",
+      "volumes": null,
+      "chapters": null,
+      "malId": 126524
+    },
+    "ageRating": null,
+    "externalLinks": [
+      {
+        "site": "Official Site",
+        "url": "https://tengobu-anime.com/",
+        "category": "official"
+      },
+      {
+        "site": "X (Twitter)",
+        "url": "https://x.com/tengobu_anime",
+        "category": "social"
+      },
+      {
+        "site": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/63712",
+        "category": "info"
+      }
+    ],
+    "awards": [],
+    "editorialSynopsis": {
+      "summary": "Blending mythic world mechanics, So What's Wrong with Getting Reborn as a Goblin? stands out within Fall 2026 as a compelling television anime series. Centered around Chloe, Karen, and Akira, the narrative explores key motifs such as goblin, reincarnation, and isekai, adapting web manga material for the screen.",
+      "productionBrief": "Animated by Bakkka with direction by Ryouta Kawahara, series composition from Yuuichirou Momose, and an original score composed by Takenoko Boy, the production spans a single-cour structure spanning 12 episodes at roughly 24 minutes each. It holds steady genre following with a 65% average rating across 35,072 tracked viewers and 5,686 community favorites.",
+      "watchOrderGuide": "Watch Order Note: So What's Wrong with Getting Reborn as a Goblin? stands as a self-contained tv entry—no prior franchise viewing is required before watching Episode 1.",
+      "highlights": [
+        "Primary Profile: Fantasy · Isekai · Reincarnation",
+        "Animation Studio: Bakkka",
+        "Key Focus Cast: Chloe, Karen, Akira",
+        "Series Continuity: Standalone viewing experience"
+      ],
+      "generatedBy": "EnterXEra Editorial Engine"
+    }
+  },
+  "watchOrder": {
+    "animeId": 63712,
+    "anchorMalId": 63712,
+    "anchorAnilistId": 209219,
+    "franchiseTitle": "So What's Wrong with Getting Reborn as a Goblin?",
+    "isStandalone": true,
+    "ordersDiffer": false,
+    "defaultOrder": "release",
+    "attachedViaParentTitle": null,
+    "releaseOrder": [
+      {
+        "id": 63712,
+        "anilistId": 209219,
+        "malId": 63712,
+        "stepNumber": 1,
+        "parallelLabel": null,
+        "title": "So What's Wrong with Getting Reborn as a Goblin?",
+        "romajiTitle": "Tensei Goblin Dakedo Shitsumon Aru?",
+        "format": "ONA",
+        "status": "RELEASING",
+        "episodes": 12,
+        "duration": 24,
+        "season": "FALL",
+        "seasonYear": 2026,
+        "startYear": 2026,
+        "startMonth": 10,
+        "startDay": 5,
+        "averageScore": 64,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
+        "siteUrl": "https://myanimelist.net/anime/63712",
+        "isCurrent": true,
+        "isUpcoming": false,
+        "relationToCurrent": "Current Entry"
+      }
+    ],
+    "chronologicalOrder": [
+      {
+        "id": 63712,
+        "anilistId": 209219,
+        "malId": 63712,
+        "stepNumber": 1,
+        "parallelLabel": null,
+        "title": "So What's Wrong with Getting Reborn as a Goblin?",
+        "romajiTitle": "Tensei Goblin Dakedo Shitsumon Aru?",
+        "format": "ONA",
+        "status": "RELEASING",
+        "episodes": 12,
+        "duration": 24,
+        "season": "FALL",
+        "seasonYear": 2026,
+        "startYear": 2026,
+        "startMonth": 10,
+        "startDay": 5,
+        "averageScore": 64,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
+        "siteUrl": "https://myanimelist.net/anime/63712",
+        "isCurrent": true,
+        "isUpcoming": false,
+        "relationToCurrent": "Current Entry"
+      }
+    ],
+    "movies": [],
+    "ovas": [],
+    "onas": [],
+    "specials": [],
+    "sideStories": [],
+    "alternatives": [],
+    "summaries": [
+      {
+        "id": 65257,
+        "anilistId": null,
+        "malId": 65257,
+        "title": "Little Us",
+        "romajiTitle": "Chiisana Bokura",
+        "format": "MUSIC",
+        "status": "FINISHED",
+        "episodes": 1,
+        "duration": 3,
+        "seasonYear": 2026,
+        "averageScore": null,
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1111/160688l.jpg",
+        "relationType": "OTHER",
+        "relatedToTitle": "So What's Wrong with Getting Reborn as a Goblin?",
+        "isCurrent": false,
+        "inMainOrder": false
+      }
+    ],
+    "companions": []
+  },
+  "seasonEpisodes": {},
+  "contentHash": "9ecffe5d34656f56"
+}
