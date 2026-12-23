@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": true,
   "createdAt": "2026-11-28T15:37:39.821Z",
-  "updatedAt": "2026-12-23T03:52:49.755Z",
+  "updatedAt": "2026-12-23T08:28:21.292Z",
   "completeness": {
     "episodeCount": 13,
     "episodeStillsCount": 13,
@@ -38,11 +38,11 @@
     "meanScore": 89,
     "malScore": 8.9,
     "malRank": 23,
-    "malPopularityRank": 1439,
-    "malMembers": 199770,
-    "malScoringUsers": 31993,
-    "popularity": 199770,
-    "favourites": 31993,
+    "malPopularityRank": 1438,
+    "malMembers": 199879,
+    "malScoringUsers": 32057,
+    "popularity": 199879,
+    "favourites": 32057,
     "trending": 0,
     "genres": [
       "Action",
@@ -61,7 +61,7 @@
     "nextAiringEpisode": {
       "airingAt": 1798293600,
       "episode": 13,
-      "timeUntilAiring": 295637
+      "timeUntilAiring": 279109
     },
     "siteUrl": "https://myanimelist.net/anime/61967",
     "tags": [
@@ -504,7 +504,7 @@
       },
       {
         "title": "Episode 12 - The King of Devils and the Boys with No Magic",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/eQLxgkmS09d0xWfDD3hOe4ceFea.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/abRpstcEMF4gisg5Y52k43I06XG.jpg",
         "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
         "site": "Crunchyroll",
         "overview": "Asta and Liebe have their final showdown with Lucifero.",
@@ -602,7 +602,7 @@
         "malScoringUsers": null,
         "popularity": 750740,
         "favourites": 43991,
-        "trending": 24,
+        "trending": 19,
         "genres": [
           "Action",
           "Adventure",
@@ -689,7 +689,7 @@
         "malScoringUsers": null,
         "popularity": 128990,
         "favourites": 4251,
-        "trending": 9,
+        "trending": 8,
         "genres": [
           "Action",
           "Adventure",
@@ -733,7 +733,7 @@
         "malScoringUsers": null,
         "popularity": 545763,
         "favourites": 34666,
-        "trending": 56,
+        "trending": 48,
         "genres": [
           "Action",
           "Adventure",
@@ -775,7 +775,7 @@
         "malScoringUsers": null,
         "popularity": 391390,
         "favourites": 15067,
-        "trending": 10,
+        "trending": 11,
         "genres": [
           "Action",
           "Adventure",
@@ -861,7 +861,7 @@
         "malScoringUsers": null,
         "popularity": 219384,
         "favourites": 12615,
-        "trending": 4,
+        "trending": 6,
         "genres": [
           "Action",
           "Adventure",
@@ -903,7 +903,7 @@
         "malScoringUsers": null,
         "popularity": 499918,
         "favourites": 13464,
-        "trending": 11,
+        "trending": 5,
         "genres": [
           "Action",
           "Drama",
@@ -921,50 +921,6 @@
         ],
         "nextAiringEpisode": null,
         "siteUrl": "https://myanimelist.net/anime/38671"
-      },
-      {
-        "id": 58059,
-        "idMal": 58059,
-        "anilistId": 174576,
-        "title": "Wistoria: Wand and Sword",
-        "romajiTitle": "Tsue to Tsurugi no Wistoria",
-        "nativeTitle": "杖と剣のウィストリア",
-        "titleLogo": null,
-        "format": "TV",
-        "status": "FINISHED",
-        "description": "A hard-working boy named Will enters a magic academy in hopes of becoming a great sorcerer. Unfortunately, there's a fatal flaw in his plan: he lacks the ability to use magic. Amid the cold stares of his classmates and instructors, Will feels discouraged at times, but he presses forward with unwavering determination. He can't use a wand, but he can wield a sword in his battle to reach the top of a magic-dominated world. He just needs to believe in his own unique strengths and remember the promise he made with someone precious to him...\n\n(Source: Crunchyroll)",
-        "season": "SUMMER",
-        "seasonYear": 2024,
-        "episodes": 12,
-        "duration": 24,
-        "averageScore": 79,
-        "meanScore": 79,
-        "malScore": null,
-        "malRank": null,
-        "malPopularityRank": null,
-        "malMembers": null,
-        "malScoringUsers": null,
-        "popularity": 188510,
-        "favourites": 6012,
-        "trending": 4,
-        "genres": [
-          "Action",
-          "Comedy",
-          "Drama",
-          "Fantasy"
-        ],
-        "source": "MANGA",
-        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174576-tpKcHG0eO6CS.jpg",
-        "heroPoster": null,
-        "coverColor": "#e4865d",
-        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/174576-6stJnscy5rCi.jpg",
-        "bannerSrcSet": null,
-        "studios": [
-          "Actas",
-          "Bandai Namco Pictures"
-        ],
-        "nextAiringEpisode": null,
-        "siteUrl": "https://myanimelist.net/anime/58059"
       },
       {
         "id": 40748,
@@ -990,7 +946,7 @@
         "malScoringUsers": null,
         "popularity": 1010452,
         "favourites": 68433,
-        "trending": 16,
+        "trending": 17,
         "genres": [
           "Action",
           "Drama",
@@ -1032,7 +988,7 @@
         "malScoringUsers": null,
         "popularity": 516652,
         "favourites": 24052,
-        "trending": 20,
+        "trending": 15,
         "genres": [
           "Action",
           "Drama",
@@ -1051,47 +1007,90 @@
         "siteUrl": "https://myanimelist.net/anime/51009"
       },
       {
-        "id": 22043,
-        "idMal": 22043,
-        "anilistId": 20626,
-        "title": "Fairy Tail Series 2",
-        "romajiTitle": "FAIRY TAIL (2014)",
-        "nativeTitle": "FAIRY TAIL (2014)",
+        "id": 58059,
+        "idMal": 58059,
+        "anilistId": 174576,
+        "title": "Wistoria: Wand and Sword",
+        "romajiTitle": "Tsue to Tsurugi no Wistoria",
+        "nativeTitle": "杖と剣のウィストリア",
         "titleLogo": null,
         "format": "TV",
         "status": "FINISHED",
-        "description": "The Grand Magic Games reaches its climax following Natsu Dragneel and Gajeel Redfox's stunning victory over Sting Eucliffe and Rogue Cheney of the Sabertooth guild. This success pushes the Fairy Tail guild closer to being crowned the overall champions, but obtaining victory isn't the only challenge they face. A mystery still surrounds a hooded stranger and the ominous Eclipse Gate, leaving more questions than answers.\n \nMore crazy adventures are on the horizon for Fairy Tail as their destructive antics and joyful rowdiness continue unabated. Their greatest trial is quickly approaching, but united as a family, the guild will always be ready to face any threat that comes their way.",
-        "season": "SPRING",
-        "seasonYear": 2014,
-        "episodes": 102,
+        "description": "A hard-working boy named Will enters a magic academy in hopes of becoming a great sorcerer. Unfortunately, there's a fatal flaw in his plan: he lacks the ability to use magic. Amid the cold stares of his classmates and instructors, Will feels discouraged at times, but he presses forward with unwavering determination. He can't use a wand, but he can wield a sword in his battle to reach the top of a magic-dominated world. He just needs to believe in his own unique strengths and remember the promise he made with someone precious to him...\n\n(Source: Crunchyroll)",
+        "season": "SUMMER",
+        "seasonYear": 2024,
+        "episodes": 12,
         "duration": 24,
-        "averageScore": 74,
-        "meanScore": 74,
+        "averageScore": 79,
+        "meanScore": 79,
         "malScore": null,
         "malRank": null,
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 190261,
-        "favourites": 4809,
-        "trending": 2,
+        "popularity": 188510,
+        "favourites": 6012,
+        "trending": 8,
         "genres": [
           "Action",
-          "Adventure",
+          "Comedy",
+          "Drama",
           "Fantasy"
         ],
         "source": "MANGA",
-        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20626-9LTreIofBgnu.jpg",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174576-tpKcHG0eO6CS.jpg",
         "heroPoster": null,
-        "coverColor": "#febb28",
-        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20626-tVqtIqsuRhCJ.jpg",
+        "coverColor": "#e4865d",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/174576-6stJnscy5rCi.jpg",
         "bannerSrcSet": null,
         "studios": [
-          "A-1 Pictures",
-          "Bridge"
+          "Actas",
+          "Bandai Namco Pictures"
         ],
         "nextAiringEpisode": null,
-        "siteUrl": "https://myanimelist.net/anime/22043"
+        "siteUrl": "https://myanimelist.net/anime/58059"
+      },
+      {
+        "id": 57658,
+        "idMal": 57658,
+        "anilistId": 172463,
+        "title": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
+        "romajiTitle": "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+        "nativeTitle": "呪術廻戦 死滅回游 前編",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "After the Shibuya Incident, a deadly jujutsu battle known as the Culling Game orchestrated by Noritoshi Kamo erupts across ten colonies in Japan.\n\nHaunted by guilt over the mass killings in Shibuya and wary of Sukuna’s interest in Fushiguro, Itadori chooses not to return to Jujutsu High. Instead, he teams up with Choso to exorcise the countless cursed spirits unleashed by Noritoshi Kamo.\nAmid this chaos, the Jujutsu Headquarters revokes Yuji Itadori’s suspended death sentence and appoints special-grade sorcerer Yuta Okkotsu as his executioner. \n\nNewly awakened modern sorcerers and resurrected ancient ones,  now fighting as players in the Culling Game, collide with conflicting motives, driving the world once more toward an age ruled by jujutsu.\n\n(Source: TOHO Animation)",
+        "season": "WINTER",
+        "seasonYear": 2026,
+        "episodes": 12,
+        "duration": 24,
+        "averageScore": 86,
+        "meanScore": 86,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 282232,
+        "favourites": 9925,
+        "trending": 10,
+        "genres": [
+          "Action",
+          "Drama",
+          "Supernatural"
+        ],
+        "source": "MANGA",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172463-LnXqHzt74SJL.jpg",
+        "heroPoster": null,
+        "coverColor": "#78aee4",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/172463-3J2o3qQZadFJ.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "MAPPA"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/57658"
       }
     ],
     "themeSongs": {
@@ -1128,7 +1127,7 @@
     "awards": [],
     "editorialSynopsis": {
       "summary": "Set apart by relentless kinetic momentum and arcane lore across richly imagined realms, Black Clover Season 2 delivers a focused television anime series experience from Fall 2026. Centered around Noelle Silva, Yuno, and Asta, the narrative explores key motifs such as magic, male protagonist, and shounen, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by Studio Pierrot with direction by Ayataka Tanemura, series composition from Keiichirou Oochi, and an original score composed by Minako Seki, the production spans a single-cour structure spanning 13 episodes at roughly 24 minutes each. It holds widespread critical acclaim with an 89% average rating across 199,770 tracked viewers and 31,993 community favorites.",
+      "productionBrief": "Animated by Studio Pierrot with direction by Ayataka Tanemura, series composition from Keiichirou Oochi, and an original score composed by Minako Seki, the production spans a single-cour structure spanning 13 episodes at roughly 24 minutes each. It holds widespread critical acclaim with an 89% average rating across 199,879 tracked viewers and 32,057 community favorites.",
       "watchOrderGuide": "Watch Order Note: Catch up with \"Black Clover\" prior to starting Black Clover Season 2 so returning character arcs and world events carry full weight.",
       "highlights": [
         "Primary Profile: Action · Fantasy · Shounen",
@@ -1626,5 +1625,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "8ffac0a7cb3366fc"
+  "contentHash": "d800330aabed26b0"
 }
