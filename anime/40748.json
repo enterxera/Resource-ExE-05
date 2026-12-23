@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-29T00:11:10.176Z",
-  "updatedAt": "2026-11-29T00:11:10.176Z",
+  "updatedAt": "2026-12-23T12:27:12.496Z",
   "completeness": {
     "episodeCount": 24,
     "episodeStillsCount": 24,
@@ -15,6 +15,8 @@
     "hasBackdrop": true,
     "hasWatchOrder": true,
     "watchOrderStepsCount": 5,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
     "seasonKeys": []
   },
   "detail": {
@@ -35,12 +37,12 @@
     "averageScore": 85,
     "meanScore": 85,
     "malScore": 8.48,
-    "malRank": 176,
+    "malRank": 177,
     "malPopularityRank": 10,
-    "malMembers": 3144246,
-    "malScoringUsers": 2073150,
-    "popularity": 3144246,
-    "favourites": 2073150,
+    "malMembers": 3154643,
+    "malScoringUsers": 2080096,
+    "popularity": 3154643,
+    "favourites": 2080096,
     "trending": 0,
     "genres": [
       "Action",
@@ -293,6 +295,66 @@
         "voiceActorName": "Subaru Kimura",
         "voiceActorNative": "木村昴",
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n107480-h2RgLXNP7hcj.png"
+      },
+      {
+        "characterId": 156848,
+        "characterName": "Kasumi Miwa",
+        "characterNative": "三輪霞",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b156848-Rf0tuoQCNyZV.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Chinatsu Akasaki",
+        "voiceActorNative": "赤﨑千夏",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n107652-wHdkKzhetbiH.jpg"
+      },
+      {
+        "characterId": 156991,
+        "characterName": "Jougo",
+        "characterNative": "漏瑚",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b156991-niYjdp9CxO4w.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Shigeru Chiba",
+        "voiceActorNative": "千葉繁",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95255-VOwYfPMZuZGQ.png"
+      },
+      {
+        "characterId": 157115,
+        "characterName": "Toge Inumaki",
+        "characterNative": "狗巻棘",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b157115-kdhRYQdVhH95.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kouki Uchiyama",
+        "voiceActorNative": "内山昂輝",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n96764-yJWGrhjanDJQ.png"
+      },
+      {
+        "characterId": 157116,
+        "characterName": "Chousou",
+        "characterNative": "脹相",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b157116-2jYQf3y8NeTZ.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Daisuke Namikawa",
+        "voiceActorNative": "浪川大輔",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95087-6dlBBbejsPyg.png"
+      },
+      {
+        "characterId": 157214,
+        "characterName": "Junpei Yoshino",
+        "characterNative": "吉野順平",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b157214-ROBNoXVEXRNy.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yoshitaka Yamaya",
+        "voiceActorNative": "山谷祥生",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n118591-rOO8iwizHVUV.png"
+      },
+      {
+        "characterId": 157215,
+        "characterName": "Mei Mei",
+        "characterNative": "冥冥",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b157215-I3TQJu8nkDwD.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kotono Mitsuishi",
+        "voiceActorNative": "三石琴乃",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95009-d01Dg8mMwcg6.png"
       }
     ],
     "relations": [
@@ -302,7 +364,7 @@
         "title": "Jujutsu Kaisen Official PVs",
         "format": "PV",
         "episodes": 3,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1792/96959l.jpg"
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1792/96959l.webp"
       },
       {
         "id": 48561,
@@ -310,7 +372,7 @@
         "title": "Jujutsu Kaisen 0",
         "format": "MOVIE",
         "episodes": 1,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1121/119044l.jpg"
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1121/119044l.webp"
       },
       {
         "id": 51009,
@@ -776,9 +838,9 @@
         "malScore": 8.39,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 3536708,
+        "malMembers": 3545081,
         "malScoringUsers": null,
-        "popularity": 3536708,
+        "popularity": 3545081,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -820,9 +882,9 @@
         "malScore": 8.41,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 2058356,
+        "malMembers": 2067466,
         "malScoringUsers": null,
-        "popularity": 2058356,
+        "popularity": 2067466,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -864,9 +926,9 @@
         "malScore": 8.01,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 2270631,
+        "malMembers": 2276291,
         "malScoringUsers": null,
-        "popularity": 2270631,
+        "popularity": 2276291,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -907,9 +969,9 @@
         "malScore": 8.03,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 3183184,
+        "malMembers": 3190284,
         "malScoringUsers": null,
-        "popularity": 3183184,
+        "popularity": 3190284,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -951,9 +1013,9 @@
         "malScore": 7.94,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 2349620,
+        "malMembers": 2352714,
         "malScoringUsers": null,
-        "popularity": 2349620,
+        "popularity": 2352714,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -994,9 +1056,9 @@
         "malScore": 9.03,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 3266791,
+        "malMembers": 3274388,
         "malScoringUsers": null,
-        "popularity": 3266791,
+        "popularity": 3274388,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1037,9 +1099,9 @@
         "malScore": 8.29,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 2807627,
+        "malMembers": 2813401,
         "malScoringUsers": null,
-        "popularity": 2807627,
+        "popularity": 2813401,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1081,9 +1143,9 @@
         "malScore": 7.46,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 2078479,
+        "malMembers": 2080800,
         "malScoringUsers": null,
-        "popularity": 2078479,
+        "popularity": 2080800,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1094,7 +1156,7 @@
           "Supernatural"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/10/75195l.jpg",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/10/75195l.webp",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -1125,9 +1187,9 @@
         "malScore": 7.82,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 3372307,
+        "malMembers": 3378757,
         "malScoringUsers": null,
-        "popularity": 3372307,
+        "popularity": 3378757,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1137,7 +1199,7 @@
           "Super Power"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/10/78745l.jpg",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/10/78745l.webp",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -1168,9 +1230,9 @@
         "malScore": 7.07,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 1019868,
+        "malMembers": 1021378,
         "malScoringUsers": null,
-        "popularity": 1019868,
+        "popularity": 1021378,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -1180,7 +1242,7 @@
           "Urban Fantasy"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1722/107269l.jpg",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1722/107269l.webp",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -1213,9 +1275,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 511469,
-        "favourites": 18556,
-        "trending": 10,
+        "popularity": 515115,
+        "favourites": 19173,
+        "trending": 6,
         "genres": [
           "Action",
           "Drama",
@@ -1257,9 +1319,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 520628,
-        "favourites": 13670,
-        "trending": 5,
+        "popularity": 524500,
+        "favourites": 14433,
+        "trending": 6,
         "genres": [
           "Action",
           "Adventure",
@@ -1279,6 +1341,37 @@
         ],
         "nextAiringEpisode": null,
         "siteUrl": "https://myanimelist.net/anime/40456"
+      }
+    ],
+    "themeSongs": {
+      "openings": [],
+      "endings": []
+    },
+    "sourceMaterial": {
+      "source": "MANGA",
+      "title": "Jujutsu Kaisen",
+      "format": "MANGA",
+      "status": "FINISHED",
+      "volumes": 30,
+      "chapters": 272,
+      "malId": 113138
+    },
+    "ageRating": null,
+    "externalLinks": [
+      {
+        "site": "Official Site",
+        "url": "https://jujutsukaisen.jp/",
+        "category": "official"
+      },
+      {
+        "site": "X (Twitter)",
+        "url": "https://twitter.com/animejujutsu",
+        "category": "social"
+      },
+      {
+        "site": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/40748",
+        "category": "info"
       }
     ],
     "awards": [
@@ -1375,7 +1468,7 @@
     ],
     "editorialSynopsis": {
       "summary": "Set apart by relentless kinetic momentum, Jujutsu Kaisen delivers a focused television anime series experience from Fall 2020. Centered around Megumi Fushiguro, Yuuji Itadori, and Satoru Gojou, the narrative explores key motifs such as urban fantasy, shounen, and curses, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by MAPPA with direction by Seong-Hu Park and series composition from Hiroshi Seko, the production spans a two-cour structure spanning 24 episodes at roughly 24 minutes each. It holds widespread critical acclaim with an 85% average rating across 3,144,246 tracked viewers and 2,073,150 community favorites.",
+      "productionBrief": "Animated by MAPPA with direction by Seong-Hu Park and series composition from Hiroshi Seko, the production spans a two-cour structure spanning 24 episodes at roughly 24 minutes each. It holds widespread critical acclaim with an 85% average rating across 3,154,643 tracked viewers and 2,080,096 community favorites.",
       "watchOrderGuide": "Watch Order Note: This installment continues directly from \"Jujutsu Kaisen 0\". Viewers should finish the preceding entry first before proceeding onward to \"Jujutsu Kaisen Season 2\".",
       "highlights": [
         "Primary Profile: Action · Award Winning · School",
@@ -1504,10 +1597,10 @@
         "status": "NOT_YET_RELEASED",
         "episodes": null,
         "duration": null,
-        "season": null,
-        "seasonYear": null,
-        "startYear": null,
-        "startMonth": null,
+        "season": "FALL",
+        "seasonYear": 2027,
+        "startYear": 2027,
+        "startMonth": 10,
         "startDay": null,
         "averageScore": null,
         "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209895-vTRv4YqkdAbX.jpg",
@@ -1626,10 +1719,10 @@
         "status": "NOT_YET_RELEASED",
         "episodes": null,
         "duration": null,
-        "season": null,
-        "seasonYear": null,
-        "startYear": null,
-        "startMonth": null,
+        "season": "FALL",
+        "seasonYear": 2027,
+        "startYear": 2027,
+        "startMonth": 10,
         "startDay": null,
         "averageScore": null,
         "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209895-vTRv4YqkdAbX.jpg",
@@ -1925,5 +2018,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "ad690798fb3581e7"
+  "contentHash": "c8f6d7ff83f18141"
 }
