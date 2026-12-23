@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-28T16:42:27.388Z",
-  "updatedAt": "2026-11-28T17:15:29.854Z",
+  "updatedAt": "2026-12-23T13:21:22.048Z",
   "completeness": {
     "episodeCount": 1,
     "episodeStillsCount": 1,
@@ -15,6 +15,8 @@
     "hasBackdrop": true,
     "hasWatchOrder": true,
     "watchOrderStepsCount": 3,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
     "seasonKeys": []
   },
   "detail": {
@@ -32,15 +34,15 @@
     "seasonYear": 2025,
     "episodes": 1,
     "duration": 100,
-    "averageScore": 91,
-    "meanScore": 91,
-    "malScore": 9.05,
-    "malRank": 5,
-    "malPopularityRank": 443,
-    "malMembers": 582042,
-    "malScoringUsers": 382781,
-    "popularity": 582042,
-    "favourites": 382781,
+    "averageScore": 90,
+    "meanScore": 90,
+    "malScore": 9.04,
+    "malRank": 7,
+    "malPopularityRank": 438,
+    "malMembers": 591693,
+    "malScoringUsers": 389803,
+    "popularity": 591693,
+    "favourites": 389803,
     "trending": 0,
     "genres": [
       "Action",
@@ -50,8 +52,8 @@
       "Urban Fantasy"
     ],
     "source": "MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1763/150638l.jpg",
-    "heroPoster": "https://image.tmdb.org/t/p/w500/i69jR67amezdJ3sx6OOvOGn7HAR.jpg",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1763/150638l.webp",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/crBfxNvvsQV3rATX12EuX4W9ECo.jpg",
     "coverColor": "#e43550",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
     "bannerSrcSet": "https://image.tmdb.org/t/p/w780/pQBjQCtldmru3EhWVH83qKfnvPL.jpg 780w, https://image.tmdb.org/t/p/w1280/pQBjQCtldmru3EhWVH83qKfnvPL.jpg 1280w",
@@ -293,6 +295,66 @@
         "voiceActorName": "Kenji Akabane",
         "voiceActorNative": "赤羽根健治",
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n102512-3nVZNCewjZYm.png"
+      },
+      {
+        "characterId": 174271,
+        "characterName": "Nyaako",
+        "characterNative": "ニャーコ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b174271-iC0Ul9YfLOk6.png",
+        "role": "SUPPORTING",
+        "voiceActorName": null,
+        "voiceActorNative": null,
+        "voiceActorImage": null
+      },
+      {
+        "characterId": 174276,
+        "characterName": "Taifuu no Akuma",
+        "characterNative": "台風の悪魔",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b174276-stAdWlAYg0y1.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Eri Kitamura",
+        "voiceActorNative": "喜多村英梨",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95413-FwAIrc8Ishpt.png"
+      },
+      {
+        "characterId": 174277,
+        "characterName": "Katou",
+        "characterNative": "加藤",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b174277-M7koGJI5jVwh.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kento Shiraishi",
+        "voiceActorNative": "白石兼斗",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n203133-cdhZPKIQA0Qh.png"
+      },
+      {
+        "characterId": 174280,
+        "characterName": "Tanabe",
+        "characterNative": "田辺",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b174280-tfDQTac63uq4.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Tarou Kiuchi",
+        "voiceActorNative": "木内太郎",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n133568-70WCSKzlhpKc.jpg"
+      },
+      {
+        "characterId": 174285,
+        "characterName": "Masaki Andou",
+        "characterNative": "安藤マサキ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b174285-1xeZ6Vd7sP0y.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Akihiro Mine",
+        "voiceActorNative": "峰晃弘",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n166430-JQyWkVxXkSdB.png"
+      },
+      {
+        "characterId": 290671,
+        "characterName": "Kitsune no Akuma",
+        "characterNative": "狐の悪魔",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b290671-YaauAZvHLnyo.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yuuko Kaida",
+        "voiceActorNative": "甲斐田裕子",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95428-1e4kSvr5fkmQ.png"
       }
     ],
     "relations": [
@@ -308,7 +370,7 @@
         "id": 63143,
         "relationType": "SEQUEL",
         "title": "Chainsaw Man: Assassins Arc",
-        "format": "UNKNOWN",
+        "format": "TV",
         "episodes": 0,
         "coverImage": "https://cdn.myanimelist.net/images/anime/1432/154522l.jpg"
       }
@@ -316,7 +378,7 @@
     "streamingEpisodes": [
       {
         "title": "Episode 1 - Chainsaw Man - The Movie: Reze Arc",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2tZkjvB5f4jCq1s8eDNM7Uo3MeK.jpg",
         "url": "https://www.crunchyroll.com/series/GNVHKN92K/chainsaw-man--the-movie-reze-arc",
         "site": "Crunchyroll",
         "overview": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos.",
@@ -366,9 +428,9 @@
         "malScore": 7.24,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 132156,
+        "malMembers": 132593,
         "malScoringUsers": null,
-        "popularity": 132156,
+        "popularity": 132593,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -407,9 +469,9 @@
         "malScore": 8.78,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 524720,
+        "malMembers": 525958,
         "malScoringUsers": null,
-        "popularity": 524720,
+        "popularity": 525958,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -445,14 +507,14 @@
         "seasonYear": 2018,
         "episodes": 24,
         "duration": null,
-        "averageScore": 85,
-        "meanScore": 85,
-        "malScore": 8.45,
+        "averageScore": 84,
+        "meanScore": 84,
+        "malScore": 8.44,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 985157,
+        "malMembers": 987517,
         "malScoringUsers": null,
-        "popularity": 985157,
+        "popularity": 987517,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -494,12 +556,12 @@
         "duration": null,
         "averageScore": 85,
         "meanScore": 85,
-        "malScore": 8.53,
+        "malScore": 8.52,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 1826164,
+        "malMembers": 1830715,
         "malScoringUsers": null,
-        "popularity": 1826164,
+        "popularity": 1830715,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -540,9 +602,9 @@
         "malScore": 7.2,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 129628,
+        "malMembers": 129833,
         "malScoringUsers": null,
-        "popularity": 129628,
+        "popularity": 129833,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -553,7 +615,7 @@
           "Supernatural"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1103/99778l.jpg",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1103/99778l.webp",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -584,9 +646,9 @@
         "malScore": 7.14,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 61013,
+        "malMembers": 61601,
         "malScoringUsers": null,
-        "popularity": 61013,
+        "popularity": 61601,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -626,9 +688,9 @@
         "malScore": 7.85,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 947089,
+        "malMembers": 948497,
         "malScoringUsers": null,
-        "popularity": 947089,
+        "popularity": 948497,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -669,9 +731,9 @@
         "malScore": 7.79,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 3110897,
+        "malMembers": 3116424,
         "malScoringUsers": null,
-        "popularity": 3110897,
+        "popularity": 3116424,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -685,7 +747,7 @@
           "Urban Fantasy"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1498/134443l.jpg",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1498/134443l.webp",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -716,9 +778,9 @@
         "malScore": 8.64,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 449840,
+        "malMembers": 456515,
         "malScoringUsers": null,
-        "popularity": 449840,
+        "popularity": 456515,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -729,7 +791,7 @@
           "Supernatural"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1681/148216l.jpg",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1681/148216l.webp",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -762,9 +824,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 130991,
-        "favourites": 8950,
-        "trending": 4,
+        "popularity": 133005,
+        "favourites": 9153,
+        "trending": 2,
         "genres": [
           "Drama",
           "Slice of Life"
@@ -803,9 +865,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 52665,
-        "favourites": 1128,
-        "trending": 3,
+        "popularity": 53536,
+        "favourites": 1151,
+        "trending": 1,
         "genres": [
           "Action",
           "Comedy",
@@ -854,9 +916,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 276895,
-        "favourites": 9571,
-        "trending": 15,
+        "popularity": 282440,
+        "favourites": 9925,
+        "trending": 13,
         "genres": [
           "Action",
           "Drama",
@@ -873,6 +935,57 @@
         ],
         "nextAiringEpisode": null,
         "siteUrl": "https://myanimelist.net/anime/57658"
+      }
+    ],
+    "themeSongs": {
+      "openings": [],
+      "endings": []
+    },
+    "sourceMaterial": {
+      "source": "MANGA",
+      "title": "Chainsaw Man",
+      "format": "MANGA",
+      "status": "FINISHED",
+      "volumes": 24,
+      "chapters": 232,
+      "malId": 116778
+    },
+    "ageRating": null,
+    "externalLinks": [
+      {
+        "site": "Official Site",
+        "url": "https://chainsawman.dog/movie_reze/",
+        "category": "official"
+      },
+      {
+        "site": "Official Site",
+        "url": "https://chainsawman.movie/home/",
+        "category": "official"
+      },
+      {
+        "site": "Facebook",
+        "url": "https://www.facebook.com/chainsawman.en",
+        "category": "official"
+      },
+      {
+        "site": "X (Twitter)",
+        "url": "https://twitter.com/CHAINSAWMAN_PR",
+        "category": "social"
+      },
+      {
+        "site": "Instagram",
+        "url": "https://www.instagram.com/chainsaw_en/",
+        "category": "social"
+      },
+      {
+        "site": "TikTok",
+        "url": "https://www.tiktok.com/@chainsawman_pr",
+        "category": "social"
+      },
+      {
+        "site": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/57555",
+        "category": "info"
       }
     ],
     "awards": [
@@ -996,7 +1109,7 @@
     ],
     "editorialSynopsis": {
       "summary": "Chainsaw Man – The Movie: Reze Arc is a Summer 2025 theatrical anime feature that weaves together high-stakes kinetic battles and mythic world mechanics. Centered around Denji and Reze, the narrative explores key motifs such as monster boy, demons, and urban fantasy, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by MAPPA with direction by Tatsuya Yoshihara, the production spans a focused 100-minute theatrical runtime. It holds widespread critical acclaim with a 91% average rating across 582,042 tracked viewers and 382,781 community favorites.",
+      "productionBrief": "Animated by MAPPA with direction by Tatsuya Yoshihara, the production spans a focused 100-minute theatrical runtime. It holds widespread critical acclaim with a 90% average rating across 591,693 tracked viewers and 389,803 community favorites.",
       "watchOrderGuide": "Watch Order Note: This installment continues directly from \"Chainsaw Man\". Viewers should finish the preceding entry first before proceeding onward to \"Chainsaw Man: Assassins Arc\".",
       "highlights": [
         "Primary Profile: Action · Fantasy · Gore",
@@ -1077,9 +1190,9 @@
         "status": "NOT_YET_RELEASED",
         "episodes": null,
         "duration": null,
-        "season": null,
-        "seasonYear": null,
-        "startYear": null,
+        "season": "SUMMER",
+        "seasonYear": 2027,
+        "startYear": 2027,
         "startMonth": null,
         "startDay": null,
         "averageScore": null,
@@ -1151,9 +1264,9 @@
         "status": "NOT_YET_RELEASED",
         "episodes": null,
         "duration": null,
-        "season": null,
-        "seasonYear": null,
-        "startYear": null,
+        "season": "SUMMER",
+        "seasonYear": 2027,
+        "startYear": 2027,
         "startMonth": null,
         "startDay": null,
         "averageScore": null,
@@ -1359,5 +1472,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "705eed9d1d31e733"
+  "contentHash": "d0b8ae9c59337379"
 }
