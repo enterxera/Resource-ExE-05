@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "malId": 57612,
   "anilistId": 172192,
-  "status": "RELEASING",
+  "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-29T04:45:53.006Z",
-  "updatedAt": "2026-11-29T04:45:53.006Z",
+  "updatedAt": "2026-12-24T13:09:48.486Z",
   "completeness": {
     "episodeCount": 12,
-    "episodeStillsCount": 8,
-    "episodeOverviewsCount": 8,
+    "episodeStillsCount": 12,
+    "episodeOverviewsCount": 12,
     "providersCount": 2,
     "hasTitleLogo": true,
     "hasBackdrop": true,
@@ -28,7 +28,7 @@
     "nativeTitle": "帰還者の魔法は特別です 2期",
     "titleLogo": "https://image.tmdb.org/t/p/w500/ah6wYzvs50YeR5PpMUjWKCknako.png",
     "format": "TV",
-    "status": "RELEASING",
+    "status": "FINISHED",
     "description": "Second season of Kikansha no Mahou wa Tokubetsu desu.",
     "season": "FALL",
     "seasonYear": 2026,
@@ -36,14 +36,14 @@
     "duration": 24,
     "averageScore": 70,
     "meanScore": 70,
-    "malScore": 6.95,
-    "malRank": 5196,
-    "malPopularityRank": 3235,
-    "malMembers": 64381,
-    "malScoringUsers": 4169,
-    "popularity": 64381,
-    "favourites": 4169,
-    "trending": 0,
+    "malScore": 6.99,
+    "malRank": 5025,
+    "malPopularityRank": 3116,
+    "malMembers": 69277,
+    "malScoringUsers": 8700,
+    "popularity": 69277,
+    "favourites": 560,
+    "trending": 123,
     "genres": [
       "Action",
       "Fantasy",
@@ -51,32 +51,32 @@
       "Time Travel"
     ],
     "source": "WEB_MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1740/160052l.webp",
-    "heroPoster": "https://cdn.myanimelist.net/images/anime/1740/160052l.webp",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1740/160052l.jpg",
+    "heroPoster": "https://cdn.myanimelist.net/images/anime/1740/160052l.jpg",
     "coverColor": "#f19328",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg",
     "bannerSrcSet": "https://image.tmdb.org/t/p/w780/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg 780w, https://image.tmdb.org/t/p/w1280/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg 1280w",
     "studios": [
       "Arvo Animation"
     ],
-    "nextAiringEpisode": {
-      "airingAt": 1796226300,
-      "episode": 9,
-      "timeUntilAiring": 298752
-    },
+    "nextAiringEpisode": null,
     "siteUrl": "https://myanimelist.net/anime/57612",
     "tags": [
       {
+        "name": "Swordplay",
+        "rank": 79
+      },
+      {
         "name": "Male Protagonist",
-        "rank": 20
+        "rank": 73
       },
       {
         "name": "Magic",
-        "rank": 20
+        "rank": 73
       },
       {
         "name": "CGI",
-        "rank": 20
+        "rank": 60
       }
     ],
     "trailer": {
@@ -208,6 +208,16 @@
         "voiceActorName": null,
         "voiceActorNative": null,
         "voiceActorImage": null
+      },
+      {
+        "characterId": 330045,
+        "characterName": "Priscilla Heisilgard",
+        "characterNative": "프리실라 하이실카이트",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b330045-zgz4P5pq0mnx.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Ayako Kawasumi",
+        "voiceActorNative": "川澄綾子",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95013-854sZdHTaabG.png"
       }
     ],
     "relations": [
@@ -319,49 +329,49 @@
       },
       {
         "title": "Episode 9 - New Hope",
-        "thumbnail": null,
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cg9q0FkLcYNn4IaaWI00ayAVWcD.jpg",
         "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
         "site": "Crunchyroll",
-        "overview": null,
+        "overview": "Kelt and Desir compete at the joint exercise. Then, Desir welcomes new members to enter the party competition.",
         "runtime": 24,
         "airingAt": 1796256000,
-        "isUpcoming": true,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       },
       {
-        "title": "Episode 10 - Episode 10",
-        "thumbnail": null,
+        "title": "Episode 10 - Dungeon Attack",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/71fgUZnJEuO2PTpzYb0gtkLpDmF.jpg",
         "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
         "site": "Crunchyroll",
-        "overview": null,
+        "overview": "Desir and his party take on the dungeon of Arwinbets while Arzeria regards Desir as his rival.",
         "runtime": 24,
         "airingAt": 1796860800,
-        "isUpcoming": true,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       },
       {
-        "title": "Episode 11 - Episode 11",
-        "thumbnail": null,
+        "title": "Episode 11 - Mother Worm",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1GUeQhE4Xqi8qxqZePZ1yeZDh4D.jpg",
         "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
         "site": "Crunchyroll",
-        "overview": null,
+        "overview": "The fight with the mother worm is now a real fight to the death due to the abnormality in the Shadow World.",
         "runtime": 24,
         "airingAt": 1797465600,
-        "isUpcoming": true,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       },
       {
-        "title": "Episode 12 - Episode 12",
-        "thumbnail": null,
+        "title": "Episode 12 - Imperial Sword \"Royal Guard\"",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jNv4BOyVGA9VwCGV3GsHKEJ94Wf.jpg",
         "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
         "site": "Crunchyroll",
-        "overview": null,
+        "overview": "After the National Day festivities, Brigitte summons Desir to meet someone, who turns out to be...",
         "runtime": 24,
         "airingAt": 1798070400,
-        "isUpcoming": true,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       }
@@ -414,19 +424,7 @@
       "chapters": null,
       "malId": null
     },
-    "awards": [],
-    "editorialSynopsis": {
-      "summary": "A Returner's Magic Should Be Special Season 2 is a Fall 2026 television anime series that weaves together high-stakes kinetic battles and mythic world mechanics. Centered around Desir Herrman, the narrative explores key motifs such as action and fantasy, adapting web manga material for the screen.",
-      "productionBrief": "Animated by Arvo Animation with direction by Taishi Kawaguchi and series composition from Takamitsu Kouno, the production spans a single-cour structure spanning 12 episodes at roughly 24 minutes each. It holds steady genre following with a 70% average rating across 64,381 tracked viewers and 4,169 community favorites.",
-      "watchOrderGuide": "Watch Order Note: Catch up with \"A Returner's Magic Should Be Special\" prior to starting A Returner's Magic Should Be Special Season 2 so returning character arcs and world events carry full weight.",
-      "highlights": [
-        "Primary Profile: Action · Fantasy · School",
-        "Animation Studio: Arvo Animation",
-        "Key Focus Cast: Desir Herrman",
-        "Series Continuity: Direct sequel / continuation of A Returner's Magic Should Be Special"
-      ],
-      "generatedBy": "EnterXEra Editorial Engine"
-    }
+    "awards": []
   },
   "watchOrder": {
     "animeId": 57612,
@@ -547,5 +545,5 @@
     "companions": []
   },
   "seasonEpisodes": {},
-  "contentHash": "ed3a35ac421db2fd"
+  "contentHash": "18b4e04d9e6e0115"
 }
