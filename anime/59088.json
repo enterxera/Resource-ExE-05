@@ -5,11 +5,11 @@
   "status": "RELEASING",
   "isComplete": true,
   "createdAt": "2026-12-12T06:45:52.089Z",
-  "updatedAt": "2026-12-12T06:45:52.089Z",
+  "updatedAt": "2026-12-24T06:42:45.065Z",
   "completeness": {
     "episodeCount": 13,
-    "episodeStillsCount": 11,
-    "episodeOverviewsCount": 11,
+    "episodeStillsCount": 13,
+    "episodeOverviewsCount": 12,
     "providersCount": 2,
     "hasTitleLogo": true,
     "hasBackdrop": true,
@@ -36,13 +36,13 @@
     "duration": 24,
     "averageScore": 78,
     "meanScore": 78,
-    "malScore": 7.83,
-    "malRank": 1125,
-    "malPopularityRank": 2613,
-    "malMembers": 92253,
-    "malScoringUsers": 8418,
-    "popularity": 92253,
-    "favourites": 8418,
+    "malScore": 7.79,
+    "malRank": 1233,
+    "malPopularityRank": 2579,
+    "malMembers": 94709,
+    "malScoringUsers": 9772,
+    "popularity": 94709,
+    "favourites": 9772,
     "trending": 0,
     "genres": [
       "Action",
@@ -61,9 +61,9 @@
       "LIDENFILMS"
     ],
     "nextAiringEpisode": {
-      "airingAt": 1797610980,
-      "episode": 12,
-      "timeUntilAiring": 553032
+      "airingAt": 1798215780,
+      "episode": 13,
+      "timeUntilAiring": 121221
     },
     "siteUrl": "https://myanimelist.net/anime/59088",
     "tags": [
@@ -73,11 +73,15 @@
       },
       {
         "name": "Delinquents",
-        "rank": 87
+        "rank": 88
       },
       {
         "name": "Gangs",
-        "rank": 86
+        "rank": 88
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 73
       },
       {
         "name": "Urban",
@@ -88,16 +92,12 @@
         "rank": 50
       },
       {
-        "name": "Heterosexual",
-        "rank": 40
+        "name": "Time Manipulation",
+        "rank": 50
       },
       {
         "name": "Tragedy",
         "rank": 40
-      },
-      {
-        "name": "Crime",
-        "rank": 20
       }
     ],
     "trailer": {
@@ -368,7 +368,7 @@
         "title": "Tokyo Revengers: Tenjiku Arc",
         "format": "TV",
         "episodes": 13,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1853/139843l.jpg"
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1853/139843l.webp"
       },
       {
         "id": 59091,
@@ -513,25 +513,25 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 12 - Episode 12",
-        "thumbnail": null,
+        "title": "Episode 12 - Inherit the Crown",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4blI1JDrUhsuzBfVsTRXuzG2Opx.jpg",
         "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4",
         "site": "Hulu",
-        "overview": null,
+        "overview": "Takemichi launches a new team with Chifuyu, Hakkai, and Inupi. The Kawata brothers show up uninvited, but Takemichi welcomes them in, along with Pah-chin and Peh-yan. However, he holds off on recruiting Mitsuya, who is focused on his dream of becoming a designer. When Takemichi goes to invite Senju, she tells him about a past incident that changed both Mikey and Sanzu.",
         "runtime": 24,
         "airingAt": 1797552000,
-        "isUpcoming": true,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       },
       {
-        "title": "Episode 13 - Episode 13",
-        "thumbnail": null,
+        "title": "Episode 13 - The Picaresque / Let You Down / One Foot in the Grave",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/70IIlWnzPjItSUE5FnKbGGbdvgC.jpg",
         "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4",
         "site": "Hulu",
         "overview": null,
         "runtime": 24,
-        "airingAt": 1798156800,
+        "airingAt": 1798215780,
         "isUpcoming": true,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
@@ -594,9 +594,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 199929,
-        "favourites": 5986,
-        "trending": 4,
+        "popularity": 201142,
+        "favourites": 6097,
+        "trending": 8,
         "genres": [
           "Action",
           "Comedy",
@@ -636,9 +636,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 458729,
-        "favourites": 17093,
-        "trending": 11,
+        "popularity": 460420,
+        "favourites": 17244,
+        "trending": 12,
         "genres": [
           "Action",
           "Drama",
@@ -679,9 +679,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 149062,
-        "favourites": 2907,
-        "trending": 3,
+        "popularity": 149829,
+        "favourites": 2968,
+        "trending": 2,
         "genres": [
           "Action",
           "Drama",
@@ -722,8 +722,8 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 8477,
-        "favourites": 156,
+        "popularity": 8486,
+        "favourites": 155,
         "trending": 0,
         "genres": [
           "Comedy"
@@ -739,46 +739,6 @@
         ],
         "nextAiringEpisode": null,
         "siteUrl": "https://myanimelist.net/anime/48735"
-      },
-      {
-        "id": 851,
-        "idMal": 851,
-        "anilistId": 851,
-        "title": "Kyou kara Ore wa!!",
-        "romajiTitle": "Kyou kara Ore wa!!",
-        "nativeTitle": "今日から俺は!!",
-        "titleLogo": null,
-        "format": "OVA",
-        "status": "FINISHED",
-        "description": "This anime is about two students who are tired of being normal and unpopular at their old schools, after they both transfer to a new one they try to change that by deciding to become delinquents. After a rough start they become friends and the righteous Itou with the cheater Takashi start their (dis)adventures trying to survive the other delinquents from both their own and other schools.",
-        "season": "SPRING",
-        "seasonYear": 1993,
-        "episodes": 10,
-        "duration": 43,
-        "averageScore": 78,
-        "meanScore": 79,
-        "malScore": null,
-        "malRank": null,
-        "malPopularityRank": null,
-        "malMembers": null,
-        "malScoringUsers": null,
-        "popularity": 12218,
-        "favourites": 310,
-        "trending": 0,
-        "genres": [
-          "Comedy"
-        ],
-        "source": "MANGA",
-        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx851-iuPWbPLMlUgs.png",
-        "heroPoster": null,
-        "coverColor": "#e48635",
-        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/851-KdNhkQBeeJv4.jpg",
-        "bannerSrcSet": null,
-        "studios": [
-          "Studio Pierrot"
-        ],
-        "nextAiringEpisode": null,
-        "siteUrl": "https://myanimelist.net/anime/851"
       },
       {
         "id": 57751,
@@ -802,7 +762,7 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 463,
+        "popularity": 470,
         "favourites": 5,
         "trending": 0,
         "genres": [],
@@ -817,6 +777,91 @@
         ],
         "nextAiringEpisode": null,
         "siteUrl": "https://myanimelist.net/anime/57751"
+      },
+      {
+        "id": 851,
+        "idMal": 851,
+        "anilistId": 851,
+        "title": "Kyou kara Ore wa!!",
+        "romajiTitle": "Kyou kara Ore wa!!",
+        "nativeTitle": "今日から俺は!!",
+        "titleLogo": null,
+        "format": "OVA",
+        "status": "FINISHED",
+        "description": "This anime is about two students who are tired of being normal and unpopular at their old schools, after they both transfer to a new one they try to change that by deciding to become delinquents. After a rough start they become friends and the righteous Itou with the cheater Takashi start their (dis)adventures trying to survive the other delinquents from both their own and other schools.",
+        "season": "SPRING",
+        "seasonYear": 1993,
+        "episodes": 10,
+        "duration": 43,
+        "averageScore": 78,
+        "meanScore": 79,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 12283,
+        "favourites": 312,
+        "trending": 0,
+        "genres": [
+          "Comedy"
+        ],
+        "source": "MANGA",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx851-iuPWbPLMlUgs.png",
+        "heroPoster": null,
+        "coverColor": "#e48635",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/851-KdNhkQBeeJv4.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "Studio Pierrot"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/851"
+      },
+      {
+        "id": 61967,
+        "idMal": 61967,
+        "anilistId": 195604,
+        "title": "Black Clover Season 2",
+        "romajiTitle": "Black Clover 2nd Season",
+        "nativeTitle": "ブラッククローバー 第2期",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "RELEASING",
+        "description": "As tyranny engulfs the Clover Kingdom, Asta and the Magic Knights launch a desperate raid on the Spade Kingdom to rescue their squad captains from the Dark Triad. But their mission leads them into a brutal battle against forces beyond anything they’ve ever faced. Now, Asta must rise above impossible odds to protect his friends and honor the promise he made to Yuno.\n\n(Source: Crunchyroll)",
+        "season": "FALL",
+        "seasonYear": 2026,
+        "episodes": 13,
+        "duration": 24,
+        "averageScore": 88,
+        "meanScore": 88,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 123212,
+        "favourites": 4524,
+        "trending": 86,
+        "genres": [
+          "Action",
+          "Fantasy"
+        ],
+        "source": "MANGA",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
+        "heroPoster": null,
+        "coverColor": "#f1a143",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195604-lQpCzTziSA17.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "Studio Pierrot"
+        ],
+        "nextAiringEpisode": {
+          "airingAt": 1798293600,
+          "episode": 13,
+          "timeUntilAiring": 199041
+        },
+        "siteUrl": "https://myanimelist.net/anime/61967"
       },
       {
         "id": 55358,
@@ -840,9 +885,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 45922,
-        "favourites": 648,
-        "trending": 0,
+        "popularity": 46123,
+        "favourites": 650,
+        "trending": 1,
         "genres": [
           "Action",
           "Supernatural"
@@ -899,7 +944,7 @@
     "awards": [],
     "editorialSynopsis": {
       "summary": "Tokyo Revengers: War of the Three Titans Arc is a Fall 2026 television anime series that weaves together high-stakes kinetic battles and intimate interpersonal tension. Centered around Takemichi Hanagaki, the narrative explores key motifs such as shounen, delinquents, and gangs, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by LIDENFILMS with direction by Maki Kodaira and series composition from Yasuyuki Mutou, the production spans a single-cour structure spanning 13 episodes at roughly 24 minutes each. It holds strong audience approval with a 78% average rating across 92,253 tracked viewers and 8,418 community favorites.",
+      "productionBrief": "Animated by LIDENFILMS with direction by Maki Kodaira and series composition from Yasuyuki Mutou, the production spans a single-cour structure spanning 13 episodes at roughly 24 minutes each. It holds strong audience approval with a 78% average rating across 94,709 tracked viewers and 9,772 community favorites.",
       "watchOrderGuide": "Watch Order Note: Catch up with \"Tokyo Revengers: Tenjiku Arc\" prior to starting Tokyo Revengers: War of the Three Titans Arc so returning character arcs and world events carry full weight.",
       "highlights": [
         "Primary Profile: Action · Delinquents · Drama",
@@ -1003,7 +1048,7 @@
         "format": "TV",
         "status": "RELEASING",
         "episodes": 13,
-        "duration": null,
+        "duration": 24,
         "season": "FALL",
         "seasonYear": 2026,
         "startYear": 2026,
@@ -1101,7 +1146,7 @@
         "format": "TV",
         "status": "RELEASING",
         "episodes": 13,
-        "duration": null,
+        "duration": 24,
         "season": "FALL",
         "seasonYear": 2026,
         "startYear": 2026,
@@ -1327,5 +1372,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "47205b85050dc74e"
+  "contentHash": "15d62a6489b56a84"
 }
