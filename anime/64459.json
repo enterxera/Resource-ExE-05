@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 1,
+  "malId": 64459,
+  "anilistId": 213457,
+  "status": "FINISHED",
+  "isComplete": false,
+  "createdAt": "2026-12-24T13:10:26.496Z",
+  "updatedAt": "2026-12-24T13:10:26.496Z",
+  "completeness": {
+    "episodeCount": 12,
+    "episodeStillsCount": 12,
+    "episodeOverviewsCount": 12,
+    "providersCount": 1,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 64459,
+    "idMal": 64459,
+    "anilistId": 213457,
+    "title": "Fool Night",
+    "romajiTitle": "Fool Night",
+    "nativeTitle": "フールナイト",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/RjCAYVqX1DNPcgD0f3Ff1Cj0Cp.png",
+    "format": "ONA",
+    "status": "FINISHED",
+    "description": "The earth of the distant future is covered in thick clouds, and the sun no longer shines. Plants wither, and oxygen is thin. To fight extinction, humankind has developed a technology that turns humans into plants, providing a small amount of oxygen. Is this process sustainable? Is it ethical? Toshiro Kamiya must consider these questions as he's faced with a difficult choice—save his family or save himself.\n\nKamiya is at the end of his rope. His mother is ill, and his job barely pays for her medication, much less food. With few options left, he considers the life-changing process of floromorphosis. Ready to give his body up for a payday, Kamiya is about to explore the limits of society's waning humanity.\n\n(Source: VIZ Media)",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 12,
+    "duration": 24,
+    "averageScore": 83,
+    "meanScore": 82,
+    "malScore": 8.27,
+    "malRank": 367,
+    "malPopularityRank": 2343,
+    "malMembers": 108733,
+    "malScoringUsers": 35438,
+    "popularity": 108733,
+    "favourites": 1496,
+    "trending": 63,
+    "genres": [
+      "Adult Cast",
+      "Drama",
+      "Sci-Fi",
+      "Seinen"
+    ],
+    "source": "MANGA",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1565/160885l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
+    "coverColor": "#93281a",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/rumSTVTcuZj0khFXxXgwXouIMgg.jpg 780w, https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg 1280w",
+    "studios": [
+      "Sunrise",
+      "Shaft"
+    ],
+    "nextAiringEpisode": null,
+    "siteUrl": "https://myanimelist.net/anime/64459",
+    "tags": [
+      {
+        "name": "Politics",
+        "rank": 100
+      },
+      {
+        "name": "Class Struggle",
+        "rank": 96
+      },
+      {
+        "name": "Eco-Horror",
+        "rank": 95
+      },
+      {
+        "name": "Dystopian",
+        "rank": 92
+      },
+      {
+        "name": "Post-Apocalyptic",
+        "rank": 90
+      },
+      {
+        "name": "Seinen",
+        "rank": 89
+      },
+      {
+        "name": "Body Horror",
+        "rank": 82
+      },
+      {
+        "name": "Primarily Adult Cast",
+        "rank": 82
+      }
+    ],
+    "trailer": {
+      "id": "p15JWZsi3Ao",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/p15JWZsi3Ao/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 197393,
+        "role": "Original Creator",
+        "name": "Kasumi Yasuda",
+        "nativeName": "安田佳澄"
+      },
+      {
+        "id": 152891,
+        "role": "Director",
+        "name": "Atsushi Yukawa",
+        "nativeName": "湯川敦之"
+      },
+      {
+        "id": 156380,
+        "role": "Assistant Director",
+        "name": "Ryou Shimura",
+        "nativeName": "志村亮"
+      },
+      {
+        "id": 413363,
+        "role": "Original Work Assistance",
+        "name": "Kouzou Terasawa",
+        "nativeName": "寺澤広蔵"
+      },
+      {
+        "id": 413366,
+        "role": "Original Work Assistance",
+        "name": "Daisuke Ichimiya",
+        "nativeName": "一宮大介"
+      },
+      {
+        "id": 122441,
+        "role": "Series Composition",
+        "name": "Jin Tanaka",
+        "nativeName": "田中仁"
+      },
+      {
+        "id": 402241,
+        "role": "Character Design",
+        "name": "Robert Satou",
+        "nativeName": "ロバート佐藤"
+      },
+      {
+        "id": 200105,
+        "role": "Assistance",
+        "name": "Daisuke Kobayashi",
+        "nativeName": "小林大介"
+      },
+      {
+        "id": 276638,
+        "role": "Assistance",
+        "name": "Shunsaku Takada",
+        "nativeName": "髙田俊作"
+      },
+      {
+        "id": 413368,
+        "role": "Assistance",
+        "name": "Ryuusuke Ogawa",
+        "nativeName": "小川龍亮"
+      },
+      {
+        "id": 413364,
+        "role": "Design Assistance",
+        "name": "Haruhisa Ishii",
+        "nativeName": "石井陽久"
+      },
+      {
+        "id": 413365,
+        "role": "Design Assistance",
+        "name": "Yuuma Nakato",
+        "nativeName": "中戸悠真"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 305110,
+        "characterName": "Toshirou Kamiya",
+        "characterNative": "神谷トーシロー",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b305110-5RzUuMq295FD.png",
+        "role": "MAIN",
+        "voiceActorName": "Kouki Uchiyama",
+        "voiceActorNative": "内山昂輝",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n96764-yJWGrhjanDJQ.png"
+      },
+      {
+        "characterId": 305111,
+        "characterName": "Yomiko Hourai",
+        "characterNative": "蓬莱ヨミコ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b305111-3Em0oU2NvLS6.png",
+        "role": "MAIN",
+        "voiceActorName": "Minako Kotobuki",
+        "voiceActorNative": "寿美菜子",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n101634-IiPW117K0ybp.png"
+      },
+      {
+        "characterId": 330907,
+        "characterName": "Akira Yatsuka",
+        "characterNative": "八束アキラ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b330907-3rqnn8ncyCd3.png",
+        "role": "MAIN",
+        "voiceActorName": "Junya Enoki",
+        "voiceActorNative": "榎木淳弥",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119319-yIrrUOUaJuSm.png"
+      },
+      {
+        "characterId": 330904,
+        "characterName": "Jin Hiragishi",
+        "characterNative": "平岸ジン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b330904-AsYb2JXeFZdj.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kiyomitsu Mizuuchi",
+        "voiceActorNative": "水内清光",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95665-EL6DvRKzjGrp.jpg"
+      },
+      {
+        "characterId": 330905,
+        "characterName": "Saeko Kanaeno",
+        "characterNative": "叶野沙絵子",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b330905-voXixojeV8qD.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Aya Endou",
+        "voiceActorNative": "遠藤綾",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95054-USmUajnl3bnT.jpg"
+      },
+      {
+        "characterId": 402253,
+        "characterName": "Ivy",
+        "characterNative": "アイヴィー",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b402253-2NnWI9ho0XDJ.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yumiko Kobayashi",
+        "voiceActorNative": "小林由美子",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95539-vFLypMio70hC.png"
+      },
+      {
+        "characterId": 402254,
+        "characterName": "Nishi",
+        "characterNative": "西",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b402254-88QOdTyxMNld.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Nobuhiko Okamoto",
+        "voiceActorNative": "岡本信彦",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95270-LqNIF238L59u.png"
+      },
+      {
+        "characterId": 402255,
+        "characterName": "Ken Hikasa",
+        "characterNative": "日笠健",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b402255-yaDXbqlvMUef.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Hiroshi Tsuchida",
+        "voiceActorNative": "土田大",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n101214-kvHCKwu88FcF.png"
+      },
+      {
+        "characterId": 402333,
+        "characterName": "Outarou Kuudai",
+        "characterNative": "九大旺太郎",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b402333-CjD7oVJ6q8ET.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Nobuo Tobita",
+        "voiceActorNative": "飛田展男",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95157-td6WhlGehuDJ.png"
+      },
+      {
+        "characterId": 402334,
+        "characterName": "Meg Okumura",
+        "characterNative": "奥村メグ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b402334-3bBtbnFmn1W4.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Sayaka Senbongi",
+        "voiceActorNative": "千本木彩花",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119616-Dakq7gsUo2ja.png"
+      },
+      {
+        "characterId": 402335,
+        "characterName": "Naoto Okumura",
+        "characterNative": "奥村ナオト",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b402335-PWt01ptrtQv6.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kenichi Ono",
+        "voiceActorNative": "小野健一",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/1173.jpg"
+      },
+      {
+        "characterId": 402336,
+        "characterName": "You Kunibe",
+        "characterNative": "国部楊",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b402336-fooWNd85pQFX.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kazuki Souya",
+        "voiceActorNative": "蒼谷和樹",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n184591-lgizkfrcW0Be.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - Red Spider Lily",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tlbKVi5hlgxVpH9KG1wFC5eExkl.jpg",
+        "url": "https://www.netflix.com/title/81991076",
+        "site": "Netflix",
+        "overview": "It's been 100 years since the world felt sunlight. Toshiro, fleeing poverty and a violent mother, decides to transflorate his body for 10 million yen.",
+        "runtime": 26,
+        "airingAt": 1795651200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - Sapphire Berry",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aw8hVmWzYGcyRynU7FfvpitrODf.jpg",
+        "url": "https://www.netflix.com/title/81991076",
+        "site": "Netflix",
+        "overview": "On his first day at Transflora Medical, Toshiro takes on a case: a pianist searching for her father's spiriflor. Her intentions aren't what they seem.",
+        "runtime": 26,
+        "airingAt": 1795651200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - Liriope",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t2nSYjmoyldl6eFSr61j65ZZWno.jpg",
+        "url": "https://www.netflix.com/title/81991076",
+        "site": "Netflix",
+        "overview": "With anti-transfloration tensions rising and a killer on the loose, Yomiko turns to Toshiro for help. But he's consumed by how little time he has left.",
+        "runtime": 25,
+        "airingAt": 1795651200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - Lotus",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1dTQ7vM3x1aTU6Tvpxe317s0Zfv.jpg",
+        "url": "https://www.netflix.com/title/81991076",
+        "site": "Netflix",
+        "overview": "Toshiro joins the hunt for Ivy, driven by revenge. Meanwhile, a struggling father is drawn into the anti-transfloration movement for his daughter's sake.",
+        "runtime": 25,
+        "airingAt": 1795651200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 5 - Uncaria rhynchophylla",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kGiQn2B1bKm04F1sQxyPJlBIiXR.jpg",
+        "url": "https://www.netflix.com/title/81991076",
+        "site": "Netflix",
+        "overview": "Akira and Kanaeno are down. Toshiro braces for death — but Ivy doesn't kill him. Instead, it speaks. \"That person took my sister.\" The voice is a child's.",
+        "runtime": 25,
+        "airingAt": 1795651200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 6 - Anemone",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hCbOR3KReyslUM6GwmeOgQMGh79.jpg",
+        "url": "https://www.netflix.com/title/81991076",
+        "site": "Netflix",
+        "overview": "Following Ivy's mention of \"the Parade,\" Toshiro ventures into Paupertown — and discovers a ritual of sacrifice designed to keep the system alive.",
+        "runtime": 25,
+        "airingAt": 1795651200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 7 - Forget-me-not",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5H7Go6sbCm90gYTUJr3aQ6Abql5.jpg",
+        "url": "https://www.netflix.com/title/81991076",
+        "site": "Netflix",
+        "overview": "Clearing Transflora Medical's name means proving Ivy wasn't part of it. But as Toshiro and Yomiko dig, it becomes harder to believe in the system.",
+        "runtime": 26,
+        "airingAt": 1795651200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 8 - Tansy",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/j3WQp8unPsd2J0ZT847qg0XDg2l.jpg",
+        "url": "https://www.netflix.com/title/81991076",
+        "site": "Netflix",
+        "overview": "As Hikasa launches his anti-transfloration party, Yomiko devises a bold ambush to capture one of his men. But will it lead them to the proof they need?",
+        "runtime": 25,
+        "airingAt": 1795651200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 9 - Fish Mint",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yg41OGQMdLP8On7oJcDT82yJN4g.jpg",
+        "url": "https://www.netflix.com/title/81991076",
+        "site": "Netflix",
+        "overview": "The protests at the Transfloration Board are nearing a breaking point. Yomiko's gamble: forge a document and draw out the mastermind behind Ivy.",
+        "runtime": 26,
+        "airingAt": 1795651200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 10 - Gentian",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zBn5GosAyG78v74IYAxNIw3O6Ek.jpg",
+        "url": "https://www.netflix.com/title/81991076",
+        "site": "Netflix",
+        "overview": "Everything falls apart. Akira is captured, the document seized — and an unexpected face suddenly appears. Meanwhile, Yomiko makes her move.",
+        "runtime": 25,
+        "airingAt": 1795651200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 11 - Ivy",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/phlfTBf5Cc3yIt2KMUddjPKWe3E.jpg",
+        "url": "https://www.netflix.com/title/81991076",
+        "site": "Netflix",
+        "overview": "Shielding Yomiko in the half-destroyed train, Toshiro makes contact with Ivy and is pulled into the painful memories of the child trapped inside.",
+        "runtime": 26,
+        "airingAt": 1795651200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 12 - Passion Flower",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b0Hq7wk8BwmapmrI7PdBHhvsgr6.jpg",
+        "url": "https://www.netflix.com/title/81991076",
+        "site": "Netflix",
+        "overview": "As a life-and-death fight rages, Mukuru asks Toshiro for friendship. Meanwhile, Yomiko makes a deal with Kudai and learns the truth behind transfloration.",
+        "runtime": 26,
+        "airingAt": 1795651200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "161272-Netflix",
+        "site": "Netflix",
+        "displayName": "Netflix",
+        "url": "https://www.netflix.com/title/81991076",
+        "accessTier": "subscription",
+        "tierLabel": "Subscription",
+        "color": "#E50914",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/10-rVGPom8RCiwH.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "MANGA",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "bbfa233b997e89e9"
+}
