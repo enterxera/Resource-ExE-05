@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "malId": 63431,
+  "anilistId": 207329,
+  "status": "FINISHED",
+  "isComplete": false,
+  "createdAt": "2026-12-24T13:09:31.602Z",
+  "updatedAt": "2026-12-24T13:09:31.602Z",
+  "completeness": {
+    "episodeCount": 12,
+    "episodeStillsCount": 12,
+    "episodeOverviewsCount": 12,
+    "providersCount": 3,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 63431,
+    "idMal": 63431,
+    "anilistId": 207329,
+    "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+    "romajiTitle": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+    "nativeTitle": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/icq6GuO0cxICLRiL6RYlen7h3UW.png",
+    "format": "TV",
+    "status": "FINISHED",
+    "description": "Although not suited for combat in a world where adventuring is one of the most popular occupations, Rein Garland is content with his life as an enchanter at an adventurer's guild. However, everyone at the guild sees him as an unnecessary burden, leading to his eventual layoff.\n\nInstead of dwelling on the past, Rein sees his layoff as a new chance. By dispelling all the previous enchantments he has made, he gathers an incredible amount of \"bonus points,\" the source of enchantments. As he allocates all of his points to his meager equipment, Rein gains both impregnable defense and unparalleled strength, shocking everyone.\n\nA string of events leads Rein to register with another guild named Blue Crystals, marking the start of his adventuring career. With the help of fellow member Lily Flambert, Rein begins taking on various quests—all while enjoying his new lease on life.\n\n[Written by MAL Rewrite]",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 12,
+    "duration": 24,
+    "averageScore": 74,
+    "meanScore": 74,
+    "malScore": 7.36,
+    "malRank": 2908,
+    "malPopularityRank": 2647,
+    "malMembers": 90584,
+    "malScoringUsers": 25970,
+    "popularity": 90584,
+    "favourites": 1150,
+    "trending": 161,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy"
+    ],
+    "source": "MANGA",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1963/160339l.webp",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/rncb111IIBmIIO9I9ENW0Xc8mca.jpg",
+    "coverColor": "#f1e4c9",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg 780w, https://image.tmdb.org/t/p/w1280/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg 1280w",
+    "studios": [
+      "P.A. Works"
+    ],
+    "nextAiringEpisode": null,
+    "siteUrl": "https://myanimelist.net/anime/63431",
+    "tags": [
+      {
+        "name": "Surreal Comedy",
+        "rank": 96
+      },
+      {
+        "name": "Slapstick",
+        "rank": 90
+      },
+      {
+        "name": "Found Family",
+        "rank": 86
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 80
+      },
+      {
+        "name": "Magic",
+        "rank": 73
+      },
+      {
+        "name": "Chibi",
+        "rank": 72
+      },
+      {
+        "name": "Exiled",
+        "rank": 71
+      },
+      {
+        "name": "Urban Fantasy",
+        "rank": 70
+      }
+    ],
+    "trailer": {
+      "id": "BJXBr_aFF8s",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/BJXBr_aFF8s/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 299009,
+        "role": "Original Creator",
+        "name": "Youmochi Gyoumu",
+        "nativeName": "業務用餅"
+      },
+      {
+        "id": 221827,
+        "role": "Director",
+        "name": "Shuu Honma",
+        "nativeName": "本間修"
+      },
+      {
+        "id": 211650,
+        "role": "Series Composition",
+        "name": "Youko Yonaiyama",
+        "nativeName": "米内山陽子"
+      },
+      {
+        "id": 193910,
+        "role": "Character Design",
+        "name": "Yuito Kiyosawa",
+        "nativeName": "清澤唯人"
+      },
+      {
+        "id": 131322,
+        "role": "Sub Character Design",
+        "name": "Masami Gouda",
+        "nativeName": "合田真さ美"
+      },
+      {
+        "id": 195834,
+        "role": "Prop Design",
+        "name": "Hiromi Makino",
+        "nativeName": "牧野博美"
+      },
+      {
+        "id": 130397,
+        "role": "Main Animator",
+        "name": "Kayoko Nabeta",
+        "nativeName": "鍋田香代子"
+      },
+      {
+        "id": 164764,
+        "role": "Art Director",
+        "name": "Youko Kamiyama",
+        "nativeName": "神山瑶子"
+      },
+      {
+        "id": 134290,
+        "role": "Art Design",
+        "name": "Risa Iwatsuki",
+        "nativeName": "岩月梨紗"
+      },
+      {
+        "id": 155273,
+        "role": "Color Design",
+        "name": "Kazu Doi",
+        "nativeName": "土井和"
+      },
+      {
+        "id": 173365,
+        "role": "Director of Photography",
+        "name": "Youichirou Satou",
+        "nativeName": "佐藤陽一郎"
+      },
+      {
+        "id": 146865,
+        "role": "Editing",
+        "name": "Ayumu Takahashi",
+        "nativeName": "高橋歩"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 389806,
+        "characterName": "Rain Garland",
+        "characterNative": "レイン・ガーランド",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b389806-yoVsmFyYACte.png",
+        "role": "MAIN",
+        "voiceActorName": "Daiki Yamashita",
+        "voiceActorNative": "山下大輝",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n116971-KDHjlYPO4HrS.png"
+      },
+      {
+        "characterId": 389807,
+        "characterName": "Lily Flambert",
+        "characterNative": "リリィ・フラムベル",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b389807-RJdvQk9u7Y2K.png",
+        "role": "MAIN",
+        "voiceActorName": "Lynn",
+        "voiceActorNative": null,
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n118806-2aFjOHv08Iwm.jpg"
+      },
+      {
+        "characterId": 389809,
+        "characterName": "Margaret Ells",
+        "characterNative": "マーガレット・エルス",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b389809-D9LVrtoF6AaM.png",
+        "role": "MAIN",
+        "voiceActorName": "Yoshino Aoyama",
+        "voiceActorNative": "青山吉能",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n118475-19IqPJRpa08T.png"
+      },
+      {
+        "characterId": 389810,
+        "characterName": "Mirabelle",
+        "characterNative": "ミラベル",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b389810-1MjZ0wENiDvx.png",
+        "role": "MAIN",
+        "voiceActorName": "Miyu Tomita",
+        "voiceActorNative": "富田美憂",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119518-vZN7TPy12iuu.png"
+      },
+      {
+        "characterId": 389812,
+        "characterName": "Nina",
+        "characterNative": "ニーナ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b389812-YlT2sQl4wYTo.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Konomi Kohara",
+        "voiceActorNative": "小原好美",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n121961-TaMewK1taQm6.png"
+      },
+      {
+        "characterId": 400834,
+        "characterName": "Elsia Zola",
+        "characterNative": "エルシー・ゾラ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b400834-XL0YAsYDpvyU.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Megumi Han",
+        "voiceActorNative": "潘めぐみ",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n107961-aMetTdEFTi2W.jpg"
+      },
+      {
+        "characterId": 400835,
+        "characterName": "Hanbun",
+        "characterNative": "半分",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b400835-gYv1q5u6Ha1t.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Nobuhiko Okamoto",
+        "voiceActorNative": "岡本信彦",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95270-LqNIF238L59u.png"
+      },
+      {
+        "characterId": 400836,
+        "characterName": "Cornelius",
+        "characterNative": "コーネリアス",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Makoto Furukawa",
+        "voiceActorNative": "古川慎",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n112635-ORlGvRvgf5Nq.png"
+      },
+      {
+        "characterId": 400837,
+        "characterName": "Ansatsu no Haha",
+        "characterNative": "暗殺の母",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b400837-r7Nrrp1mWMin.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Rie Shibata",
+        "voiceActorNative": "柴田理恵",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n116061-eyaotd3iW66N.png"
+      },
+      {
+        "characterId": 408935,
+        "characterName": "Barios",
+        "characterNative": "バリオス",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Taiten Kusunoki",
+        "voiceActorNative": "楠大典",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95893-k0qEVnRygyIn.png"
+      },
+      {
+        "characterId": 408936,
+        "characterName": "Glenda",
+        "characterNative": "グレンダ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Megumi Toyoguchi",
+        "voiceActorNative": "豊口めぐみ",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95144-9Y8CtDVmxogE.jpg"
+      },
+      {
+        "characterId": 408937,
+        "characterName": "Donguri",
+        "characterNative": "どんぐり",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Takumi Yamazaki",
+        "voiceActorNative": "山崎たくみ",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95346-YNXEZtXvJttr.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - Everyone Knows What It's Like When Nothing Goes Right, but What Do I Do When That Happens? Why, It's Obvious! I Run and Scream My Head Off!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2gfGd9W8C9f2Uuf2KK2T4Ave6pa.jpg",
+        "url": "https://www.youtube.com/watch?v=TYkBFLmCyZM&list=PLcCDyXGi-y_w",
+        "site": "Ani-One Asia",
+        "overview": "Rein is unceremoniously kicked out of the Beast's Fangs, so he decides to become an adventurer.",
+        "runtime": 24,
+        "airingAt": 1791331200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/TYkBFLmCyZM?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 2 - The Enhanced Clothes I Was Wearing Were Destroyed by a Devastating Blow, and a Traumatized Girl in Casual Clothes Hit Me With All Her Might.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9nd5vh6Lome9Vkyki9L5Swsrft7.jpg",
+        "url": "https://www.youtube.com/watch?v=-LysX2mftY0&list=PLcCDyXGi-y_w",
+        "site": "Ani-One Asia",
+        "overview": "With help from legendary adventurer Lily Flambert, Rein defeats a mid-level dragon.",
+        "runtime": 24,
+        "airingAt": 1791936000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/-LysX2mftY0?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 3 - When I Went to Apologize With a Friend Who Was a Shut-In for Two Years, We Were Unexpectedly Served Apple Bunnies, so I Think She’s Been Forgiven.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wvo2oDC48Xg9rdGPOfVnZ9gJa8S.jpg",
+        "url": "https://www.youtube.com/watch?v=IHGxjwSAcck&list=PLcCDyXGi-y_w",
+        "site": "Ani-One Asia",
+        "overview": "When Rein and Lily return to town, they meet Margaret, whose sister once adventured with Lily.",
+        "runtime": 24,
+        "airingAt": 1792540800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/IHGxjwSAcck?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 4 - There’s Something I’ve Learned From Ending Up Naked Twice... When You’re Naked, You Get Bitten Twice.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/brsomKe13kNvc42p8rzgksCadap.jpg",
+        "url": "https://www.youtube.com/watch?v=L4pJGZE4xLQ&list=PLcCDyXGi-y_w",
+        "site": "Ani-One Asia",
+        "overview": "Rein's old guild learns he dispelled their enchantments, and Cornelius hires an assassin.",
+        "runtime": 24,
+        "airingAt": 1793145600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/L4pJGZE4xLQ?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 5 - A Girl Who Wants You to Know She Really Can Cook Despite the Lack of Cooking Scenes Draws and Wreathes Her Sword in Flames.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rLYIMKTuBdSC4bwzoPuCkAD8lVG.jpg",
+        "url": "https://www.youtube.com/watch?v=_PfPeXc09HY&list=PLcCDyXGi-y_w",
+        "site": "Ani-One Asia",
+        "overview": "Margaret loses her mind after reading a note that reads, \"Lily Flambert killed us.\"",
+        "runtime": 24,
+        "airingAt": 1793750400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/_PfPeXc09HY?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 6 - You’re Persistent, Girl... You Haven’t Changed at All, and You’re Powerless to Do Anything Again... But Still, I Am Lily Flambert!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ylmU3nCrFdmaPV39Y1Qngx6DuBM.jpg",
+        "url": "https://www.youtube.com/watch?v=-fshV2NSf_U&list=PLcCDyXGi-y_w",
+        "site": "Ani-One Asia",
+        "overview": "Lily overcomes her fear of fighting, while Mirabelle struggles with her own change of heart.",
+        "runtime": 24,
+        "airingAt": 1794355200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/-fshV2NSf_U?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 7 - I’ve Never Been to That Bakery Before, so I’ll Take This Opportunity to Stuff My Face With Melon Bread and Walk a Dog, Wahoo.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yHVJcUpFFLJNqcrmc3Xavpz75fX.jpg",
+        "url": "https://www.youtube.com/watch?v=1eZbDT5WdWk&list=PLcCDyXGi-y_w",
+        "site": "Ani-One Asia",
+        "overview": "Margaret is excited to join the Blue Crystals, but she shuts down again when she believes she's been mislead.",
+        "runtime": 24,
+        "airingAt": 1794960000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/1eZbDT5WdWk?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 8 - That's Opium! Nobody's Going to Argue with You, and I'm Sure You Feel Like You've Gotten Stronger! But That's Not Steroids... You're Not Actually the Slightest Bit Stronger!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dtAbDf3z7UsS1PHarRtW1tOlcae.jpg",
+        "url": "https://www.youtube.com/watch?v=0H-Pi6uW4Q8&list=PLcCDyXGi-y_w",
+        "site": "Ani-One Asia",
+        "overview": "Rein and Lily visit Mirabelle's home to recruit her for a high-paying quest.",
+        "runtime": 24,
+        "airingAt": 1795564800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/0H-Pi6uW4Q8?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 9 - When I Say I’m Half-Joking, I’m Half-Joking, but I’m Also Half-Serious, so I’m Mostly Joking, but I’m Still 50% Serious... Please Don’t Kick Me Out...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/g0HRAXfuaxtusTEDfzT1CsUFHV2.jpg",
+        "url": "https://www.youtube.com/watch?v=ddLYdRycHe0&list=PLcCDyXGi-y_w",
+        "site": "Ani-One Asia",
+        "overview": "Margaret finds Barrius on the brink of death after he's attacked by THUGs.",
+        "runtime": 24,
+        "airingAt": 1796169600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/ddLYdRycHe0?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 10 - My Sword Burns Bright Red! It Howls and Hungers for Mana! Explosive Flames! Bwoosh! Dragon Slaying Flash!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/34GgKWR2WD5eQLgwU7B71B9jQsl.jpg",
+        "url": "https://www.youtube.com/watch?v=tEfeAWq1O5I&list=PLcCDyXGi-y_w",
+        "site": "Ani-One Asia",
+        "overview": "Rein's party travels to another town for their quest, where they meet an A-rank adventurer named Martina.",
+        "runtime": 24,
+        "airingAt": 1796774400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/tEfeAWq1O5I?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 11 - Day After Day, I've Piled Lies Upon Lies as a Deceiving, Faking, and Betraying Useless and Scummy Royally Selected Adventurer... But I Still Wanted Someone to Acknowledge Me.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cTY9x2s1W36LLjm1m58J2CdgBu8.jpg",
+        "url": "https://www.youtube.com/watch?v=BX4CsQriD5w&list=PLcCDyXGi-y_w",
+        "site": "Ani-One Asia",
+        "overview": "Rein goes to talk to Martina, who has locked herself inside her home since her lies were exposed.",
+        "runtime": 24,
+        "airingAt": 1797379200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/BX4CsQriD5w?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 12 - By Taking Your Time and Working Carefully, You Can Handle Dangerous Monsters, and You Can Even Mend Friendships That Were About to End! With My Enchantments, Of Course!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aTRifeRroLgp5f2kM2eKwq9rQCT.jpg",
+        "url": "https://www.youtube.com/watch?v=toejMY_V09g&list=PLcCDyXGi-y_w",
+        "site": "Ani-One Asia",
+        "overview": "Rein's party and the townsfolk work together to defeat the monster menace once and for all.",
+        "runtime": 24,
+        "airingAt": 1797984000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/toejMY_V09g?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "170581-YouTube",
+        "site": "YouTube",
+        "displayName": "Ani-One Asia · YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLcCDyXGi-y_w",
+        "accessTier": "free",
+        "tierLabel": "Free · Official YouTube",
+        "color": "#FF0000",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/13-ZwR1Xwgtyrwa.png",
+        "language": null,
+        "youtubePlaylistId": "PLcCDyXGi-y_w",
+        "youtubeChannelName": "Ani-One Asia",
+        "youtubePlaylistTitle": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life｜被放逐的作弊賦予魔術師享受隨心所欲的第二人生。【Ani-One Asia】",
+        "embedUrl": "https://www.youtube.com/embed/TYkBFLmCyZM?list=PLcCDyXGi-y_w&autoplay=1&rel=0",
+        "isTrailerOnly": false,
+        "playlistVideos": [
+          {
+            "videoId": "TYkBFLmCyZM",
+            "title": "《被放逐的作弊賦予魔術師享受隨心所欲的第二人生。》#1 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i1.ytimg.com/vi/TYkBFLmCyZM/hqdefault.jpg",
+            "episodeStart": 1,
+            "episodeEnd": 1,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/TYkBFLmCyZM?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=TYkBFLmCyZM&list=PLcCDyXGi-y_w"
+          },
+          {
+            "videoId": "-LysX2mftY0",
+            "title": "《被放逐的作弊賦予魔術師享受隨心所欲的第二人生。》#2 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i2.ytimg.com/vi/-LysX2mftY0/hqdefault.jpg",
+            "episodeStart": 2,
+            "episodeEnd": 2,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/-LysX2mftY0?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=-LysX2mftY0&list=PLcCDyXGi-y_w"
+          },
+          {
+            "videoId": "IHGxjwSAcck",
+            "title": "《被放逐的作弊賦予魔術師享受隨心所欲的第二人生。》#3 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i2.ytimg.com/vi/IHGxjwSAcck/hqdefault.jpg",
+            "episodeStart": 3,
+            "episodeEnd": 3,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/IHGxjwSAcck?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=IHGxjwSAcck&list=PLcCDyXGi-y_w"
+          },
+          {
+            "videoId": "L4pJGZE4xLQ",
+            "title": "《被放逐的作弊賦予魔術師享受隨心所欲的第二人生。》#4 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i1.ytimg.com/vi/L4pJGZE4xLQ/hqdefault.jpg",
+            "episodeStart": 4,
+            "episodeEnd": 4,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/L4pJGZE4xLQ?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=L4pJGZE4xLQ&list=PLcCDyXGi-y_w"
+          },
+          {
+            "videoId": "_PfPeXc09HY",
+            "title": "《被放逐的作弊賦予魔術師享受隨心所欲的第二人生。》#5 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i4.ytimg.com/vi/_PfPeXc09HY/hqdefault.jpg",
+            "episodeStart": 5,
+            "episodeEnd": 5,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/_PfPeXc09HY?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=_PfPeXc09HY&list=PLcCDyXGi-y_w"
+          },
+          {
+            "videoId": "-fshV2NSf_U",
+            "title": "《被放逐的作弊賦予魔術師享受隨心所欲的第二人生。》#6 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i2.ytimg.com/vi/-fshV2NSf_U/hqdefault.jpg",
+            "episodeStart": 6,
+            "episodeEnd": 6,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/-fshV2NSf_U?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=-fshV2NSf_U&list=PLcCDyXGi-y_w"
+          },
+          {
+            "videoId": "1eZbDT5WdWk",
+            "title": "《被放逐的作弊賦予魔術師享受隨心所欲的第二人生。》#7 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i2.ytimg.com/vi/1eZbDT5WdWk/hqdefault.jpg",
+            "episodeStart": 7,
+            "episodeEnd": 7,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/1eZbDT5WdWk?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=1eZbDT5WdWk&list=PLcCDyXGi-y_w"
+          },
+          {
+            "videoId": "0H-Pi6uW4Q8",
+            "title": "《被放逐的作弊賦予魔術師享受隨心所欲的第二人生。》#8 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i1.ytimg.com/vi/0H-Pi6uW4Q8/hqdefault.jpg",
+            "episodeStart": 8,
+            "episodeEnd": 8,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/0H-Pi6uW4Q8?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=0H-Pi6uW4Q8&list=PLcCDyXGi-y_w"
+          },
+          {
+            "videoId": "ddLYdRycHe0",
+            "title": "《被放逐的作弊賦予魔術師享受隨心所欲的第二人生。》#9 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i1.ytimg.com/vi/ddLYdRycHe0/hqdefault.jpg",
+            "episodeStart": 9,
+            "episodeEnd": 9,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/ddLYdRycHe0?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=ddLYdRycHe0&list=PLcCDyXGi-y_w"
+          },
+          {
+            "videoId": "tEfeAWq1O5I",
+            "title": "《被放逐的作弊賦予魔術師享受隨心所欲的第二人生。》#10 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i1.ytimg.com/vi/tEfeAWq1O5I/hqdefault.jpg",
+            "episodeStart": 10,
+            "episodeEnd": 10,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/tEfeAWq1O5I?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=tEfeAWq1O5I&list=PLcCDyXGi-y_w"
+          },
+          {
+            "videoId": "BX4CsQriD5w",
+            "title": "《被放逐的作弊賦予魔術師享受隨心所欲的第二人生。》#11 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i3.ytimg.com/vi/BX4CsQriD5w/hqdefault.jpg",
+            "episodeStart": 11,
+            "episodeEnd": 11,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/BX4CsQriD5w?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=BX4CsQriD5w&list=PLcCDyXGi-y_w"
+          },
+          {
+            "videoId": "toejMY_V09g",
+            "title": "《被放逐的作弊賦予魔術師享受隨心所欲的第二人生。》#12 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i1.ytimg.com/vi/toejMY_V09g/hqdefault.jpg",
+            "episodeStart": 12,
+            "episodeEnd": 12,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/toejMY_V09g?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=toejMY_V09g&list=PLcCDyXGi-y_w"
+          }
+        ]
+      },
+      {
+        "id": "164599-Crunchyroll",
+        "site": "Crunchyroll",
+        "displayName": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00384016/",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#F88B24",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      },
+      {
+        "id": "170582-Bilibili TV",
+        "site": "Bilibili TV",
+        "displayName": "Bilibili",
+        "url": "https://www.bilibili.tv/en/media/2432178",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#00A1D6",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/119-NCwGvCjFADGQ.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "MANGA",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "0490d7475f62ac1e"
+}
