@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "malId": 63382,
-  "anilistId": null,
+  "anilistId": 206949,
   "status": "RELEASING",
   "isComplete": false,
   "createdAt": "2026-12-16T14:14:08.746Z",
-  "updatedAt": "2026-12-16T14:14:08.746Z",
+  "updatedAt": "2026-12-24T13:10:50.026Z",
   "completeness": {
     "episodeCount": 16,
-    "episodeStillsCount": 11,
-    "episodeOverviewsCount": 11,
-    "providersCount": 0,
+    "episodeStillsCount": 12,
+    "episodeOverviewsCount": 12,
+    "providersCount": 3,
     "hasTitleLogo": true,
     "hasBackdrop": true,
     "hasWatchOrder": false,
@@ -22,7 +22,7 @@
   "detail": {
     "id": 63382,
     "idMal": 63382,
-    "anilistId": null,
+    "anilistId": 206949,
     "title": "Nia Liston: The Merciless Maiden",
     "romajiTitle": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
     "nativeTitle": "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
@@ -35,15 +35,15 @@
     "episodes": 25,
     "duration": 24,
     "averageScore": 73,
-    "meanScore": 73,
-    "malScore": 7.33,
-    "malRank": 3046,
-    "malPopularityRank": 3581,
-    "malMembers": 53894,
-    "malScoringUsers": 7320,
-    "popularity": 53894,
-    "favourites": 7320,
-    "trending": 0,
+    "meanScore": 74,
+    "malScore": 7.3,
+    "malRank": 3212,
+    "malPopularityRank": 3508,
+    "malMembers": 55965,
+    "malScoringUsers": 8054,
+    "popularity": 55965,
+    "favourites": 586,
+    "trending": 53,
     "genres": [
       "Fantasy",
       "Reincarnation"
@@ -51,18 +51,253 @@
     "source": "LIGHT_NOVEL",
     "coverImage": "https://cdn.myanimelist.net/images/anime/1000/159223l.jpg",
     "heroPoster": "https://image.tmdb.org/t/p/w500/2xZIY3rxJJzoNLvBvOsAQgMkCBT.jpg",
-    "coverColor": null,
+    "coverColor": "#f15dbb",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/5obfnImCRn0LzQnRb4jxuCJRlxd.jpg",
     "bannerSrcSet": "https://image.tmdb.org/t/p/w780/5obfnImCRn0LzQnRb4jxuCJRlxd.jpg 780w, https://image.tmdb.org/t/p/w1280/5obfnImCRn0LzQnRb4jxuCJRlxd.jpg 1280w",
     "studios": [
       "Konami animation"
     ],
-    "nextAiringEpisode": null,
+    "nextAiringEpisode": {
+      "airingAt": 1799151900,
+      "episode": 13,
+      "timeUntilAiring": 1034054
+    },
     "siteUrl": "https://myanimelist.net/anime/63382",
-    "tags": [],
-    "trailer": null,
-    "staff": [],
-    "characters": [],
+    "tags": [
+      {
+        "name": "Female Protagonist",
+        "rank": 88
+      },
+      {
+        "name": "Reincarnation",
+        "rank": 80
+      },
+      {
+        "name": "Martial Arts",
+        "rank": 80
+      },
+      {
+        "name": "Boarding School",
+        "rank": 79
+      },
+      {
+        "name": "Age Regression",
+        "rank": 79
+      },
+      {
+        "name": "Magic",
+        "rank": 79
+      },
+      {
+        "name": "Maids",
+        "rank": 75
+      },
+      {
+        "name": "Ojou-sama",
+        "rank": 70
+      }
+    ],
+    "trailer": {
+      "id": "gxG4vntLtbk",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/gxG4vntLtbk/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 132537,
+        "role": "Original Story",
+        "name": "Umikaze Minamino",
+        "nativeName": "南野海風"
+      },
+      {
+        "id": 285703,
+        "role": "Original Character Design",
+        "name": "Jishaku",
+        "nativeName": "磁石"
+      },
+      {
+        "id": 307416,
+        "role": "Original Character Design",
+        "name": "Canata Katana",
+        "nativeName": "刀彼方"
+      },
+      {
+        "id": 148132,
+        "role": "Director",
+        "name": "Motoki Nakanishi",
+        "nativeName": "中西基樹"
+      },
+      {
+        "id": 235543,
+        "role": "Assistant Director",
+        "name": "Haruta Segi",
+        "nativeName": "瀬木日太"
+      },
+      {
+        "id": 155953,
+        "role": "Series Composition",
+        "name": "Gigaemon Ichikawa",
+        "nativeName": "市川十億衛門"
+      },
+      {
+        "id": 147878,
+        "role": "Character Design",
+        "name": "Yuuki Itou",
+        "nativeName": "伊藤優希"
+      },
+      {
+        "id": 166694,
+        "role": "Character Design",
+        "name": "Kana Tosaoka",
+        "nativeName": "土佐岡加奈"
+      },
+      {
+        "id": 119576,
+        "role": "Art Director",
+        "name": "Hiroshi Gouroku",
+        "nativeName": "合六弘"
+      },
+      {
+        "id": 143676,
+        "role": "Color Design",
+        "name": "Ryouta Katsuta",
+        "nativeName": "勝田綾太"
+      },
+      {
+        "id": 159824,
+        "role": "Color Design",
+        "name": "Maki Yamamoto",
+        "nativeName": "山本真希"
+      },
+      {
+        "id": 207333,
+        "role": "Director of Photography",
+        "name": "Takashi Ooide",
+        "nativeName": "大出高士"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 325674,
+        "characterName": "Nia Liston",
+        "characterNative": "ニア・リストン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b325674-CUrlRnBxhdWo.png",
+        "role": "MAIN",
+        "voiceActorName": "Honoka Inoue",
+        "voiceActorNative": "井上ほの花",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n129363-xjhWsP7JCp3F.jpg"
+      },
+      {
+        "characterId": 325675,
+        "characterName": "Neil Liston",
+        "characterNative": "ニール・リストン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b325675-PUzwFnMLuZ9g.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Tomoyo Takayanagi",
+        "voiceActorNative": "高柳知葉",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n122320-tV8CERbhYcNV.png"
+      },
+      {
+        "characterId": 325676,
+        "characterName": "Lynokis Funk",
+        "characterNative": "リノキス・ファンク",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b325676-9qo3v1pfubHu.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Fuuka Izumi",
+        "voiceActorNative": "和泉風花",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n164145-p1WTuYXX8or6.jpg"
+      },
+      {
+        "characterId": 325677,
+        "characterName": "Lynette Blanc",
+        "characterNative": "リネット・ブラン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b325677-nxhtAV75QUxV.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yuuki Urushiyama",
+        "voiceActorNative": "漆山ゆうき",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n213989-vExVGdTz7jjq.png"
+      },
+      {
+        "characterId": 405063,
+        "characterName": "Hildetaura Altoire",
+        "characterNative": "ヒルデトーラ・アルトワール",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b405063-Gp4OW9H4aDFW.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Rina Honizumi",
+        "voiceActorNative": "本泉莉奈",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n125577-f48HE13krNVR.jpg"
+      },
+      {
+        "characterId": 405064,
+        "characterName": "Reliared Silver",
+        "characterNative": "レリアレッド・シルヴァー",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b405064-3KffZxfeT1bI.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Rina Hidaka",
+        "voiceActorNative": "日高里菜",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n100250-L8WsoaLevibT.jpg"
+      },
+      {
+        "characterId": 408993,
+        "characterName": "Bendelio",
+        "characterNative": "ベンデリオ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b408993-xhBnK1J1djrb.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kouichi Sakaguchi",
+        "voiceActorNative": "坂口候一",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n96145-5FqzsN2pOiB4.png"
+      },
+      {
+        "characterId": 408994,
+        "characterName": "Anzel",
+        "characterNative": "アンゼル",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b408994-7ZhtLmILYM3s.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Taku Yashiro",
+        "voiceActorNative": "八代拓",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119833-6CySrXDVAZ2X.jpg"
+      },
+      {
+        "characterId": 408995,
+        "characterName": "Sharro White",
+        "characterNative": "シャロ ・ホワイト",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b408995-Ny9qH0ehTfXk.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Maaya Uchida",
+        "voiceActorNative": "内田真礼",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n108639-LLrR4WptCh5s.png"
+      },
+      {
+        "characterId": 408996,
+        "characterName": "Fressa",
+        "characterNative": "フレッサ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b408996-wkWu6MDyfiBo.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Youko Hikasa",
+        "voiceActorNative": "日笠陽子",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n102263-aaPZtNXVUljW.jpg"
+      },
+      {
+        "characterId": 408997,
+        "characterName": "Gandolf Rogen",
+        "characterNative": "ガンドルフ ・ローゲン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b408997-zyT7SjqeHBYS.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Satoshi Hino",
+        "voiceActorNative": "日野聡",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95245-prBoWpg0HaGX.jpg"
+      },
+      {
+        "characterId": 408998,
+        "characterName": "Hyurence Altoire",
+        "characterNative": "ヒュレンツ ・アルトワール",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b408998-fOBUbb1wDwcb.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Junichi Suwabe",
+        "voiceActorNative": "諏訪部順一",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95095-DvSjTQnqcgXP.png"
+      }
+    ],
     "relations": [
       {
         "id": 65138,
@@ -85,10 +320,10 @@
       {
         "title": "Episode 1 - Rising From the Darkness",
         "thumbnail": "https://image.tmdb.org/t/p/w500/pWse9KkdOdFlFEoQQAi2PW6hvMR.jpg",
-        "url": "https://myanimelist.net/anime/63382",
-        "site": "TMDB Episode Guide",
+        "url": "https://www.bilibili.tv/en/media/2433665",
+        "site": "Bilibili",
         "overview": "While recovering, the warrior now living as Nia Liston discovers an unexpected fascination with Magivision technology.",
-        "runtime": 25,
+        "runtime": 24,
         "airingAt": 1791244800,
         "isUpcoming": false,
         "inSiteEmbedUrl": null,
@@ -97,10 +332,10 @@
       {
         "title": "Episode 2 - A Job in the Royal Capital",
         "thumbnail": "https://image.tmdb.org/t/p/w500/1RIFwnDZ4w6DXJfYroTE1GlpO05.jpg",
-        "url": "https://myanimelist.net/anime/63382",
-        "site": "TMDB Episode Guide",
+        "url": "https://www.bilibili.tv/en/media/2433665",
+        "site": "Bilibili",
         "overview": "A demanding actress doesn't think much of Nia, unaware of how terrifyingly capable she really is.",
-        "runtime": 25,
+        "runtime": 24,
         "airingAt": 1791849600,
         "isUpcoming": false,
         "inSiteEmbedUrl": null,
@@ -109,10 +344,10 @@
       {
         "title": "Episode 3 - After the Curtain Falls",
         "thumbnail": "https://image.tmdb.org/t/p/w500/nBuR9zJofrQ9qUZpjPntsL1zKiI.jpg",
-        "url": "https://myanimelist.net/anime/63382",
-        "site": "TMDB Episode Guide",
+        "url": "https://www.bilibili.tv/en/media/2433665",
+        "site": "Bilibili",
         "overview": "Nia is leaving but not before making good on a promise.",
-        "runtime": 25,
+        "runtime": 24,
         "airingAt": 1792454400,
         "isUpcoming": false,
         "inSiteEmbedUrl": null,
@@ -121,10 +356,10 @@
       {
         "title": "Episode 4 - The Girls Meet",
         "thumbnail": "https://image.tmdb.org/t/p/w500/wIXZCDy5ows6IGIUaINnENoRj4h.jpg",
-        "url": "https://myanimelist.net/anime/63382",
-        "site": "TMDB Episode Guide",
+        "url": "https://www.bilibili.tv/en/media/2433665",
+        "site": "Bilibili",
         "overview": "Nia's first day at Altoire Academy is marked by a new friend and a new rival.",
-        "runtime": 25,
+        "runtime": 24,
         "airingAt": 1793059200,
         "isUpcoming": false,
         "inSiteEmbedUrl": null,
@@ -133,10 +368,10 @@
       {
         "title": "Episode 5 - Project Magivision Kickoff Meeting",
         "thumbnail": "https://image.tmdb.org/t/p/w500/7GrOPHa0MIeRKllIxmlYoI9LdMT.jpg",
-        "url": "https://myanimelist.net/anime/63382",
-        "site": "TMDB Episode Guide",
+        "url": "https://www.bilibili.tv/en/media/2433665",
+        "site": "Bilibili",
         "overview": "Nia's first day at Altoire Academy is marked by a new friend and a new rival.",
-        "runtime": 25,
+        "runtime": 24,
         "airingAt": 1793664000,
         "isUpcoming": false,
         "inSiteEmbedUrl": null,
@@ -145,10 +380,10 @@
       {
         "title": "Episode 6 - The Academy Martial Arts Tournament Is On!",
         "thumbnail": "https://image.tmdb.org/t/p/w500/uJxdJxpphiAqXbrE4dAWiXXr171.jpg",
-        "url": "https://myanimelist.net/anime/63382",
-        "site": "TMDB Episode Guide",
+        "url": "https://www.bilibili.tv/en/media/2433665",
+        "site": "Bilibili",
         "overview": "As the academy prepares for a martial arts tournament, Nia learns about a far more dangerous arena.",
-        "runtime": 25,
+        "runtime": 24,
         "airingAt": 1794268800,
         "isUpcoming": false,
         "inSiteEmbedUrl": null,
@@ -157,10 +392,10 @@
       {
         "title": "Episode 7 - Infiltrating the Umbral Arena",
         "thumbnail": "https://image.tmdb.org/t/p/w500/ebfiDpZ2JeNCZsyLYeksaa7gwQn.jpg",
-        "url": "https://myanimelist.net/anime/63382",
-        "site": "TMDB Episode Guide",
+        "url": "https://www.bilibili.tv/en/media/2433665",
+        "site": "Bilibili",
         "overview": "The Umbral Arena is everything Nia had hoped for. But there's one thing she didn't expect: she recognizes one of the fighters.",
-        "runtime": 25,
+        "runtime": 24,
         "airingAt": 1794873600,
         "isUpcoming": false,
         "inSiteEmbedUrl": null,
@@ -169,10 +404,10 @@
       {
         "title": "Episode 8 - The Sword Demon's Blade",
         "thumbnail": "https://image.tmdb.org/t/p/w500/cNUfxmhKyCZKYoemjD5zSdL6Bs0.jpg",
-        "url": "https://myanimelist.net/anime/63382",
-        "site": "TMDB Episode Guide",
+        "url": "https://www.bilibili.tv/en/media/2433665",
+        "site": "Bilibili",
         "overview": "Nia intervenes after witnessing an injury.",
-        "runtime": 25,
+        "runtime": 24,
         "airingAt": 1795478400,
         "isUpcoming": false,
         "inSiteEmbedUrl": null,
@@ -180,11 +415,11 @@
       },
       {
         "title": "Episode 9 - The Restless Summer Break",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/oMbedStpIJGnx2Qh1y1ITWjrENQ.jpg",
-        "url": "https://myanimelist.net/anime/63382",
-        "site": "TMDB Episode Guide",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9VHpTrtdzlXKN0i4yy1xHJX9x7E.jpg",
+        "url": "https://www.bilibili.tv/en/media/2433665",
+        "site": "Bilibili",
         "overview": "Nia meets Reliared's family.",
-        "runtime": 25,
+        "runtime": 24,
         "airingAt": 1796083200,
         "isUpcoming": false,
         "inSiteEmbedUrl": null,
@@ -193,10 +428,10 @@
       {
         "title": "Episode 10 - Racing Her Highness and the Dog",
         "thumbnail": "https://image.tmdb.org/t/p/w500/505IqROx5hWgfUPKuFhYgQ8Ywrk.jpg",
-        "url": "https://myanimelist.net/anime/63382",
-        "site": "TMDB Episode Guide",
+        "url": "https://www.bilibili.tv/en/media/2433665",
+        "site": "Bilibili",
         "overview": "Nia's vacation takes an unexpected turn.",
-        "runtime": 25,
+        "runtime": 24,
         "airingAt": 1796688000,
         "isUpcoming": false,
         "inSiteEmbedUrl": null,
@@ -204,11 +439,11 @@
       },
       {
         "title": "Episode 11 - Dungeon Crawling in Swimsuits",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/kaVphX32HIfL7PhhXRzyOcqWcRd.jpg",
-        "url": "https://myanimelist.net/anime/63382",
-        "site": "TMDB Episode Guide",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7kOucRHCa59t7ZyJgcB6IKBScY2.jpg",
+        "url": "https://www.bilibili.tv/en/media/2433665",
+        "site": "Bilibili",
         "overview": "Nia discovers a hidden dungeon and couldn't be happier!",
-        "runtime": 25,
+        "runtime": 24,
         "airingAt": 1797292800,
         "isUpcoming": false,
         "inSiteEmbedUrl": null,
@@ -216,24 +451,24 @@
       },
       {
         "title": "Episode 12 - An Adventuring Debut",
-        "thumbnail": null,
-        "url": "https://myanimelist.net/anime/63382",
-        "site": "Episode Guide",
-        "overview": null,
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vKVjkTWeyoLkJlcP31VQb6Az0Yh.jpg",
+        "url": "https://www.bilibili.tv/en/media/2433665",
+        "site": "Bilibili",
+        "overview": "Lynokis adopts a new identity as an adventurer, but her first expedition is more challenging than expected.",
         "runtime": 24,
         "airingAt": 1797897600,
-        "isUpcoming": true,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       },
       {
-        "title": "Episode 13 - Episode 13",
+        "title": "Episode 13 - Her Highness's New Project",
         "thumbnail": null,
-        "url": "https://myanimelist.net/anime/63382",
-        "site": "Episode Guide",
+        "url": "https://www.bilibili.tv/en/media/2433665",
+        "site": "Bilibili",
         "overview": null,
         "runtime": 24,
-        "airingAt": 1798502400,
+        "airingAt": 1799151900,
         "isUpcoming": true,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
@@ -241,11 +476,11 @@
       {
         "title": "Episode 14 - Episode 14",
         "thumbnail": null,
-        "url": "https://myanimelist.net/anime/63382",
-        "site": "Episode Guide",
+        "url": "https://www.bilibili.tv/en/media/2433665",
+        "site": "Bilibili",
         "overview": null,
         "runtime": 24,
-        "airingAt": 1799107200,
+        "airingAt": 1799756700,
         "isUpcoming": true,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
@@ -253,11 +488,11 @@
       {
         "title": "Episode 15 - Episode 15",
         "thumbnail": null,
-        "url": "https://myanimelist.net/anime/63382",
-        "site": "Episode Guide",
+        "url": "https://www.bilibili.tv/en/media/2433665",
+        "site": "Bilibili",
         "overview": null,
         "runtime": 24,
-        "airingAt": 1799712000,
+        "airingAt": 1800361500,
         "isUpcoming": true,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
@@ -265,17 +500,66 @@
       {
         "title": "Episode 16 - Episode 16",
         "thumbnail": null,
-        "url": "https://myanimelist.net/anime/63382",
-        "site": "Episode Guide",
+        "url": "https://www.bilibili.tv/en/media/2433665",
+        "site": "Bilibili",
         "overview": null,
         "runtime": 24,
-        "airingAt": 1800316800,
+        "airingAt": 1800966300,
         "isUpcoming": true,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       }
     ],
-    "streamingProviders": [],
+    "streamingProviders": [
+      {
+        "id": "170577-Bilibili TV",
+        "site": "Bilibili TV",
+        "displayName": "Bilibili",
+        "url": "https://www.bilibili.tv/en/media/2433665",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#00A1D6",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/119-NCwGvCjFADGQ.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      },
+      {
+        "id": "170578-iQ",
+        "site": "iQ",
+        "displayName": "iQIYI",
+        "url": "https://www.iq.com/album/tvod2397yt",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#00CC36",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/122-EPBJ2E0oPt5C.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      },
+      {
+        "id": "165684-HIDIVE",
+        "site": "HIDIVE",
+        "displayName": "HIDIVE",
+        "url": "https://www.hidive.com/season/39540",
+        "accessTier": "subscription",
+        "tierLabel": "Subscription",
+        "color": "#03AEEF",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/20-3nWxygrjVM5A.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
     "recommendations": [
       {
         "id": 50481,
@@ -632,6 +916,7 @@
       "chapters": null,
       "malId": null
     },
+    "awards": [],
     "ageRating": null,
     "externalLinks": [
       {
@@ -639,21 +924,9 @@
         "url": "https://myanimelist.net/anime/63382",
         "category": "info"
       }
-    ],
-    "awards": [],
-    "editorialSynopsis": {
-      "summary": "Blending mythic world mechanics, Nia Liston: The Merciless Maiden stands out within Fall 2026 as a compelling television anime series. Adapted from an acclaimed light novel series, the story steadily builds momentum across changing stakes.",
-      "productionBrief": "Animated by Konami animation, the production spans a two-cour structure spanning 25 episodes at roughly 24 minutes each. It holds steady genre following with a 73% average rating across 53,894 tracked viewers and 7,320 community favorites.",
-      "watchOrderGuide": "Watch Order Note: Nia Liston: The Merciless Maiden stands as a self-contained tv entry—no prior franchise viewing is required before watching Episode 1.",
-      "highlights": [
-        "Primary Profile: Fantasy · Reincarnation",
-        "Animation Studio: Konami animation",
-        "Series Continuity: Standalone viewing experience"
-      ],
-      "generatedBy": "EnterXEra Editorial Engine"
-    }
+    ]
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "0a02f37fe72e3661"
+  "contentHash": "f2ec4fe2414dfce4"
 }
