@@ -1,0 +1,1069 @@
+{
+  "schemaVersion": 1,
+  "malId": 62615,
+  "anilistId": 199594,
+  "status": "FINISHED",
+  "isComplete": true,
+  "createdAt": "2026-12-24T16:10:13.852Z",
+  "updatedAt": "2026-12-24T16:10:13.852Z",
+  "completeness": {
+    "episodeCount": 12,
+    "episodeStillsCount": 11,
+    "episodeOverviewsCount": 11,
+    "providersCount": 2,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": true,
+    "watchOrderStepsCount": 1,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 62615,
+    "idMal": 62615,
+    "anilistId": 199594,
+    "title": "Tetsuryou! Meet with Tetsudou Musume",
+    "romajiTitle": "Tetsuryou! Meet with Tetsudou Musume",
+    "nativeTitle": "てつりょー！meet with 鉄道むすめ",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/7xLA40DioQKndpJffI9oHn5VHDg.png",
+    "format": "TV",
+    "status": "FINISHED",
+    "description": "Misaki, a university student, feeling the weight of everyday life and uncertain about her future, she longs for adventure and something she can be truly passionate about.\n\nAt the start of the new day on campus, members of the Travel Train Club (commonly known as the Tetsuryo Club) invite Misaki to join them, as she steps into the world of railways, Misaki's heart beats with excitement for the journey that awaits her.\n\n(Source: MAL News)",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 12,
+    "duration": 24,
+    "averageScore": 67,
+    "meanScore": 67,
+    "malScore": 6.68,
+    "malRank": 6997,
+    "malPopularityRank": 7602,
+    "malMembers": 9714,
+    "malScoringUsers": 1311,
+    "popularity": 9714,
+    "favourites": 1311,
+    "trending": 0,
+    "genres": [
+      "Adult Cast",
+      "CGDCT",
+      "Slice of Life"
+    ],
+    "source": "ORIGINAL",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1618/160107l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/rvByMyqAdcziOnJQkQYa8ghNueF.jpg",
+    "coverColor": "#1a78d6",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/3jnuPu5CMCDWX7h9JM7SAuF2Ick.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/3jnuPu5CMCDWX7h9JM7SAuF2Ick.jpg 780w, https://image.tmdb.org/t/p/w1280/3jnuPu5CMCDWX7h9JM7SAuF2Ick.jpg 1280w",
+    "studios": [
+      "East Fish Studio"
+    ],
+    "nextAiringEpisode": null,
+    "siteUrl": "https://myanimelist.net/anime/62615",
+    "tags": [
+      {
+        "name": "Trains",
+        "rank": 100
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 100
+      },
+      {
+        "name": "Cute Girls Doing Cute Things",
+        "rank": 100
+      },
+      {
+        "name": "Travel",
+        "rank": 93
+      },
+      {
+        "name": "Iyashikei",
+        "rank": 77
+      },
+      {
+        "name": "School Club",
+        "rank": 76
+      },
+      {
+        "name": "Primarily Female Cast",
+        "rank": 64
+      },
+      {
+        "name": "College",
+        "rank": 60
+      }
+    ],
+    "trailer": {
+      "id": "GixEiC7k9_4",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/GixEiC7k9_4/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 113255,
+        "role": "Original Work Assistance",
+        "name": "Kisetsu Morita",
+        "nativeName": "森田季節"
+      },
+      {
+        "id": 249551,
+        "role": "Director",
+        "name": "Misuzu Hoshino",
+        "nativeName": "星野美鈴"
+      },
+      {
+        "id": 260742,
+        "role": "Series Composition",
+        "name": "Aya Satsuki",
+        "nativeName": "皐月彩"
+      },
+      {
+        "id": 149585,
+        "role": "Character Design",
+        "name": "Naofumi Hashimoto",
+        "nativeName": "橋本尚典"
+      },
+      {
+        "id": 232307,
+        "role": "Music",
+        "name": "Sounosuke Takao",
+        "nativeName": "高尾奏之介"
+      },
+      {
+        "id": 260742,
+        "role": "Script",
+        "name": "Aya Satsuki",
+        "nativeName": "皐月彩"
+      },
+      {
+        "id": 120412,
+        "role": "Theme Song Performance (OP)",
+        "name": "Asaka",
+        "nativeName": "亜咲花"
+      },
+      {
+        "id": 280420,
+        "role": "Theme Song Performance (ED)",
+        "name": "Hika Tsukishiro",
+        "nativeName": "月城日花"
+      },
+      {
+        "id": 327944,
+        "role": "Theme Song Performance (ED)",
+        "name": "Haruna Fukushima",
+        "nativeName": "福嶋晴菜"
+      },
+      {
+        "id": 362719,
+        "role": "Theme Song Performance (ED)",
+        "name": "Mao Shouji",
+        "nativeName": "庄子真央"
+      },
+      {
+        "id": 377812,
+        "role": "Theme Song Performance (ED)",
+        "name": "May Tachibana",
+        "nativeName": "橘めい"
+      },
+      {
+        "id": 120412,
+        "role": "Theme Song Lyrics (OP)",
+        "name": "Asaka",
+        "nativeName": "亜咲花"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 376283,
+        "characterName": "Ushio Yagami",
+        "characterNative": "矢神うしお",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b376283-dIHJkWaCqQko.png",
+        "role": "MAIN",
+        "voiceActorName": "Haruna Fukushima",
+        "voiceActorNative": "福嶋晴菜",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n327944-6gPIN9k4owLr.png"
+      },
+      {
+        "characterId": 376284,
+        "characterName": "Usa Harutachi",
+        "characterNative": "春立うさ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b376284-DGzuE9iuDEv7.png",
+        "role": "MAIN",
+        "voiceActorName": "Hika Tsukishiro",
+        "voiceActorNative": "月城日花",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n280420-OQvfhdEqx5pW.png"
+      },
+      {
+        "characterId": 376285,
+        "characterName": "Kodama Orihara",
+        "characterNative": "折原こだま",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b376285-wl4ZjTqCxn4P.png",
+        "role": "MAIN",
+        "voiceActorName": "Mao Shouji",
+        "voiceActorNative": "庄子真央",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n362719-kn2zmTBnHOtu.jpg"
+      },
+      {
+        "characterId": 376286,
+        "characterName": "Misaki Sata",
+        "characterNative": "佐多みさき",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b376286-GZ7LEWQ12j8H.png",
+        "role": "MAIN",
+        "voiceActorName": "May Tachibana",
+        "voiceActorNative": "橘めい",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n377812-SpcjFBF5SvBc.jpg"
+      },
+      {
+        "characterId": 394810,
+        "characterName": "Yayoi Nagano",
+        "characterNative": "中野弥生",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b394810-y5vNTV4z6oc3.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Fuuka Izumi",
+        "voiceActorNative": "和泉風花",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n164145-p1WTuYXX8or6.jpg"
+      },
+      {
+        "characterId": 394811,
+        "characterName": "Arisa Nishiura",
+        "characterNative": "西浦ありさ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b394811-wJTiuNFbwSLA.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yukari Anzai",
+        "voiceActorNative": "安齋由香里",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n128650-2BnCvrwg0Hrh.jpg"
+      },
+      {
+        "characterId": 404032,
+        "characterName": "Karen Matsukaze",
+        "characterNative": "松風かれん",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kana Ichinose",
+        "voiceActorNative": "市ノ瀬加那",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n124390-03LHel2XSFel.png"
+      },
+      {
+        "characterId": 404033,
+        "characterName": "Chihaya Asakura",
+        "characterNative": "朝倉ちはや",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yuki Nakashima",
+        "voiceActorNative": "中島由貴",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n128152-TVU86uWZCu9M.jpg"
+      },
+      {
+        "characterId": 404034,
+        "characterName": "Ibuki Kawagoe",
+        "characterNative": "川越いぶき",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yurika Kubo",
+        "voiceActorNative": "久保ユリカ",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n112209-6rgze0vZlnG6.png"
+      },
+      {
+        "characterId": 404035,
+        "characterName": "Sakie Ashio",
+        "characterNative": "足尾さきえ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b404035-O5Pys67D6Us7.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Asami Seto",
+        "voiceActorNative": "瀬戸麻沙美",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n106787-ojpoY7XEGYgc.jpg"
+      },
+      {
+        "characterId": 404036,
+        "characterName": "Azami Takashima",
+        "characterNative": "高島あざみ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Iori Saeki",
+        "voiceActorNative": "佐伯伊織",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n139844-zjqS38xT2FK4.png"
+      },
+      {
+        "characterId": 404037,
+        "characterName": "Izumi Tachikawa",
+        "characterNative": "立川いずみ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Misa Segawa",
+        "voiceActorNative": "瀬川美沙",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n380421-oX1x8NMCp3be.jpg"
+      },
+      {
+        "characterId": 404038,
+        "characterName": "Misha Kamii",
+        "characterNative": "神井みしゃ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b404038-kA5cgR8gt3lb.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yuuki Tenma",
+        "voiceActorNative": "天麻ゆうき",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n206610-KN8lkk5JfsTN.png"
+      },
+      {
+        "characterId": 404039,
+        "characterName": "Misaki Koujiro",
+        "characterNative": "神代みさき",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Minami Takahashi",
+        "voiceActorNative": "髙橋ミナミ",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n117003-UucaZmQjVSV7.png"
+      },
+      {
+        "characterId": 404040,
+        "characterName": "Shiina Igusa",
+        "characterNative": "井草しいな",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Hana Hishikawa",
+        "voiceActorNative": "菱川花菜",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n260902-ohids5dn665e.png"
+      },
+      {
+        "characterId": 404041,
+        "characterName": "Konomi Shibaguchi",
+        "characterNative": "柴口このみ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Nene Hieda",
+        "voiceActorNative": "稗田寧々",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n163903-22LPSYo8TEYU.png"
+      },
+      {
+        "characterId": 404042,
+        "characterName": "Juri Ookuwa",
+        "characterNative": "大桑じゅり",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Ayaka Oohashi",
+        "voiceActorNative": "大橋彩香",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n110903-gZTIKfFnXwYq.jpg"
+      },
+      {
+        "characterId": 404043,
+        "characterName": "Minano Sakurazawa",
+        "characterNative": "桜沢みなの",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b404043-4nYuefgknbsZ.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Haruki Iwata",
+        "voiceActorNative": "岩田陽葵",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n126658-rd5GY4kSUosH.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - Where Should I Go?",
+        "thumbnail": "https://image.tmdb.org/t/p/original/qdZa29qSzMpffOFnJM3jQcZJxBE.jpg",
+        "url": "https://www.youtube.com/watch?v=UibPnHAex3E&list=PLJaKlqcb9GkQ",
+        "site": "Ani-One Asia",
+        "overview": "Misaki is uncertain about her future.",
+        "runtime": 24,
+        "airingAt": 1791504000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/UibPnHAex3E?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 2 - What Is the Tetsuryo Club?",
+        "thumbnail": "https://image.tmdb.org/t/p/original/acXPMX6K0kQFCytMqZjMp8orYQy.jpg",
+        "url": "https://www.youtube.com/watch?v=-P1WWgF3Nh8&list=PLJaKlqcb9GkQ",
+        "site": "Ani-One Asia",
+        "overview": "Misaki is now a member of the Tetsuryo Club, but she has no idea what to do next.",
+        "runtime": 24,
+        "airingAt": 1792108800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/-P1WWgF3Nh8?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 3 - Working Is... Hard Work.",
+        "thumbnail": "https://image.tmdb.org/t/p/original/f4330Bxhqsx5bn7XG82vPnYJib0.jpg",
+        "url": "https://www.youtube.com/watch?v=1XiRqFEpOuY&list=PLJaKlqcb9GkQ",
+        "site": "Ani-One Asia",
+        "overview": "Getting a part-time job is just what Misaki needs. Unfortunately, that's easier said than done.",
+        "runtime": 24,
+        "airingAt": 1792713600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/1XiRqFEpOuY?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 4 - How's the Weather Over There?",
+        "thumbnail": "https://image.tmdb.org/t/p/original/yvpCPKRxaTS0Oo44NLAiig6n1iv.jpg",
+        "url": "https://www.youtube.com/watch?v=DUAUq8eFCcM&list=PLJaKlqcb9GkQ",
+        "site": "Ani-One Asia",
+        "overview": "Ushio pulls out all the stops for Kodama's birthday but keeps dropping the ball.",
+        "runtime": 24,
+        "airingAt": 1793318400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/DUAUq8eFCcM?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 5 - I Don't Want Things to Stay Awkward, So…",
+        "thumbnail": "https://image.tmdb.org/t/p/original/nG8ux17RnmxQj6CAyPLK7ZXLuxa.jpg",
+        "url": "https://www.youtube.com/watch?v=Bi9YvHaZf7w&list=PLJaKlqcb9GkQ",
+        "site": "Ani-One Asia",
+        "overview": "Misaki struggles with awkward silences between her and Usa.",
+        "runtime": 24,
+        "airingAt": 1793923200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/Bi9YvHaZf7w?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 6 - Sometimes, Misaki Has to Try Her Best Alone!",
+        "thumbnail": "https://image.tmdb.org/t/p/original/cFoAU7WpMGEzrcwOaK2CqH4r9Is.jpg",
+        "url": "https://www.youtube.com/watch?v=6-RjaWE068c&list=PLJaKlqcb9GkQ",
+        "site": "Ani-One Asia",
+        "overview": "Misaki wants to visit a station she's never been to before.",
+        "runtime": 24,
+        "airingAt": 1794528000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/6-RjaWE068c?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 7 - I Want to Make Lots of Memories!",
+        "thumbnail": "https://image.tmdb.org/t/p/original/zU93Bf67KfKZaOxkT1wnAtgXXt8.jpg",
+        "url": "https://www.youtube.com/watch?v=8bY7M1Awq1Q&list=PLJaKlqcb9GkQ",
+        "site": "Ani-One Asia",
+        "overview": "The group enters a sweepstakes for an onsen day trip.",
+        "runtime": 24,
+        "airingAt": 1795132800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/8bY7M1Awq1Q?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 8 - Summer Break Is Here!",
+        "thumbnail": "https://image.tmdb.org/t/p/original/ihNtsmj0lENypnw1YjWA2ix4A4K.jpg",
+        "url": "https://www.youtube.com/watch?v=v8RRgz_ACp0&list=PLJaKlqcb9GkQ",
+        "site": "Ani-One Asia",
+        "overview": "They survived their exams. Now it's time for summer break.",
+        "runtime": 24,
+        "airingAt": 1795737600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/v8RRgz_ACp0?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 9 - Is It Okay That It's Always Just Me?",
+        "thumbnail": "https://image.tmdb.org/t/p/original/6ROqHBZOS0orpNcQD417TVkufst.jpg",
+        "url": "https://www.youtube.com/watch?v=5YWKW4e4PU0&list=PLJaKlqcb9GkQ",
+        "site": "Ani-One Asia",
+        "overview": "Misaki worries that this might be their only summer retreat.",
+        "runtime": 24,
+        "airingAt": 1796342400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/5YWKW4e4PU0?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 10 - I Made It to the Corner Station of My Dreams!",
+        "thumbnail": "https://image.tmdb.org/t/p/original/AtltBAqOWD08XDLWElEih4xAMy8.jpg",
+        "url": "https://www.youtube.com/watch?v=DBiGv-Ez-Lc&list=PLJaKlqcb9GkQ",
+        "site": "Ani-One Asia",
+        "overview": "Kodama reminisces with an old friend.",
+        "runtime": 24,
+        "airingAt": 1796947200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/DBiGv-Ez-Lc?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 11 - It Really Is Cool",
+        "thumbnail": "https://image.tmdb.org/t/p/original/hn2G0jhGQh8aXjLZjtjHZxUHPl9.jpg",
+        "url": "https://www.youtube.com/watch?v=2Xk_hOQuapo&list=PLJaKlqcb9GkQ",
+        "site": "Ani-One Asia",
+        "overview": "Misaki forgets an important gift.",
+        "runtime": 24,
+        "airingAt": 1797552000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/2Xk_hOQuapo?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      },
+      {
+        "title": "Episode 12 - Because I Met the Tetsuryo Club",
+        "thumbnail": null,
+        "url": "https://www.youtube.com/watch?v=GtrZr3RRkVM&list=PLJaKlqcb9GkQ",
+        "site": "Ani-One Asia",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": 1798156800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/GtrZr3RRkVM?autoplay=1&rel=0",
+        "inSiteProvider": "Ani-One Asia"
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "170587-YouTube",
+        "site": "YouTube",
+        "displayName": "Ani-One Asia · YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLJaKlqcb9GkQ",
+        "accessTier": "free",
+        "tierLabel": "Free · Official YouTube",
+        "color": "#FF0000",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/13-ZwR1Xwgtyrwa.png",
+        "language": null,
+        "youtubePlaylistId": "PLJaKlqcb9GkQ",
+        "youtubeChannelName": "Ani-One Asia",
+        "youtubePlaylistTitle": "《Tetsuryo! Meet With Tetsudou Musume》｜《鐵旅！meet with 鐵道少女》",
+        "embedUrl": "https://www.youtube.com/embed/UibPnHAex3E?list=PLJaKlqcb9GkQ&autoplay=1&rel=0",
+        "isTrailerOnly": false,
+        "playlistVideos": [
+          {
+            "videoId": "UibPnHAex3E",
+            "title": "《鐵旅！meet with 鐵道少女》#1 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i2.ytimg.com/vi/UibPnHAex3E/hqdefault.jpg",
+            "episodeStart": 1,
+            "episodeEnd": 1,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/UibPnHAex3E?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=UibPnHAex3E&list=PLJaKlqcb9GkQ"
+          },
+          {
+            "videoId": "-P1WWgF3Nh8",
+            "title": "《鐵旅！meet with 鐵道少女》#2 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i2.ytimg.com/vi/-P1WWgF3Nh8/hqdefault.jpg",
+            "episodeStart": 2,
+            "episodeEnd": 2,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/-P1WWgF3Nh8?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=-P1WWgF3Nh8&list=PLJaKlqcb9GkQ"
+          },
+          {
+            "videoId": "1XiRqFEpOuY",
+            "title": "《鐵旅！meet with 鐵道少女》#3 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i2.ytimg.com/vi/1XiRqFEpOuY/hqdefault.jpg",
+            "episodeStart": 3,
+            "episodeEnd": 3,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/1XiRqFEpOuY?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=1XiRqFEpOuY&list=PLJaKlqcb9GkQ"
+          },
+          {
+            "videoId": "DUAUq8eFCcM",
+            "title": "《鐵旅！meet with 鐵道少女》#4 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i1.ytimg.com/vi/DUAUq8eFCcM/hqdefault.jpg",
+            "episodeStart": 4,
+            "episodeEnd": 4,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/DUAUq8eFCcM?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=DUAUq8eFCcM&list=PLJaKlqcb9GkQ"
+          },
+          {
+            "videoId": "Bi9YvHaZf7w",
+            "title": "《鐵旅！meet with 鐵道少女》#5 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i3.ytimg.com/vi/Bi9YvHaZf7w/hqdefault.jpg",
+            "episodeStart": 5,
+            "episodeEnd": 5,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/Bi9YvHaZf7w?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=Bi9YvHaZf7w&list=PLJaKlqcb9GkQ"
+          },
+          {
+            "videoId": "6-RjaWE068c",
+            "title": "《鐵旅！meet with 鐵道少女》#6 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i3.ytimg.com/vi/6-RjaWE068c/hqdefault.jpg",
+            "episodeStart": 6,
+            "episodeEnd": 6,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/6-RjaWE068c?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=6-RjaWE068c&list=PLJaKlqcb9GkQ"
+          },
+          {
+            "videoId": "8bY7M1Awq1Q",
+            "title": "《鐵旅！meet with 鐵道少女》#7 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i1.ytimg.com/vi/8bY7M1Awq1Q/hqdefault.jpg",
+            "episodeStart": 7,
+            "episodeEnd": 7,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/8bY7M1Awq1Q?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=8bY7M1Awq1Q&list=PLJaKlqcb9GkQ"
+          },
+          {
+            "videoId": "v8RRgz_ACp0",
+            "title": "《鐵旅！meet with 鐵道少女》#8 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i3.ytimg.com/vi/v8RRgz_ACp0/hqdefault.jpg",
+            "episodeStart": 8,
+            "episodeEnd": 8,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/v8RRgz_ACp0?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=v8RRgz_ACp0&list=PLJaKlqcb9GkQ"
+          },
+          {
+            "videoId": "5YWKW4e4PU0",
+            "title": "《鐵旅！meet with 鐵道少女》#9 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i2.ytimg.com/vi/5YWKW4e4PU0/hqdefault.jpg",
+            "episodeStart": 9,
+            "episodeEnd": 9,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/5YWKW4e4PU0?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=5YWKW4e4PU0&list=PLJaKlqcb9GkQ"
+          },
+          {
+            "videoId": "DBiGv-Ez-Lc",
+            "title": "《鐵旅！meet with 鐵道少女》#10 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i1.ytimg.com/vi/DBiGv-Ez-Lc/hqdefault.jpg",
+            "episodeStart": 10,
+            "episodeEnd": 10,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/DBiGv-Ez-Lc?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=DBiGv-Ez-Lc&list=PLJaKlqcb9GkQ"
+          },
+          {
+            "videoId": "2Xk_hOQuapo",
+            "title": "《鐵旅！meet with 鐵道少女》#11 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i3.ytimg.com/vi/2Xk_hOQuapo/hqdefault.jpg",
+            "episodeStart": 11,
+            "episodeEnd": 11,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/2Xk_hOQuapo?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=2Xk_hOQuapo&list=PLJaKlqcb9GkQ"
+          },
+          {
+            "videoId": "GtrZr3RRkVM",
+            "title": "《鐵旅！meet with 鐵道少女》#12 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i4.ytimg.com/vi/GtrZr3RRkVM/hqdefault.jpg",
+            "episodeStart": 12,
+            "episodeEnd": 12,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/GtrZr3RRkVM?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=GtrZr3RRkVM&list=PLJaKlqcb9GkQ"
+          }
+        ]
+      },
+      {
+        "id": "165707-HIDIVE",
+        "site": "HIDIVE",
+        "displayName": "HIDIVE",
+        "url": "https://www.hidive.com/season/39542",
+        "accessTier": "subscription",
+        "tierLabel": "Subscription",
+        "color": "#03AEEF",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/20-3nWxygrjVM5A.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [
+      {
+        "id": 55514,
+        "idMal": 55514,
+        "anilistId": 165445,
+        "title": "ZatsuTabi -That's Journey-",
+        "romajiTitle": "Zatsu Tabi: That's Journey",
+        "nativeTitle": "ざつ旅-That's Journey-",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "When aspiring manga artist Chika’s storyboards get rejected, she ditches her desk for an adventure! Armed with a quirky social media poll, she sets off on a spontaneous journey of random crowdsourced destinations. From hilarious mishaps to heartwarming encounters, Chika discovers inspiration, friendship, and herself, one unpredictable stop at a time.\n\n(Source: Crunchyroll)\n\nNote: Based on the real life travels of mangaka Chika Suzugamori.",
+        "season": "SPRING",
+        "seasonYear": 2025,
+        "episodes": 12,
+        "duration": 24,
+        "averageScore": 67,
+        "meanScore": 67,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 19306,
+        "favourites": 227,
+        "trending": 0,
+        "genres": [
+          "Adventure",
+          "Comedy",
+          "Drama",
+          "Slice of Life"
+        ],
+        "source": "MANGA",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx165445-qwVP0w5NIaBW.jpg",
+        "heroPoster": null,
+        "coverColor": "#f1781a",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/165445-ycyj0HtnnZJ2.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "Makaria"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/55514"
+      },
+      {
+        "id": 60658,
+        "idMal": 60658,
+        "anilistId": 185939,
+        "title": "Food for the Soul",
+        "romajiTitle": "Hibi wa Sugiredo Meshi Umashi",
+        "nativeTitle": "日々は過ぎれど飯うまし",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "An original animation about the daily life of five girls who have just become university students.\n\nThey love delicious food, want to have lots of fun with everyone, and try their best to study, so they're enjoying university life to the fullest!\n\n(Source: Official Site, Translated)",
+        "season": "SPRING",
+        "seasonYear": 2025,
+        "episodes": 12,
+        "duration": 24,
+        "averageScore": 77,
+        "meanScore": 77,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 26000,
+        "favourites": 649,
+        "trending": 1,
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "source": "ORIGINAL",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185939-hqt1He153el8.jpg",
+        "heroPoster": null,
+        "coverColor": "#f1ae1a",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185939-Y5l2gV2g1y3p.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "P.A.WORKS"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/60658"
+      },
+      {
+        "id": 34798,
+        "idMal": 34798,
+        "anilistId": 98444,
+        "title": "Laid-Back Camp",
+        "romajiTitle": "Yuru Camp△",
+        "nativeTitle": "ゆるキャン△",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "Rin likes to go camping by herself along the lakes that provide a scenic view of Mt. Fuji. Nadeshiko loves to take cycling trips by herself to places where she can see Mt. Fuji. After they meet, Rin and Nadeshiko take camping trips, eat cup ramen together, and enjoy the scenery. \n\n(Source: Anime News Network)",
+        "season": "WINTER",
+        "seasonYear": 2018,
+        "episodes": 12,
+        "duration": 24,
+        "averageScore": 81,
+        "meanScore": 81,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 170205,
+        "favourites": 8307,
+        "trending": 1,
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "source": "MANGA",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx98444-Vzysp1EsrzgD.jpg",
+        "heroPoster": null,
+        "coverColor": "#f1ae5d",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/98444-FpH9lzLiafe9.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "C-Station"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/34798"
+      },
+      {
+        "id": 58492,
+        "idMal": 58492,
+        "anilistId": 176246,
+        "title": "mono",
+        "romajiTitle": "mono",
+        "nativeTitle": "mono",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "Satsuki Amamiya was feeling down due to the graduation of the high school Photography Club’s president. However, her best friend and fellow member An Kiriyama encourages Satsuki to dedicate herself to the newly merged Cinephoto Club. Join Satsuki and An as they set out to track down a missing camera, meet new faces, and capture stunning photos and videos along the way. \n\n (Source: Crunchyroll)",
+        "season": "SPRING",
+        "seasonYear": 2025,
+        "episodes": 12,
+        "duration": 24,
+        "averageScore": 76,
+        "meanScore": 76,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 28253,
+        "favourites": 668,
+        "trending": 0,
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "source": "MANGA",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176246-ndH8bKh7cmzf.jpg",
+        "heroPoster": null,
+        "coverColor": "#50bbe4",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/176246-Cnm6EqDLxEN3.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "Soigne"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/58492"
+      },
+      {
+        "id": 35839,
+        "idMal": 35839,
+        "anilistId": 99426,
+        "title": "A Place Further Than the Universe",
+        "romajiTitle": "Sora yori mo Tooi Basho",
+        "nativeTitle": "宇宙よりも遠い場所",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "Mari Tamaki is in her second year of high school and wants to start something. It's then that she meets Shirase, a girl with few friends who's considered weirdo by the rest of the class and nicknamed \"Antarctic\" since it's all she ever talks about. Unlike her peers, Mari is moved by Shirase's dedication and decides that even though it's unlikely that high school girls will ever go to Antarctica, she's going to try to go with Shirase.\n\n(Source: Anime News Network)",
+        "season": "WINTER",
+        "seasonYear": 2018,
+        "episodes": 13,
+        "duration": 24,
+        "averageScore": 84,
+        "meanScore": 84,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 171554,
+        "favourites": 9281,
+        "trending": 1,
+        "genres": [
+          "Adventure",
+          "Comedy",
+          "Drama"
+        ],
+        "source": "ORIGINAL",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx99426-ti5BL69Ip3kZ.png",
+        "heroPoster": null,
+        "coverColor": "#f1ae28",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/99426-KsFVCSwVC3x3.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "MADHOUSE"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/35839"
+      },
+      {
+        "id": 2552,
+        "idMal": 2552,
+        "anilistId": 2552,
+        "title": "Tetsuko no Tabi",
+        "romajiTitle": "Tetsuko no Tabi",
+        "nativeTitle": "鉄子の旅",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "Based on a seinen manga by Kikuchi Naoe and Yokomi Hirohiko, serialised in IKKI. \n\nThe \"story\" is that a manga artist is asked by her boss to accompany him and a travel-writer on various train trips around Japan and draw a manga about it. \n\nThe kicker though, is that it's completely non-fiction &mdash;the creator really did go on all these trips, and the manga simply records what happened, with no embellishment. There's a little disclaimer at the front that says \"This is non-fiction, so I apologize for the lack of drama,\" and indeed, it mostly is just about them riding trains from place to place, waiting on platforms, etc. \n\nThe \"travel writer\" turns out to be a super train-otaku who has vast knowledge of the train network, but also micro-manages all their trips, planning every detail down to the second. He cares mostly about following the schedule and successfully achieving his planned goals (e.g. visiting all stations on a line in a completely bizarre order to accomodate infrequent trains). The mangaka doesn't really care about trains; she's cynical, sarcastic, and rather lazy (she mainly just looks forward to the next eki-ben); he's completely gung-ho as long as he's following the schedule, and the inevitable conflicts are pretty entertaining. \n\nThroughout, though, it feels real &mdash;if you've travelled by train in Japan it will all seem very familiar, not just the scenery, but also the atmosphere and feel&mdash; and the artist does a great job of pacing and applying little tweaks to keep it consistently entertaining. In an additional bit of recursiveness, some of the characters who show up in the manga (who of course are real people, who really did show up) do so because they (really) read previous episodes of the manga! \n\nIn addition of course, you can learn about various out of the way and interesting Japanese train lines and stations; some of them really do look cool. There's always this vague sense of surreality about it however, the trips are all planned by the train-guy (goal: visit all 9,843 stations in Japan) who seems to consider everything as part of a checklist rather than an experience to be enjoyed. You learn a bit about train-otaku culture too; there's really only the one guy in the story, but train-otaku culture is a sort of constant peripheral presence. \n\n(Source: AniDB)",
+        "season": "SUMMER",
+        "seasonYear": 2007,
+        "episodes": 13,
+        "duration": 20,
+        "averageScore": 55,
+        "meanScore": 57,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 1005,
+        "favourites": 5,
+        "trending": 0,
+        "genres": [
+          "Comedy"
+        ],
+        "source": "MANGA",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/2552.jpg",
+        "heroPoster": null,
+        "coverColor": "#d6e41a",
+        "bannerImage": null,
+        "bannerSrcSet": null,
+        "studios": [
+          "Group TAC"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/2552"
+      },
+      {
+        "id": 53410,
+        "idMal": 53410,
+        "anilistId": 155908,
+        "title": "Laid-Back Camp Season 3",
+        "romajiTitle": "Yuru Camp△ SEASON 3",
+        "nativeTitle": "ゆるキャン△ SEASON３",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "Within the narrow walls of the Outdoor Activities Club room, the few but lively members carry on the camping spirit as they have fun with DIY club experiments. Exciting experiences such as these have brought Nadeshiko Kagamihara deep into the world of camping, making her want to once again go on a solo trip.\n\nHowever, other plans come first, as Ayano Toki and Rin Shima invite Nadeshiko to camp near Ooi River. Eager to go on their first journey together, the girls set off to forge precious memories that will stick with their hearts for years to come.\n\n(Source: MAL Rewrite)",
+        "season": "SPRING",
+        "seasonYear": 2024,
+        "episodes": 12,
+        "duration": 24,
+        "averageScore": 80,
+        "meanScore": 80,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 38419,
+        "favourites": 692,
+        "trending": 1,
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "source": "MANGA",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx155908-2ZOxqbagDxNv.jpg",
+        "heroPoster": null,
+        "coverColor": "#f1bb50",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/155908-K8ZgYWWJj3P4.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "8-bit"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/53410"
+      }
+    ],
+    "themeSongs": {
+      "openings": [],
+      "endings": []
+    },
+    "sourceMaterial": {
+      "source": "ORIGINAL",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "ageRating": null,
+    "externalLinks": [
+      {
+        "site": "Official Site",
+        "url": "https://tetsuryo-anime.com/",
+        "category": "official"
+      },
+      {
+        "site": "X (Twitter)",
+        "url": "https://x.com/tetsuryo_anime",
+        "category": "social"
+      },
+      {
+        "site": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/62615",
+        "category": "info"
+      }
+    ],
+    "awards": [],
+    "editorialSynopsis": {
+      "summary": "Set apart by comforting routine-driven storytelling, Tetsuryou! Meet with Tetsudou Musume delivers a focused television anime series experience from Fall 2026. Centered around Ushio Yagami, Usa Harutachi, and Kodama Orihara, the narrative explores key motifs such as trains, female protagonist, and cute girls doing cute things, adapting an original anime screenplay for the screen.",
+      "productionBrief": "Animated by East Fish Studio with direction by Misuzu Hoshino, series composition from Aya Satsuki, and an original score composed by Sounosuke Takao, the production spans a single-cour structure spanning 12 episodes at roughly 24 minutes each. It holds steady genre following with a 67% average rating across 9,714 tracked viewers and 1,311 community favorites.",
+      "watchOrderGuide": "Watch Order Note: Tetsuryou! Meet with Tetsudou Musume stands as a self-contained tv entry—no prior franchise viewing is required before watching Episode 1.",
+      "highlights": [
+        "Primary Profile: Adult Cast · CGDCT · Slice of Life",
+        "Animation Studio: East Fish Studio",
+        "Key Focus Cast: Ushio Yagami, Usa Harutachi, Kodama Orihara",
+        "Series Continuity: Standalone viewing experience"
+      ],
+      "generatedBy": "EnterXEra Editorial Engine"
+    }
+  },
+  "watchOrder": {
+    "animeId": 62615,
+    "anchorMalId": 62615,
+    "anchorAnilistId": 199594,
+    "franchiseTitle": "TETSURYO! Meet With Tetsudou Musume",
+    "isStandalone": true,
+    "ordersDiffer": false,
+    "defaultOrder": "release",
+    "attachedViaParentTitle": null,
+    "releaseOrder": [
+      {
+        "id": 62615,
+        "anilistId": 199594,
+        "malId": 62615,
+        "stepNumber": 1,
+        "parallelLabel": null,
+        "title": "TETSURYO! Meet With Tetsudou Musume",
+        "romajiTitle": "Tetsuryou! meet with Tetsudou Musume",
+        "format": "TV",
+        "status": "FINISHED",
+        "episodes": 12,
+        "duration": null,
+        "season": "FALL",
+        "seasonYear": 2026,
+        "startYear": 2026,
+        "startMonth": 10,
+        "startDay": 9,
+        "averageScore": 61,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199594-moYKzlfIH03U.jpg",
+        "siteUrl": "https://myanimelist.net/anime/62615",
+        "isCurrent": true,
+        "isUpcoming": false,
+        "relationToCurrent": "Current Entry"
+      }
+    ],
+    "chronologicalOrder": [
+      {
+        "id": 62615,
+        "anilistId": 199594,
+        "malId": 62615,
+        "stepNumber": 1,
+        "parallelLabel": null,
+        "title": "TETSURYO! Meet With Tetsudou Musume",
+        "romajiTitle": "Tetsuryou! meet with Tetsudou Musume",
+        "format": "TV",
+        "status": "FINISHED",
+        "episodes": 12,
+        "duration": null,
+        "season": "FALL",
+        "seasonYear": 2026,
+        "startYear": 2026,
+        "startMonth": 10,
+        "startDay": 9,
+        "averageScore": 61,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199594-moYKzlfIH03U.jpg",
+        "siteUrl": "https://myanimelist.net/anime/62615",
+        "isCurrent": true,
+        "isUpcoming": false,
+        "relationToCurrent": "Current Entry"
+      }
+    ],
+    "movies": [],
+    "ovas": [],
+    "onas": [],
+    "specials": [],
+    "sideStories": [],
+    "alternatives": [],
+    "summaries": [],
+    "companions": []
+  },
+  "seasonEpisodes": {},
+  "contentHash": "25c592d52556671f"
+}
