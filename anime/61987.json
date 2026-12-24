@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "malId": 61987,
   "anilistId": 195516,
-  "status": "RELEASING",
+  "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-28T15:57:39.774Z",
-  "updatedAt": "2026-12-12T06:40:13.715Z",
+  "updatedAt": "2026-12-24T13:10:03.682Z",
   "completeness": {
     "episodeCount": 12,
-    "episodeStillsCount": 11,
-    "episodeOverviewsCount": 11,
+    "episodeStillsCount": 12,
+    "episodeOverviewsCount": 12,
     "providersCount": 2,
     "hasTitleLogo": true,
     "hasBackdrop": true,
@@ -30,22 +30,22 @@
     "nativeTitle": "薬屋のひとりごと 第3期",
     "titleLogo": "/api/img?url=https%3A%2F%2Fartworks.thetvdb.com%2Fbanners%2Fv4%2Fseries%2F431162%2Fclearlogo%2F66ad3ffb7e098.png",
     "format": "TV",
-    "status": "RELEASING",
+    "status": "FINISHED",
     "description": "In the aftermath of the Shi Clan's rebellion, things have finally settled down, and Maomao has returned to her old life as a pharmacist in the pleasure district. One day, triggered by a breakfast served at the Verdigris House, Maomao senses an anomaly and begins investigating its true nature. Meanwhile, Jinshi, who has revealed his true identity as the Imperial brother and begun to face his heavy responsibilities, is deeply troubled by the final message left by Loulan: a warning of an impending \"disaster that will strike the nation.\" To make matters worse, rumors of a mysterious shrine maiden who deceives the people begin to spread, casting a dark shadow over the country of Li once again. From the depths of the inner court to the city streets, and across foreign borders—the world grows wider, and the stakes even higher for Maomao and Jinshi.\n\n(Source: Crunchyroll)",
     "season": "FALL",
     "seasonYear": 2026,
     "episodes": 12,
     "duration": 24,
-    "averageScore": 86,
-    "meanScore": 86,
-    "malScore": 8.58,
-    "malRank": 123,
-    "malPopularityRank": 1181,
-    "malMembers": 248280,
-    "malScoringUsers": 26933,
-    "popularity": 248280,
-    "favourites": 26933,
-    "trending": 0,
+    "averageScore": 84,
+    "meanScore": 84,
+    "malScore": 8.41,
+    "malRank": 230,
+    "malPopularityRank": 1115,
+    "malMembers": 262832,
+    "malScoringUsers": 60254,
+    "popularity": 262832,
+    "favourites": 3904,
+    "trending": 92,
     "genres": [
       "Drama",
       "Historical",
@@ -61,28 +61,24 @@
     "studios": [
       "OLM"
     ],
-    "nextAiringEpisode": {
-      "airingAt": 1797602400,
-      "episode": 12,
-      "timeUntilAiring": 544791
-    },
+    "nextAiringEpisode": null,
     "siteUrl": "https://myanimelist.net/anime/61987",
     "tags": [
-      {
-        "name": "Medicine",
-        "rank": 98
-      },
       {
         "name": "Female Protagonist",
         "rank": 97
       },
       {
-        "name": "Work",
-        "rank": 95
+        "name": "Medicine",
+        "rank": 94
       },
       {
         "name": "Politics",
-        "rank": 94
+        "rank": 93
+      },
+      {
+        "name": "Primarily Adult Cast",
+        "rank": 90
       },
       {
         "name": "Historical",
@@ -90,15 +86,15 @@
       },
       {
         "name": "Ancient China",
-        "rank": 82
+        "rank": 83
       },
       {
         "name": "Detective",
-        "rank": 81
+        "rank": 83
       },
       {
-        "name": "Prostitution",
-        "rank": 80
+        "name": "Work",
+        "rank": 83
       }
     ],
     "trailer": {
@@ -300,66 +296,6 @@
         "voiceActorName": "Mitsuaki Kanuka",
         "voiceActorNative": "かぬか光明",
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n104749-myXbX5rrrJaq.png"
-      },
-      {
-        "characterId": 274193,
-        "characterName": "Joka",
-        "characterNative": "女華",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b274193-0YeumFVEUR4j.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Hiroki Nanami",
-        "voiceActorNative": "七海ひろき",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n151342-XKmi9w02EzHU.jpg"
-      },
-      {
-        "characterId": 274195,
-        "characterName": "Lihaku",
-        "characterNative": "李白",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b274195-TyGcY0uiMpx4.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Kenji Akabane",
-        "voiceActorNative": "赤羽根健治",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n102512-3nVZNCewjZYm.png"
-      },
-      {
-        "characterId": 323687,
-        "characterName": "Rikuson",
-        "characterNative": "陸孫",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b323687-JlH1KOS7n11C.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Kouki Uchiyama",
-        "voiceActorNative": "内山昂輝",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n96764-yJWGrhjanDJQ.png"
-      },
-      {
-        "characterId": 327822,
-        "characterName": "Basen",
-        "characterNative": "馬閃",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b327822-QGtwgIM2lxUq.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Tatsumaru Tachibana",
-        "voiceActorNative": "橘龍丸",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n137436-Nm5rgzlEknqg.png"
-      },
-      {
-        "characterId": 327823,
-        "characterName": "Kanan",
-        "characterNative": "河南",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b327823-9grxiqeHyEHp.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Umeka Shouji",
-        "voiceActorNative": "庄司宇芽香",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n102262-NLLVI1VqqIsa.png"
-      },
-      {
-        "characterId": 363535,
-        "characterName": "Kyou-u",
-        "characterNative": "響迂",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b363535-QzPNoetEggdD.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Natsumi Fujiwara",
-        "voiceActorNative": "藤原夏海",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119740-EEZ5DErQhOht.png"
       }
     ],
     "relations": [
@@ -547,13 +483,13 @@
       },
       {
         "title": "Episode 12 - The Imperial Brother and the Princess of La",
-        "thumbnail": null,
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nZIK7XiE5Iz8YwSKOf5vTT75o96.jpg",
         "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
         "site": "Crunchyroll",
-        "overview": null,
+        "overview": "Maomao is reminded by Jinshi that she too is a candidate in his search for a wife.",
         "runtime": 24,
         "airingAt": 1797552000,
-        "isUpcoming": true,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       }
@@ -1120,6 +1056,7 @@
       "chapters": null,
       "malId": 86769
     },
+    "awards": [],
     "ageRating": null,
     "externalLinks": [
       {
@@ -1142,20 +1079,7 @@
         "url": "https://myanimelist.net/anime/61987",
         "category": "info"
       }
-    ],
-    "awards": [],
-    "editorialSynopsis": {
-      "summary": "Blending intimate interpersonal tension, The Apothecary Diaries Season 3 stands out within Fall 2026 as a compelling television anime series. Centered around Maomao and Jinshi, the narrative explores key motifs such as medicine, female protagonist, and work, adapting an acclaimed light novel series for the screen.",
-      "productionBrief": "Animated by OLM with direction by Akinori Fudesaka and series composition from Norihiro Naganuma, the production spans a single-cour structure spanning 12 episodes at roughly 24 minutes each. It holds widespread critical acclaim with an 86% average rating across 248,280 tracked viewers and 26,933 community favorites.",
-      "watchOrderGuide": "Watch Order Note: This installment continues directly from \"The Apothecary Diaries Season 2\". Viewers should finish the preceding entry first before proceeding onward to \"The Apothecary Diaries Season 3 Part 2\".",
-      "highlights": [
-        "Primary Profile: Drama · Historical · Medical",
-        "Animation Studio: OLM",
-        "Key Focus Cast: Maomao, Jinshi",
-        "Series Continuity: Direct sequel / continuation of The Apothecary Diaries Season 2"
-      ],
-      "generatedBy": "EnterXEra Editorial Engine"
-    }
+    ]
   },
   "watchOrder": {
     "animeId": 61987,
@@ -1967,5 +1891,5 @@
       ]
     }
   },
-  "contentHash": "660e90a7d8bbac18"
+  "contentHash": "a9894b43b0f5bce3"
 }
