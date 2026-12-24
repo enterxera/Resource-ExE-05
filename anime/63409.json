@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "malId": 63409,
+  "anilistId": 207191,
+  "status": "FINISHED",
+  "isComplete": false,
+  "createdAt": "2026-12-24T13:10:42.336Z",
+  "updatedAt": "2026-12-24T13:10:42.336Z",
+  "completeness": {
+    "episodeCount": 12,
+    "episodeStillsCount": 12,
+    "episodeOverviewsCount": 12,
+    "providersCount": 1,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 63409,
+    "idMal": 63409,
+    "anilistId": 207191,
+    "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+    "romajiTitle": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+    "nativeTitle": "どうも、好きな人に惚れ薬を依頼された魔女です。",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/5D9kwwmONWYhWiAAL0jMZ83Skgz.png",
+    "format": "TV",
+    "status": "FINISHED",
+    "description": "Deep within the forest, a cozy and rather cluttered cottage sits on the lakeshore, housing a mysterious, feared witch. In truth, she is a lovely young woman named Rose, who has learned the art of potion-making from her wise grandmother. Rose cherishes her tucked-away life, yet there is a longing in her heart—for a handsome knight she once saw, Sir Harij Azm.\n\nFor four years, Rose's feelings for Harij have lingered, but she can never act on them; witches live outside of human affairs and belong to no country or man. So, when Harij suddenly appears on her doorstep looking for a love potion, Rose is both surprised and heartbroken. Although another woman has captured the noble knight's heart, Rose decides to help him. But before crafting the potion, Rose sends Harij on a series of ridiculous quests for each ingredient, hoping to delay the inevitable and savor their fleeting time together.\n\n[Written by MAL Rewrite]",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 12,
+    "duration": 24,
+    "averageScore": 79,
+    "meanScore": 79,
+    "malScore": 7.9,
+    "malRank": 947,
+    "malPopularityRank": 2817,
+    "malMembers": 81774,
+    "malScoringUsers": 23308,
+    "popularity": 81774,
+    "favourites": 969,
+    "trending": 59,
+    "genres": [
+      "Fantasy",
+      "Josei",
+      "Romance"
+    ],
+    "source": "LIGHT_NOVEL",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1165/160033l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/jBb1VBvfCdM6HXeMANGDkzu99Kx.jpg",
+    "coverColor": "#aed6e4",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg 780w, https://image.tmdb.org/t/p/w1280/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg 1280w",
+    "studios": [
+      "Diomedéa"
+    ],
+    "nextAiringEpisode": null,
+    "siteUrl": "https://myanimelist.net/anime/63409",
+    "tags": [
+      {
+        "name": "Witch",
+        "rank": 91
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 91
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 87
+      },
+      {
+        "name": "Josei",
+        "rank": 78
+      },
+      {
+        "name": "Hikikomori",
+        "rank": 68
+      },
+      {
+        "name": "Iyashikei",
+        "rank": 68
+      },
+      {
+        "name": "Medicine",
+        "rank": 61
+      },
+      {
+        "name": "Food",
+        "rank": 60
+      }
+    ],
+    "trailer": {
+      "id": "hGRtocAh3iw",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/hGRtocAh3iw/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 182871,
+        "role": "Original Story",
+        "name": "Eiko Mutsuhana",
+        "nativeName": "六つ花えいこ"
+      },
+      {
+        "id": 175358,
+        "role": "Original Character Design",
+        "name": "vient",
+        "nativeName": null
+      },
+      {
+        "id": 107655,
+        "role": "Director",
+        "name": "Keizou Kusakawa",
+        "nativeName": "草川啓造"
+      },
+      {
+        "id": 113197,
+        "role": "Series Composition",
+        "name": "Wataru Watari",
+        "nativeName": "渡航"
+      },
+      {
+        "id": 101013,
+        "role": "Character Design",
+        "name": "Masakazu Ishikawa",
+        "nativeName": "石川雅一"
+      },
+      {
+        "id": 148992,
+        "role": "Art Director",
+        "name": "Scott MacDonald",
+        "nativeName": "スコット・マクドナルド"
+      },
+      {
+        "id": 111449,
+        "role": "Art Design",
+        "name": "Maho Takahashi",
+        "nativeName": "高橋麻穂"
+      },
+      {
+        "id": 152395,
+        "role": "Color Design",
+        "name": "Yuki Hayashi",
+        "nativeName": "林由稀"
+      },
+      {
+        "id": 229993,
+        "role": "Director of Photography",
+        "name": "Hiroaki Asano",
+        "nativeName": "浅野宏彰"
+      },
+      {
+        "id": 144389,
+        "role": "Editing",
+        "name": "Toshihiko Kojima",
+        "nativeName": "小島俊彦"
+      },
+      {
+        "id": 256919,
+        "role": "CG Director",
+        "name": "Yuuta Takahashi",
+        "nativeName": "高橋雄大"
+      },
+      {
+        "id": 121910,
+        "role": "Sound Director",
+        "name": "Yayoi Tateishi",
+        "nativeName": "立石弥生"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 333958,
+        "characterName": "Rose",
+        "characterNative": "ロゼ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b333958-UBRMP6RcZNBH.png",
+        "role": "MAIN",
+        "voiceActorName": "Mikako Komatsu",
+        "voiceActorNative": "小松未可子",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n105071-Hcj0X2gcliPq.png"
+      },
+      {
+        "characterId": 333959,
+        "characterName": "Hariju Azumu",
+        "characterNative": "ハリージュ・アズム",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b333959-CIekEAdsnJnk.png",
+        "role": "MAIN",
+        "voiceActorName": "Youhei Azakami",
+        "voiceActorNative": "阿座上洋平",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n109155-kQHazg0bG4Pv.png"
+      },
+      {
+        "characterId": 408757,
+        "characterName": "Billaura",
+        "characterNative": "ビッラウラ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b408757-tpCrPa6LTBJH.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Akira Sekine",
+        "voiceActorNative": "関根明良",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119155-uMmkwn0L33Im.jpg"
+      },
+      {
+        "characterId": 408758,
+        "characterName": "Tien",
+        "characterNative": "ティエン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b408758-k9s0wShBDpYU.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Hiro Shimono",
+        "voiceActorNative": "下野紘",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95356-PFaZRlI9oJ56.png"
+      },
+      {
+        "characterId": 411602,
+        "characterName": "Rose Haha",
+        "characterNative": "ロゼ母",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b411602-JAj80BP7PIwN.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Ai Kayano",
+        "voiceActorNative": "茅野愛衣",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n105765-NKLMuqo1bBzb.jpg"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - The Witch and the Love Potion of Unrequited Love",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iVMn0wKWjLWzCYz5mlt6Oxy54HW.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00378072/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion",
+        "site": "Crunchyroll",
+        "overview": "The Witch of the Lake, Rose, falls for a knight, who later visits her seeking a love potion.",
+        "runtime": 24,
+        "airingAt": 1791158400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - The Good Witch of the Lake",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6D8iNp8YpV6SFFlA7uKGAWovSGO.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00378072/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion",
+        "site": "Crunchyroll",
+        "overview": "Rose finds herself being conscious of her looks while Harij begins to wonder about her disheveled lifestyle.",
+        "runtime": 24,
+        "airingAt": 1791763200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - The Black Tea Scented Witch's Song",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8ISCGvGQqbDJ9oRo4ebbEIa2Grh.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00378072/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion",
+        "site": "Crunchyroll",
+        "overview": "With every visit, Harij helps Rose realize things she's overlooked before. Even of a certain song she sings.",
+        "runtime": 24,
+        "airingAt": 1792368000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - A Knight's Duty Even Unknown to the Witch",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zD3FlwGA2Tu916SFtDNJZo3iyPZ.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00378072/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion",
+        "site": "Crunchyroll",
+        "overview": "Harij continues to feel pressured to accomplish his mission, though something inside himself begins to change.",
+        "runtime": 24,
+        "airingAt": 1792972800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 5 - To Be a Witch",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dOhwiMk8Mb0xrN6UuswpwjRAsH0.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00378072/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion",
+        "site": "Crunchyroll",
+        "overview": "As time passes, Rose begins to realize the impact Harij is having on her life. However, to live as a witch...",
+        "runtime": 24,
+        "airingAt": 1793577600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 6 - The Witch and the Promised Love Potion",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uVwo17CU73pPt3rB6gfal52VYUf.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00378072/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion",
+        "site": "Crunchyroll",
+        "overview": "With the potion complete, Rose explains to Harij how to use it, when he makes a shocking request to test it.",
+        "runtime": 24,
+        "airingAt": 1794182400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 7 - The One to Cast a Spell on the Princess Is a Witch",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cjY6HpgO66qsMurUEzIaagfRcbn.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00378072/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion",
+        "site": "Crunchyroll",
+        "overview": "With only one month before her wedding, Billaura took Harij's word to heart and decided to make a bold move.",
+        "runtime": 24,
+        "airingAt": 1794787200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 8 - Witch of the Sleeping Forest",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/j9AqzMhUQIaBP0sX46SvXs0xgZ6.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00378072/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion",
+        "site": "Crunchyroll",
+        "overview": "Finding it hard to believe that Rose ever gets to rest, Harij takes it upon himself to make sure she sleeps.",
+        "runtime": 24,
+        "airingAt": 1795392000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 9 - The Witch and the Wedding Celebration",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/27NOARPS3I0tLO83WBrvux1uPdX.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00378072/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion",
+        "site": "Crunchyroll",
+        "overview": "With the wedding underway, Harij's visit to Rose is postponed, but she receives an unexpected visitor.",
+        "runtime": 24,
+        "airingAt": 1795996800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 10 - A Witch and a Knight's Long Night",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/f00zv5e7AaXLhnbLgw1Kki0cqe5.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00378072/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion",
+        "site": "Crunchyroll",
+        "overview": "With Harij's long absence, Rose gets excited to hear the bell when she notices something amiss out the window.",
+        "runtime": 24,
+        "airingAt": 1796601600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 11 - The Knight's True Feelings and the Witch's Lies",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/i3tdsWzGnFrmIgGo2Ml75WXBOh2.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00378072/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion",
+        "site": "Crunchyroll",
+        "overview": "Harij is suffering from something he mistakenly ingested. Will Rose be able to help him and face the truth?",
+        "runtime": 24,
+        "airingAt": 1797206400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 12 - The Witch, the Knight, and the Love Potion",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vbWgyfZwGMmeevMBB6EBiz8aE9e.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00378072/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion",
+        "site": "Crunchyroll",
+        "overview": "Since the marriage proposal, Rose still hasn't been able to answer Harij. Seeing this, he makes a suggestion.",
+        "runtime": 24,
+        "airingAt": 1797811200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "168627-Crunchyroll",
+        "site": "Crunchyroll",
+        "displayName": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00378072/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#F88B24",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "LIGHT_NOVEL",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "1856669b341a8dc5"
+}
