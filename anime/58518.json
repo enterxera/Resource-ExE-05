@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "malId": 58518,
+  "anilistId": 176314,
+  "status": "FINISHED",
+  "isComplete": false,
+  "createdAt": "2026-12-24T13:11:12.813Z",
+  "updatedAt": "2026-12-24T13:11:12.813Z",
+  "completeness": {
+    "episodeCount": 12,
+    "episodeStillsCount": 12,
+    "episodeOverviewsCount": 12,
+    "providersCount": 2,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 58518,
+    "idMal": 58518,
+    "anilistId": 176314,
+    "title": "Sasaki and Peeps Season 2",
+    "romajiTitle": "Sasaki to Pii-chan Season 2",
+    "nativeTitle": "佐々木とピーちゃん Season2",
+    "titleLogo": "/api/img?url=https%3A%2F%2Fartworks.thetvdb.com%2Fbanners%2Fv4%2Fseries%2F422728%2Fclearlogo%2F65a4ba7a57c2d.png",
+    "format": "TV",
+    "status": "FINISHED",
+    "description": "Second season of Sasaki to Pii-chan.",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 12,
+    "duration": 26,
+    "averageScore": 72,
+    "meanScore": 71,
+    "malScore": 7.16,
+    "malRank": 4091,
+    "malPopularityRank": 4306,
+    "malMembers": 38652,
+    "malScoringUsers": 6382,
+    "popularity": 38652,
+    "favourites": 248,
+    "trending": 52,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Isekai"
+    ],
+    "source": "LIGHT_NOVEL",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1655/159979l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/eN7DNrJMtbq6q3iW1HMLh1POY1R.jpg",
+    "coverColor": "#1a78d6",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/xljpEwFQF6Rl1rU1w7SEs1pk3YE.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/xljpEwFQF6Rl1rU1w7SEs1pk3YE.jpg 780w, https://image.tmdb.org/t/p/w1280/xljpEwFQF6Rl1rU1w7SEs1pk3YE.jpg 1280w",
+    "studios": [
+      "SILVER LINK."
+    ],
+    "nextAiringEpisode": null,
+    "siteUrl": "https://myanimelist.net/anime/58518",
+    "tags": [
+      {
+        "name": "Medieval",
+        "rank": 79
+      },
+      {
+        "name": "Urban",
+        "rank": 79
+      },
+      {
+        "name": "Urban Fantasy",
+        "rank": 79
+      },
+      {
+        "name": "Dragons",
+        "rank": 79
+      },
+      {
+        "name": "Henshin",
+        "rank": 79
+      },
+      {
+        "name": "Military",
+        "rank": 79
+      },
+      {
+        "name": "Magic",
+        "rank": 79
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 73
+      }
+    ],
+    "trailer": {
+      "id": "gY0hpk9E7p8",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/gY0hpk9E7p8/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 123664,
+        "role": "Original Story",
+        "name": "Buncololi",
+        "nativeName": "ぶんころり"
+      },
+      {
+        "id": 113803,
+        "role": "Original Character Design",
+        "name": "Kantoku",
+        "nativeName": "カントク"
+      },
+      {
+        "id": 149882,
+        "role": "Director",
+        "name": "Yuushi Ibe",
+        "nativeName": "伊部勇志"
+      },
+      {
+        "id": 224164,
+        "role": "Assistant Director",
+        "name": "Yamato Oouchi",
+        "nativeName": "大内大和"
+      },
+      {
+        "id": 104540,
+        "role": "Series Composition",
+        "name": "Hitomi Mieno",
+        "nativeName": "三重野瞳"
+      },
+      {
+        "id": 136577,
+        "role": "Character Design",
+        "name": "Saori Nakashiki",
+        "nativeName": "仲敷沙織"
+      },
+      {
+        "id": 155769,
+        "role": "Art Director",
+        "name": "Yuuki Shinjou",
+        "nativeName": "新城湧基"
+      },
+      {
+        "id": 180994,
+        "role": "Color Design",
+        "name": "Shiho Mizumoto",
+        "nativeName": "水本志保"
+      },
+      {
+        "id": 224232,
+        "role": "Director of Photography",
+        "name": "Yuuko Shintani",
+        "nativeName": "新谷優子"
+      },
+      {
+        "id": 232439,
+        "role": "CG Director",
+        "name": "Tsutomu Ogasawara",
+        "nativeName": "小笠原努"
+      },
+      {
+        "id": 119893,
+        "role": "Sound Director",
+        "name": "Nobuyuki Abe",
+        "nativeName": "阿部信行"
+      },
+      {
+        "id": 121005,
+        "role": "Chief Animation Director",
+        "name": "Yuki Sawairi",
+        "nativeName": "澤入祐樹"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 283233,
+        "characterName": "Piercarlo",
+        "characterNative": "ピエルカルロ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b283233-FtS0D2tu5kyf.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Aoi Yuuki",
+        "voiceActorNative": "悠木碧",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n101686-PTd0lQZMsmcv.png"
+      },
+      {
+        "characterId": 283234,
+        "characterName": "Sasaki",
+        "characterNative": "佐々木",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b283234-3yiEgK1AlkMS.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Tomokazu Sugita",
+        "voiceActorNative": "杉田智和",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95002-nDIvHaynicEg.png"
+      },
+      {
+        "characterId": 288293,
+        "characterName": "Kurosu",
+        "characterNative": "クロス",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b288293-kDSR0rRjcMYC.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Akari Kitou",
+        "voiceActorNative": "鬼頭明里",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119722-Ls7ORfBejJEP.jpg"
+      },
+      {
+        "characterId": 288294,
+        "characterName": "Müller",
+        "characterNative": "ミュラー",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b288294-gsGhmZy7ZyAN.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Hiroki Yasumoto",
+        "voiceActorNative": "安元洋貴",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95025-LGHr4VufmfCc.jpg"
+      },
+      {
+        "characterId": 288295,
+        "characterName": "Elsa Müller",
+        "characterNative": "エルザ・ミュラー",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b288295-wUsMqqvlERKV.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Miyu Tomita",
+        "voiceActorNative": "富田美憂",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119518-vZN7TPy12iuu.png"
+      },
+      {
+        "characterId": 288296,
+        "characterName": "Adonis",
+        "characterNative": "アドニス",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b288296-3CzbVaqiOULL.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Jun Fukuyama",
+        "voiceActorNative": "福山潤",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95086-cwKYmhOFNtH5.png"
+      },
+      {
+        "characterId": 288297,
+        "characterName": "Marc",
+        "characterNative": "マルク",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b288297-ZMoKgUo0RbyX.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Mitsuo Iwata",
+        "voiceActorNative": "岩田光央",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/95399-HGKWUmKmZ1el.jpg"
+      },
+      {
+        "characterId": 288298,
+        "characterName": "French",
+        "characterNative": "フレンチ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b288298-dwJRIQPd00kE.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Daisuke Namikawa",
+        "voiceActorNative": "浪川大輔",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95087-6dlBBbejsPyg.png"
+      },
+      {
+        "characterId": 288299,
+        "characterName": "Hoshizaki-san",
+        "characterNative": "星崎さん",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b288299-BIkB11p8zjuk.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Rie Takahashi",
+        "voiceActorNative": "高橋李依",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119331-5dPuMCxu4RWf.jpg"
+      },
+      {
+        "characterId": 288300,
+        "characterName": "Shizuka Futari",
+        "characterNative": "二人静",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b288300-QEOmhddMpEFQ.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Naomi Oozora",
+        "voiceActorNative": "大空直美",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n117329-b0JyOtyttcJI.jpg"
+      },
+      {
+        "characterId": 288302,
+        "characterName": "Magical Pink",
+        "characterNative": "マジカルピンク",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b288302-xkpK03Jwtr1u.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Inori Minase",
+        "voiceActorNative": "水瀬いのり",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n106297-DUyxkSjS9pEK.jpg"
+      },
+      {
+        "characterId": 288303,
+        "characterName": "Akutsu",
+        "characterNative": "阿久津",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b288303-bNNS5HhQyjkr.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Ryoutarou Okiayu",
+        "voiceActorNative": "置鮎龍太郎",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95177-6SiaUTf3CLkN.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - Mother and Child",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/g98fE1I7bgwCVb966PkeqQxKkpk.jpg",
+        "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps",
+        "site": "Crunchyroll",
+        "overview": "Sasaki's boss invites him for a talk while his neighbor gets drawn into a strange new world of her own.",
+        "runtime": 48,
+        "airingAt": 1791331200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - Death Games and Demons",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/umHA5DIbrPPDPTxggNRV0JhS4oD.jpg",
+        "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps",
+        "site": "Crunchyroll",
+        "overview": "Sasaki and Futari Shizuka are trying to stop Magical Pink when they get pulled into something new.",
+        "runtime": 24,
+        "airingAt": 1791936000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - Concealment and Infiltration",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k5ziwXk4EyQaXjgOTaJYG3Qu2Qc.jpg",
+        "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps",
+        "site": "Crunchyroll",
+        "overview": "While Elsa immerses herself in Sasaki’s world, a new assignment leads him and Shizuka to a school.",
+        "runtime": 24,
+        "airingAt": 1792540800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - Angel and Boy",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7TJ8e4XzyI8BjDBmZn7VhiaaBvB.jpg",
+        "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps",
+        "site": "Crunchyroll",
+        "overview": "Sasaki attempts to learn more about the strange \"psychic power\" he's been subjected to a second time.",
+        "runtime": 24,
+        "airingAt": 1793145600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 5 - Heroes and Feelings",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kP5gSnFOzy7mRDgshchD22WGUlg.jpg",
+        "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps",
+        "site": "Crunchyroll",
+        "overview": "The battle between Sasaki and the angels reaches its conclusion, with aftermath to come.",
+        "runtime": 24,
+        "airingAt": 1793750400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 6 - Feast and Bonds",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/w1tvOuF7oYvKmB4bRYoaXeE0Kfp.jpg",
+        "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps",
+        "site": "Crunchyroll",
+        "overview": "Sasaki and Peeps enjoy a banquet with Futari Shizuka and Elsa that quickly gets out of control.",
+        "runtime": 24,
+        "airingAt": 1794355200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 7 - Cultural Exchanges and Female Leads",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/N1TfRxJw6LXyUxH1VeiLwLgj4C.jpg",
+        "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps",
+        "site": "Crunchyroll",
+        "overview": "While Sasaki deals with fallout, a number of forces converge on Futari Shizuka's hotel room.",
+        "runtime": 24,
+        "airingAt": 1794960000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 8 - Maritime SDF and Kaiju",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mU6daezaLM0ZHPwdIAK4kpaArSQ.jpg",
+        "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps",
+        "site": "Crunchyroll",
+        "overview": "Sasaki finds himself in an all new mess when a kraken appears in the South Pacific!",
+        "runtime": 24,
+        "airingAt": 1795564800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 9 - Magical Girls and Kraken",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nYmW7x8MWtPpODO4Utft4WBYdNB.jpg",
+        "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps",
+        "site": "Crunchyroll",
+        "overview": "The kraken investigation turns into a joint operation with Japan's allies... and a magical girl squad!",
+        "runtime": 24,
+        "airingAt": 1796169600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 10 - Welcome and Rejection",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1D9DT2H1SqBdzXgmEzujHhnkAlJ.jpg",
+        "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps",
+        "site": "Crunchyroll",
+        "overview": "Akutsu courts Sasaki's aid in dealing with the kraken... by way of a lavish welcome party.",
+        "runtime": 24,
+        "airingAt": 1796774400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 11 - Keys to Slaying the Dragon",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/j9YrFcv8ZP9L53MwRX6Ioghq7dB.jpg",
+        "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps",
+        "site": "Crunchyroll",
+        "overview": "Sasaki comes up with a plan to destroy the kraken using the death game's participants.",
+        "runtime": 24,
+        "airingAt": 1797379200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 12 - Sasaki and Peeps and the Neighbor",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/saBfAxNLcPKQpXg7c7M4YBpRwub.jpg",
+        "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps",
+        "site": "Crunchyroll",
+        "overview": "Peeps fights the kraken while Sasaki and his other friends attempt to survive the battle.",
+        "runtime": 24,
+        "airingAt": 1797984000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "159916-Crunchyroll",
+        "site": "Crunchyroll",
+        "displayName": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#F88B24",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      },
+      {
+        "id": "170583-Bilibili TV",
+        "site": "Bilibili TV",
+        "displayName": "Bilibili",
+        "url": "https://www.bilibili.tv/en/media/2412591",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#00A1D6",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/119-NCwGvCjFADGQ.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "LIGHT_NOVEL",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "acd047903e05df0a"
+}
