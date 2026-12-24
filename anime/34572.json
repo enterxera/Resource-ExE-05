@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-12-11T08:37:21.070Z",
-  "updatedAt": "2026-12-11T08:37:21.070Z",
+  "updatedAt": "2026-12-24T13:10:57.778Z",
   "completeness": {
     "episodeCount": 170,
     "episodeStillsCount": 170,
@@ -35,22 +35,22 @@
     "episodes": 170,
     "duration": 24,
     "averageScore": 82,
-    "meanScore": 82,
+    "meanScore": 79,
     "malScore": 8.15,
-    "malRank": 528,
+    "malRank": 532,
     "malPopularityRank": 52,
-    "malMembers": 1969001,
-    "malScoringUsers": 1020485,
-    "popularity": 1969001,
-    "favourites": 1020485,
-    "trending": 0,
+    "malMembers": 1972916,
+    "malScoringUsers": 1022774,
+    "popularity": 1972916,
+    "favourites": 32766,
+    "trending": 52,
     "genres": [
       "Action",
       "Fantasy",
       "Shounen"
     ],
     "source": "MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/2/88336l.jpg",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/2/88336l.webp",
     "heroPoster": "https://image.tmdb.org/t/p/w500/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
     "coverColor": "#d6c96b",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
@@ -293,66 +293,6 @@
         "voiceActorName": "Daisuke Ono",
         "voiceActorNative": "小野大輔",
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95212-wX1M4LJN96q2.png"
-      },
-      {
-        "characterId": 124442,
-        "characterName": "Nozel Silva",
-        "characterNative": "ノゼル・シルヴァ",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b124442-KpZhHmhjw2EG.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Kousuke Toriumi",
-        "voiceActorNative": "鳥海浩輔",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95097-BhSegy6KBLbE.png"
-      },
-      {
-        "characterId": 124443,
-        "characterName": "Lily Aquaria",
-        "characterNative": "リリー・アクアリア",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b124443-T2JuU6c7Z9Tk.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Miyu Kubota",
-        "voiceActorNative": "久保田未夢",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119204-WOk8bEMVinpP.jpg"
-      },
-      {
-        "characterId": 124444,
-        "characterName": "Grey",
-        "characterNative": "グレイ",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b124444-01PmRKd8Sned.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Masayuki Akasaka",
-        "voiceActorNative": "赤坂柾之",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n124445-hACW3UTz0xTF.jpg"
-      },
-      {
-        "characterId": 124446,
-        "characterName": "Gauche Adlai",
-        "characterNative": "ゴーシュ・アドレイ",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b124446-4YXFoCIllCKh.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Satoshi Hino",
-        "voiceActorNative": "日野聡",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95245-prBoWpg0HaGX.jpg"
-      },
-      {
-        "characterId": 124447,
-        "characterName": "Charmy Pappitson",
-        "characterNative": "チャーミー・パピットソン",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b124447-2J1PKMgWETNT.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Kiyono Yasuno",
-        "voiceActorNative": "安野希世乃",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n107711-xaS7giEK9UIU.png"
-      },
-      {
-        "characterId": 124448,
-        "characterName": "Gordon Agrippa",
-        "characterNative": "ゴードン・アグリッパ",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b124448-YHRpWxJUhNnw.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Kenichirou Matsuda",
-        "voiceActorNative": "松田健一郎",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n105273-asextl049B2s.png"
       }
     ],
     "relations": [
@@ -3053,24 +2993,6 @@
       "chapters": 392,
       "malId": 86337
     },
-    "ageRating": null,
-    "externalLinks": [
-      {
-        "site": "Official Site",
-        "url": "http://bclover.jp/",
-        "category": "official"
-      },
-      {
-        "site": "X (Twitter)",
-        "url": "https://twitter.com/bclover_PR",
-        "category": "social"
-      },
-      {
-        "site": "MyAnimeList",
-        "url": "https://myanimelist.net/anime/34572",
-        "category": "info"
-      }
-    ],
     "awards": [
       {
         "ceremony": "Crunchyroll Anime Awards",
@@ -3091,18 +3013,24 @@
         "source": "wikipedia"
       }
     ],
-    "editorialSynopsis": {
-      "summary": "Black Clover is a Fall 2017 television anime series that weaves together high-stakes kinetic battles and mythic world mechanics. Centered around Noelle Silva, Yuno, and Asta, the narrative explores key motifs such as magic, shounen, and found family, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by Studio Pierrot with direction by Tomoyuki Kunii, the production spans a 170-episode structure spanning 170 episodes at roughly 24 minutes each. It holds strong audience approval with an 82% average rating across 1,969,001 tracked viewers and 1,020,485 community favorites.",
-      "watchOrderGuide": "Watch Order Note: Black Clover serves as the primary starting point for this storyline, leading directly into \"Black Clover Season 2\" next.",
-      "highlights": [
-        "Primary Profile: Action · Fantasy · Shounen",
-        "Animation Studio: Studio Pierrot",
-        "Key Focus Cast: Noelle Silva, Yuno, Asta",
-        "Series Continuity: Entry point (1 sequel link)"
-      ],
-      "generatedBy": "EnterXEra Editorial Engine"
-    }
+    "ageRating": null,
+    "externalLinks": [
+      {
+        "site": "Official Site",
+        "url": "http://bclover.jp/",
+        "category": "official"
+      },
+      {
+        "site": "X (Twitter)",
+        "url": "https://twitter.com/bclover_PR",
+        "category": "social"
+      },
+      {
+        "site": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/34572",
+        "category": "info"
+      }
+    ]
   },
   "watchOrder": {
     "animeId": 34572,
@@ -3519,5 +3447,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "3a65ca42831aa76a"
+  "contentHash": "3f051e3e9c6f5aa7"
 }
