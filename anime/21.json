@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": true,
   "createdAt": "2026-11-28T15:28:16.397Z",
-  "updatedAt": "2026-12-24T06:48:33.147Z",
+  "updatedAt": "2026-12-24T07:39:47.070Z",
   "completeness": {
     "episodeCount": 1181,
     "episodeStillsCount": 1180,
@@ -39,10 +39,10 @@
     "malScore": 8.72,
     "malRank": 61,
     "malPopularityRank": 17,
-    "malMembers": 2756909,
-    "malScoringUsers": 1574363,
-    "popularity": 2756909,
-    "favourites": 1574363,
+    "malMembers": 2756916,
+    "malScoringUsers": 1574368,
+    "popularity": 2756916,
+    "favourites": 1574368,
     "trending": 0,
     "genres": [
       "Action",
@@ -62,7 +62,7 @@
     "nextAiringEpisode": {
       "airingAt": 1798985760,
       "episode": 1181,
-      "timeUntilAiring": 890853
+      "timeUntilAiring": 887784
     },
     "siteUrl": "https://myanimelist.net/anime/21",
     "tags": [
@@ -371,7 +371,7 @@
         "title": "One Piece: Clockwork Island Adventure",
         "format": "MOVIE",
         "episodes": 1,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1939/97699l.webp"
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1939/97699l.jpg"
       },
       {
         "id": 461,
@@ -395,7 +395,7 @@
         "title": "One Piece: The Curse of the Sacred Sword",
         "format": "MOVIE",
         "episodes": 1,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/2/25413l.jpg"
+        "coverImage": "https://cdn.myanimelist.net/images/anime/2/25413l.webp"
       },
       {
         "id": 464,
@@ -403,7 +403,7 @@
         "title": "One Piece: Baron Omatsuri and the Secret Island",
         "format": "MOVIE",
         "episodes": 1,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1328/147315l.webp"
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1328/147315l.jpg"
       },
       {
         "id": 465,
@@ -427,7 +427,7 @@
         "title": "Dragon Ball Z",
         "format": "TV",
         "episodes": 291,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1277/142022l.jpg"
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1277/142022l.webp"
       },
       {
         "id": 1094,
@@ -443,7 +443,7 @@
         "title": "One Piece: Open Upon the Great Sea! A Father's Huge, HUGE Dream!",
         "format": "SPECIAL",
         "episodes": 1,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/6/20850l.webp"
+        "coverImage": "https://cdn.myanimelist.net/images/anime/6/20850l.jpg"
       },
       {
         "id": 1238,
@@ -14807,7 +14807,7 @@
           "Shounen"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/5/18179l.webp",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/5/18179l.jpg",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -14942,7 +14942,7 @@
           "Shounen"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/10/73274l.jpg",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/10/73274l.webp",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -15032,7 +15032,7 @@
           "Shounen"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1277/142022l.jpg",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1277/142022l.webp",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -15119,7 +15119,7 @@
           "Shounen"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1757/100671l.jpg",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1757/100671l.webp",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -15241,7 +15241,7 @@
         "malScoringUsers": null,
         "popularity": 753407,
         "favourites": 72110,
-        "trending": 21,
+        "trending": 27,
         "genres": [
           "Action",
           "Adventure",
@@ -15284,7 +15284,7 @@
         "malScoringUsers": null,
         "popularity": 219467,
         "favourites": 12618,
-        "trending": 4,
+        "trending": 5,
         "genres": [
           "Action",
           "Adventure",
@@ -15515,7 +15515,7 @@
     ],
     "editorialSynopsis": {
       "summary": "One Piece is a Fall 1999 television anime series that weaves together high-stakes kinetic battles and a journey across uncharted territory. Centered around Luffy Monkey, Robin Nico, and Zoro Roronoa, the narrative explores key motifs such as pirates, travel, and ensemble cast, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by Toei Animation with direction by Kounosuke Uda, series composition from Tomohiro Nakayama, and an original score composed by Kouhei Tanaka, the production spans an ongoing serialized format averaging 24 minutes per installment. It holds widespread critical acclaim with an 87% average rating across 2,756,909 tracked viewers and 1,574,363 community favorites.",
+      "productionBrief": "Animated by Toei Animation with direction by Kounosuke Uda, series composition from Tomohiro Nakayama, and an original score composed by Kouhei Tanaka, the production spans an ongoing serialized format averaging 24 minutes per installment. It holds widespread critical acclaim with an 87% average rating across 2,756,916 tracked viewers and 1,574,368 community favorites.",
       "watchOrderGuide": "Watch Order Note: Enjoy One Piece as the main entry first, with \"One Piece: The Movie\" available afterward as optional companion material.",
       "highlights": [
         "Primary Profile: Action · Adventure · Fantasy",
@@ -19847,5 +19847,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "664b827d7989db46"
+  "contentHash": "c59784fcdeaa2f98"
 }
