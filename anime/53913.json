@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "malId": 53913,
   "anilistId": 159042,
-  "status": "RELEASING",
+  "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-12-12T11:44:41.907Z",
-  "updatedAt": "2026-12-12T11:44:41.907Z",
+  "updatedAt": "2026-12-24T13:11:05.414Z",
   "completeness": {
     "episodeCount": 12,
-    "episodeStillsCount": 11,
-    "episodeOverviewsCount": 11,
+    "episodeStillsCount": 12,
+    "episodeOverviewsCount": 12,
     "providersCount": 5,
     "hasTitleLogo": true,
     "hasBackdrop": true,
@@ -28,22 +28,22 @@
     "nativeTitle": "転生したら剣でした II",
     "titleLogo": "https://image.tmdb.org/t/p/w500/n7zVxzyhaB2vLdyF5XwwynrgcXO.png",
     "format": "TV",
-    "status": "RELEASING",
+    "status": "FINISHED",
     "description": "Second season of Tensei shitara Ken deshita.",
     "season": "FALL",
     "seasonYear": 2026,
     "episodes": 12,
     "duration": 24,
     "averageScore": 75,
-    "meanScore": 75,
-    "malScore": 7.48,
-    "malRank": 2337,
-    "malPopularityRank": 2134,
-    "malMembers": 123255,
-    "malScoringUsers": 8129,
-    "popularity": 123255,
-    "favourites": 8129,
-    "trending": 0,
+    "meanScore": 76,
+    "malScore": 7.51,
+    "malRank": 2205,
+    "malPopularityRank": 2067,
+    "malMembers": 128473,
+    "malScoringUsers": 19759,
+    "popularity": 128473,
+    "favourites": 1186,
+    "trending": 52,
     "genres": [
       "Action",
       "Adventure",
@@ -52,19 +52,15 @@
       "Reincarnation"
     ],
     "source": "LIGHT_NOVEL",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1725/160874l.jpg",
-    "heroPoster": "https://image.tmdb.org/t/p/w500/hzcmCi1hmLva2qgufNgYveblqcl.jpg",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1255/162295l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/hlRynaZrykkYA5fdYgZt0aGBnwB.jpg",
     "coverColor": "#f19328",
-    "bannerImage": "https://image.tmdb.org/t/p/w1280/fo5qwDAVqY7j2jmL350WKjk6kmi.jpg",
-    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/fo5qwDAVqY7j2jmL350WKjk6kmi.jpg 780w, https://image.tmdb.org/t/p/w1280/fo5qwDAVqY7j2jmL350WKjk6kmi.jpg 1280w",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg 780w, https://image.tmdb.org/t/p/w1280/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg 1280w",
     "studios": [
       "C2C"
     ],
-    "nextAiringEpisode": {
-      "airingAt": 1797435000,
-      "episode": 12,
-      "timeUntilAiring": 359124
-    },
+    "nextAiringEpisode": null,
     "siteUrl": "https://myanimelist.net/anime/53913",
     "tags": [
       {
@@ -380,19 +376,19 @@
         "overview": "They've finally breached the palace. Now, the final battles await.",
         "runtime": 24,
         "airingAt": 1797465600,
-        "isUpcoming": true,
+        "isUpcoming": false,
         "inSiteEmbedUrl": "https://www.youtube.com/embed/_xK7PSJN7_U?autoplay=1&rel=0",
         "inSiteProvider": "Ani-One Asia"
       },
       {
         "title": "Episode 12 - The Last Supper of Curry",
-        "thumbnail": null,
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wuTdeMsHQFujRqvTw44V9xXJz3o.jpg",
         "url": "https://www.youtube.com/watch?v=oZNkV0DHRbw&list=PLcSpWjb7H0lk",
         "site": "Ani-One Asia",
-        "overview": null,
+        "overview": "The battle for Speedrun comes to a close. But, as always, when one adventure ends, another begins...",
         "runtime": 24,
         "airingAt": 1798070400,
-        "isUpcoming": true,
+        "isUpcoming": false,
         "inSiteEmbedUrl": "https://www.youtube.com/embed/oZNkV0DHRbw?autoplay=1&rel=0",
         "inSiteProvider": "Ani-One Asia"
       }
@@ -1152,6 +1148,7 @@
       "chapters": null,
       "malId": 99891
     },
+    "awards": [],
     "ageRating": null,
     "externalLinks": [
       {
@@ -1169,20 +1166,7 @@
         "url": "https://myanimelist.net/anime/53913",
         "category": "info"
       }
-    ],
-    "awards": [],
-    "editorialSynopsis": {
-      "summary": "Reincarnated as a Sword Season 2 is a Fall 2026 television anime series that weaves together high-stakes kinetic battles and a journey across uncharted territory. Centered around Fran and Shishou, the narrative explores key motifs such as female protagonist, magic, and nekomimi, adapting an acclaimed light novel series for the screen.",
-      "productionBrief": "Animated by C2C with direction by Shinji Ishihira and series composition from Takahiro Nagano, the production spans a single-cour structure spanning 12 episodes at roughly 24 minutes each. It holds strong audience approval with a 75% average rating across 123,255 tracked viewers and 8,129 community favorites.",
-      "watchOrderGuide": "Watch Order Note: Catch up with \"Reincarnated as a Sword\" prior to starting Reincarnated as a Sword Season 2 so returning character arcs and world events carry full weight.",
-      "highlights": [
-        "Primary Profile: Action · Adventure · Fantasy",
-        "Animation Studio: C2C",
-        "Key Focus Cast: Fran, Shishou",
-        "Series Continuity: Direct sequel / continuation of Reincarnated as a Sword"
-      ],
-      "generatedBy": "EnterXEra Editorial Engine"
-    }
+    ]
   },
   "watchOrder": {
     "animeId": 53913,
@@ -1303,5 +1287,5 @@
     "companions": []
   },
   "seasonEpisodes": {},
-  "contentHash": "19dbb223b2f012a8"
+  "contentHash": "408ace3d0f01e9e7"
 }
