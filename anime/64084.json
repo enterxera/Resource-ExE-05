@@ -1,0 +1,614 @@
+{
+  "schemaVersion": 1,
+  "malId": 64084,
+  "anilistId": 211778,
+  "status": "FINISHED",
+  "isComplete": false,
+  "createdAt": "2026-12-24T13:09:55.725Z",
+  "updatedAt": "2026-12-24T13:09:55.725Z",
+  "completeness": {
+    "episodeCount": 12,
+    "episodeStillsCount": 12,
+    "episodeOverviewsCount": 12,
+    "providersCount": 3,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 64084,
+    "idMal": 64084,
+    "anilistId": 211778,
+    "title": "The World's Strongest Witch",
+    "romajiTitle": "Sekai Saikyou no Majo, Hajimemashita",
+    "nativeTitle": "世界最強の魔女、始めました",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/dJV02YybQWx1RhhEwZdTLOPy1FB.png",
+    "format": "TV",
+    "status": "FINISHED",
+    "description": "When Lorna manifests a completely useless ability, she's labeled an embarrassment to her family and kicked out of the house. With no money or food, she's about to hit rock bottom. But then, she figures out how to use her supposedly worthless SSS-Rank skill, \"Internet.\" This cheat-level talent gives her the know-how to gather an unlimited amount of valuable items and easily acquire rare equipment. Armed with godlike knowledge, Lorna's free to do anything she wants! If only she could figure out what \"lmfao\" means...\n\n(Source: Yen Press)",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 12,
+    "duration": 24,
+    "averageScore": 72,
+    "meanScore": 72,
+    "malScore": 7.19,
+    "malRank": 3914,
+    "malPopularityRank": 4239,
+    "malMembers": 40020,
+    "malScoringUsers": 10383,
+    "popularity": 40020,
+    "favourites": 374,
+    "trending": 107,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "source": "LIGHT_NOVEL",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1341/159753l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/kiEzCgnCMTiYP5nhgcv2njstWTf.jpg",
+    "coverColor": "#5dbbf1",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/bM9pGax5PQCvipy7zifscXsVJ8Z.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/bM9pGax5PQCvipy7zifscXsVJ8Z.jpg 780w, https://image.tmdb.org/t/p/w1280/bM9pGax5PQCvipy7zifscXsVJ8Z.jpg 1280w",
+    "studios": [
+      "Bridge",
+      "Aisle"
+    ],
+    "nextAiringEpisode": null,
+    "siteUrl": "https://myanimelist.net/anime/64084",
+    "tags": [
+      {
+        "name": "Travel",
+        "rank": 85
+      },
+      {
+        "name": "Meta",
+        "rank": 85
+      },
+      {
+        "name": "Primarily Female Cast",
+        "rank": 85
+      },
+      {
+        "name": "Magic",
+        "rank": 84
+      },
+      {
+        "name": "Cute Girls Doing Cute Things",
+        "rank": 82
+      },
+      {
+        "name": "Parody",
+        "rank": 82
+      },
+      {
+        "name": "Virtual World",
+        "rank": 79
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 79
+      }
+    ],
+    "trailer": {
+      "id": "snJZD9vxfHY",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/snJZD9vxfHY/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 161493,
+        "role": "Original Story",
+        "name": "Mochimaru Sakaki",
+        "nativeName": "坂木持丸"
+      },
+      {
+        "id": 154535,
+        "role": "Original Character Design",
+        "name": "riritto",
+        "nativeName": "riritto"
+      },
+      {
+        "id": 184797,
+        "role": "Original Illustration",
+        "name": "Tamaki Toga",
+        "nativeName": "戸賀環"
+      },
+      {
+        "id": 118431,
+        "role": "Director",
+        "name": "Jouji Furuta",
+        "nativeName": "古田丈司"
+      },
+      {
+        "id": 119191,
+        "role": "Series Composition",
+        "name": "Shouji Yonemura",
+        "nativeName": "米村正二"
+      },
+      {
+        "id": 149009,
+        "role": "Character Design",
+        "name": "Yuuki Morimoto",
+        "nativeName": "森本由布希"
+      },
+      {
+        "id": 147298,
+        "role": "Art Director",
+        "name": "Asuka Komiyama",
+        "nativeName": "込山明日香"
+      },
+      {
+        "id": 232509,
+        "role": "Color Design",
+        "name": "Megumi Aoi",
+        "nativeName": "青芽来美"
+      },
+      {
+        "id": 184221,
+        "role": "Director of Photography",
+        "name": "Toshiyuki Sadamatsu",
+        "nativeName": "貞松寿幸"
+      },
+      {
+        "id": 118433,
+        "role": "Editing",
+        "name": "Kumiko Sakamoto",
+        "nativeName": "坂本久美子"
+      },
+      {
+        "id": 103185,
+        "role": "Sound Director",
+        "name": "Takeshi Takadera",
+        "nativeName": "高寺たけし"
+      },
+      {
+        "id": 168518,
+        "role": "Music",
+        "name": "Alisa Okehazama",
+        "nativeName": "桶狭間ありさ"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 330951,
+        "characterName": "Rona Hermit",
+        "characterNative": "ローナ・ハーミット",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b330951-EUwG9NpLJceL.png",
+        "role": "MAIN",
+        "voiceActorName": "Azusa Tachibana",
+        "voiceActorNative": "橘杏咲",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n337852-tQCDWWlBYpg5.png"
+      },
+      {
+        "characterId": 330949,
+        "characterName": "Reinhardt Highwind",
+        "characterNative": "ラインハルテ・ハイウィンド",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b330949-BvZXaW7Qtoos.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yuuto Uemura",
+        "voiceActorNative": "上村祐翔",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n118498-6YvZZS0HM2qD.jpg"
+      },
+      {
+        "characterId": 330950,
+        "characterName": "Elmina Manaflame",
+        "characterNative": "エリミナ・マナフレイム",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b330950-Dv2dAStla64w.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Fairouz Ai",
+        "voiceActorNative": "ファイルーズあい",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n133625-YpEgKD7flV2S.jpg"
+      },
+      {
+        "characterId": 402527,
+        "characterName": "Elna",
+        "characterNative": "エルナ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b402527-AisewAcAaRmf.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Honoka Inoue",
+        "voiceActorNative": "井上ほの花",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n129363-xjhWsP7JCp3F.jpg"
+      },
+      {
+        "characterId": 404757,
+        "characterName": "Ruru Rie",
+        "characterNative": "ルル・ル・リエー",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b404757-pw58xwE2olfZ.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Maria Naganawa",
+        "voiceActorNative": "長縄まりあ",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n118923-bYbaw5gwD25l.png"
+      },
+      {
+        "characterId": 404758,
+        "characterName": "Aries Bluemoon",
+        "characterNative": "アリエス・ティア・ブルームーン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b404758-GHZPfbhcSLyA.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kana Hanazawa",
+        "voiceActorNative": "花澤香菜",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95185-x8ZYvtN7SegC.png"
+      },
+      {
+        "characterId": 409901,
+        "characterName": "Yggdrasil",
+        "characterNative": "ユグドラシル",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b409901-ObbIPW2WR73H.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Nana Mizuki",
+        "voiceActorNative": "水樹奈々",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95081-qto4UanYkpQT.png"
+      },
+      {
+        "characterId": 411630,
+        "characterName": "Zariche",
+        "characterNative": "ザリチェ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b411630-PFDbYZB8vndO.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Azusa Tadokoro",
+        "voiceActorNative": "田所あずさ",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n112297-seUP8O4obuYO.png"
+      },
+      {
+        "characterId": 411631,
+        "characterName": "Elhaur",
+        "characterNative": "エルハゥル",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b411631-xHlA94et8l2S.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yukana",
+        "voiceActorNative": "ゆかな",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95140-sFp0uedEmZ9f.png"
+      },
+      {
+        "characterId": 413819,
+        "characterName": "Marlireen",
+        "characterNative": "マリリーン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b413819-9R0V4aQ1ZQ4p.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Minami Takahashi",
+        "voiceActorNative": "髙橋ミナミ",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n117003-UucaZmQjVSV7.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - I Tried Using the Internet!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qTblrDpbYGvX4UdCL4mqtAnb3ir.jpg",
+        "url": "https://www.youtube.com/watch?v=BGVcHj5xoDs&list=PLLJ_VmZxSJuY",
+        "site": "Muse Asia",
+        "overview": "Lorna goes on an adventure with her skill, the Internet, which grants her access to near infinite knowledge.",
+        "runtime": 24,
+        "airingAt": 1791331200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/BGVcHj5xoDs?autoplay=1&rel=0",
+        "inSiteProvider": "Muse Asia"
+      },
+      {
+        "title": "Episode 2 - I Tried Becoming an Adventurer!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/86d4P88zjGku5LNGWvFOLJEHLPg.jpg",
+        "url": "https://www.youtube.com/watch?v=aTCTxpbQ8Ms&list=PLLJ_VmZxSJuY",
+        "site": "Muse Asia",
+        "overview": "Lorna arrives in Aiphoné and goes to register with the adventurer's guild.",
+        "runtime": 24,
+        "airingAt": 1791936000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/aTCTxpbQ8Ms?autoplay=1&rel=0",
+        "inSiteProvider": "Muse Asia"
+      },
+      {
+        "title": "Episode 3 - I Tried Looking At Message Boards!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vPmL2aNh7ryiHKM6Gy4z3wKTBPO.jpg",
+        "url": "https://www.youtube.com/watch?v=Wtz5TbyG84o&list=PLLJ_VmZxSJuY",
+        "site": "Muse Asia",
+        "overview": "Lorna must overcome a dungeon considered impossible to complete if she wants to pass the exam.",
+        "runtime": 24,
+        "airingAt": 1792540800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/Wtz5TbyG84o?autoplay=1&rel=0",
+        "inSiteProvider": "Muse Asia"
+      },
+      {
+        "title": "Episode 4 - I Tried Stopping Someone's Ambition!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uUF9YiiPfTmvL8orZwiqch1MTVS.jpg",
+        "url": "https://www.youtube.com/watch?v=a_kHxRPHY7Y&list=PLLJ_VmZxSJuY",
+        "site": "Muse Asia",
+        "overview": "Lorna unexpectedly saves an elf and is taken to the hidden elven village plagued by a strange disease.",
+        "runtime": 24,
+        "airingAt": 1793145600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/a_kHxRPHY7Y?autoplay=1&rel=0",
+        "inSiteProvider": "Muse Asia"
+      },
+      {
+        "title": "Episode 5 - I Tried Quitting Being a Savior!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mPOq5fCgC5x7vfzTXnPceo0vQhF.jpg",
+        "url": "https://www.youtube.com/watch?v=OGE88UI9jUA&list=PLLJ_VmZxSJuY",
+        "site": "Muse Asia",
+        "overview": "While the elves celebrate the end of the plague, Lorna feels guilty about being revered as their Savior.",
+        "runtime": 24,
+        "airingAt": 1793750400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/OGE88UI9jUA?autoplay=1&rel=0",
+        "inSiteProvider": "Muse Asia"
+      },
+      {
+        "title": "Episode 6 - I Tried Becoming a God!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9s8k0JpUfBuvL0vJepE5O1RdFw0.jpg",
+        "url": "https://www.youtube.com/watch?v=diNxwXbHXuk&list=PLLJ_VmZxSJuY",
+        "site": "Muse Asia",
+        "overview": "Lorna visits the port town of Aquas and discovers why the townsfolk are terrified of Wednesdays.",
+        "runtime": 24,
+        "airingAt": 1794355200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/diNxwXbHXuk?autoplay=1&rel=0",
+        "inSiteProvider": "Muse Asia"
+      },
+      {
+        "title": "Episode 7 - I Tried Making a Secret Weapon!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4lEJsb5xxgWSFESv6LrfaQGtxgf.jpg",
+        "url": "https://www.youtube.com/watch?v=nRX2DXXNL-E&list=PLLJ_VmZxSJuY",
+        "site": "Muse Asia",
+        "overview": "Lorna helps Aries complete the weekly Wednesday mission.",
+        "runtime": 24,
+        "airingAt": 1794960000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/nRX2DXXNL-E?autoplay=1&rel=0",
+        "inSiteProvider": "Muse Asia"
+      },
+      {
+        "title": "Episode 8 - I Tried Teleporting!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/91q9Eh0EieL09LfPNw5NqAnbvgC.jpg",
+        "url": "https://www.youtube.com/watch?v=OMEE4O4yLd0&list=PLLJ_VmZxSJuY",
+        "site": "Muse Asia",
+        "overview": "Lorna uses her new Fast Travel skill to return to Aiphoné, which is under attack from a powerful demon.",
+        "runtime": 24,
+        "airingAt": 1795564800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/OMEE4O4yLd0?autoplay=1&rel=0",
+        "inSiteProvider": "Muse Asia"
+      },
+      {
+        "title": "Episode 9 - I Tried Entering the Underwater Kingdom!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/muId2PBnGtxTqqvquawwwr9XVCG.jpg",
+        "url": "https://www.youtube.com/watch?v=xK6NrtRKj-I&list=PLLJ_VmZxSJuY",
+        "site": "Muse Asia",
+        "overview": "Lorna tries to bring the Lulus home before an international conflict escalates.",
+        "runtime": 24,
+        "airingAt": 1796169600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/xK6NrtRKj-I?autoplay=1&rel=0",
+        "inSiteProvider": "Muse Asia"
+      },
+      {
+        "title": "Episode 10 - I Tried Fighting a Sealed Monster!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/55zOPROFUWijUE80ScPv8HY1tX5.jpg",
+        "url": "https://www.youtube.com/watch?v=XDkjqn4klFQ&list=PLLJ_VmZxSJuY",
+        "site": "Muse Asia",
+        "overview": "The underwater kingdom of Atlan is in danger, and only Lorna can save it.",
+        "runtime": 24,
+        "airingAt": 1796774400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/XDkjqn4klFQ?autoplay=1&rel=0",
+        "inSiteProvider": "Muse Asia"
+      },
+      {
+        "title": "Episode 11 - I Tried Sightseeing Around the Royal Capital!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3o3Ua3DTvrByWbRjBRQGBGdmoFe.jpg",
+        "url": "https://www.youtube.com/watch?v=RykEEY0oFU4&list=PLLJ_VmZxSJuY",
+        "site": "Muse Asia",
+        "overview": "Lorna travels to the royal capital of Webenheim and meets a traveling merchant on the way.",
+        "runtime": 24,
+        "airingAt": 1797379200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/RykEEY0oFU4?autoplay=1&rel=0",
+        "inSiteProvider": "Muse Asia"
+      },
+      {
+        "title": "Episode 12 - I Tried Wrapping Things Up Like a Final Episode!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uNHdN8ABGAjjg5xYCgX0d4uS4ax.jpg",
+        "url": "https://www.youtube.com/watch?v=cARAFfe8Hr0&list=PLLJ_VmZxSJuY",
+        "site": "Muse Asia",
+        "overview": "Lorna enters a stall contest to make back the money she blew at the casino.",
+        "runtime": 24,
+        "airingAt": 1797984000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": "https://www.youtube.com/embed/cARAFfe8Hr0?autoplay=1&rel=0",
+        "inSiteProvider": "Muse Asia"
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "170585-YouTube",
+        "site": "YouTube",
+        "displayName": "Muse Asia · YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLLJ_VmZxSJuY",
+        "accessTier": "free",
+        "tierLabel": "Free · Official YouTube",
+        "color": "#FF0000",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/13-ZwR1Xwgtyrwa.png",
+        "language": null,
+        "youtubePlaylistId": "PLLJ_VmZxSJuY",
+        "youtubeChannelName": "Muse Asia",
+        "youtubePlaylistTitle": "[2026 Oct] The World's Strongest Witch [English Sub]",
+        "embedUrl": "https://www.youtube.com/embed/BGVcHj5xoDs?list=PLLJ_VmZxSJuY&autoplay=1&rel=0",
+        "isTrailerOnly": false,
+        "playlistVideos": [
+          {
+            "videoId": "BGVcHj5xoDs",
+            "title": "The World's Strongest Witch - Episode 01 [English Sub]",
+            "thumbnail": "https://i3.ytimg.com/vi/BGVcHj5xoDs/hqdefault.jpg",
+            "episodeStart": 1,
+            "episodeEnd": 1,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/BGVcHj5xoDs?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=BGVcHj5xoDs&list=PLLJ_VmZxSJuY"
+          },
+          {
+            "videoId": "aTCTxpbQ8Ms",
+            "title": "The World's Strongest Witch - Episode 02 [English Sub]",
+            "thumbnail": "https://i2.ytimg.com/vi/aTCTxpbQ8Ms/hqdefault.jpg",
+            "episodeStart": 2,
+            "episodeEnd": 2,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/aTCTxpbQ8Ms?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=aTCTxpbQ8Ms&list=PLLJ_VmZxSJuY"
+          },
+          {
+            "videoId": "Wtz5TbyG84o",
+            "title": "The World's Strongest Witch - Episode 03 [English Sub]",
+            "thumbnail": "https://i4.ytimg.com/vi/Wtz5TbyG84o/hqdefault.jpg",
+            "episodeStart": 3,
+            "episodeEnd": 3,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/Wtz5TbyG84o?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=Wtz5TbyG84o&list=PLLJ_VmZxSJuY"
+          },
+          {
+            "videoId": "a_kHxRPHY7Y",
+            "title": "The World's Strongest Witch - Episode 04 [English Sub]",
+            "thumbnail": "https://i2.ytimg.com/vi/a_kHxRPHY7Y/hqdefault.jpg",
+            "episodeStart": 4,
+            "episodeEnd": 4,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/a_kHxRPHY7Y?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=a_kHxRPHY7Y&list=PLLJ_VmZxSJuY"
+          },
+          {
+            "videoId": "OGE88UI9jUA",
+            "title": "The World's Strongest Witch - Episode 05 [English Sub]",
+            "thumbnail": "https://i4.ytimg.com/vi/OGE88UI9jUA/hqdefault.jpg",
+            "episodeStart": 5,
+            "episodeEnd": 5,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/OGE88UI9jUA?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=OGE88UI9jUA&list=PLLJ_VmZxSJuY"
+          },
+          {
+            "videoId": "diNxwXbHXuk",
+            "title": "The World's Strongest Witch - Episode 06 [English Sub]",
+            "thumbnail": "https://i1.ytimg.com/vi/diNxwXbHXuk/hqdefault.jpg",
+            "episodeStart": 6,
+            "episodeEnd": 6,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/diNxwXbHXuk?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=diNxwXbHXuk&list=PLLJ_VmZxSJuY"
+          },
+          {
+            "videoId": "nRX2DXXNL-E",
+            "title": "The World's Strongest Witch - Episode 07 [English Sub]",
+            "thumbnail": "https://i3.ytimg.com/vi/nRX2DXXNL-E/hqdefault.jpg",
+            "episodeStart": 7,
+            "episodeEnd": 7,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/nRX2DXXNL-E?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=nRX2DXXNL-E&list=PLLJ_VmZxSJuY"
+          },
+          {
+            "videoId": "OMEE4O4yLd0",
+            "title": "The World's Strongest Witch - Episode 08 [English Sub]",
+            "thumbnail": "https://i4.ytimg.com/vi/OMEE4O4yLd0/hqdefault.jpg",
+            "episodeStart": 8,
+            "episodeEnd": 8,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/OMEE4O4yLd0?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=OMEE4O4yLd0&list=PLLJ_VmZxSJuY"
+          },
+          {
+            "videoId": "xK6NrtRKj-I",
+            "title": "The World's Strongest Witch - Episode 09 [English Sub]",
+            "thumbnail": "https://i1.ytimg.com/vi/xK6NrtRKj-I/hqdefault.jpg",
+            "episodeStart": 9,
+            "episodeEnd": 9,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/xK6NrtRKj-I?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=xK6NrtRKj-I&list=PLLJ_VmZxSJuY"
+          },
+          {
+            "videoId": "XDkjqn4klFQ",
+            "title": "The World's Strongest Witch - Episode 10 [English Sub]",
+            "thumbnail": "https://i1.ytimg.com/vi/XDkjqn4klFQ/hqdefault.jpg",
+            "episodeStart": 10,
+            "episodeEnd": 10,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/XDkjqn4klFQ?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=XDkjqn4klFQ&list=PLLJ_VmZxSJuY"
+          },
+          {
+            "videoId": "RykEEY0oFU4",
+            "title": "The World's Strongest Witch - Episode 11 [English Sub]",
+            "thumbnail": "https://i3.ytimg.com/vi/RykEEY0oFU4/hqdefault.jpg",
+            "episodeStart": 11,
+            "episodeEnd": 11,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/RykEEY0oFU4?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=RykEEY0oFU4&list=PLLJ_VmZxSJuY"
+          },
+          {
+            "videoId": "cARAFfe8Hr0",
+            "title": "The World's Strongest Witch - Episode 12 [English Sub]",
+            "thumbnail": "https://i4.ytimg.com/vi/cARAFfe8Hr0/hqdefault.jpg",
+            "episodeStart": 12,
+            "episodeEnd": 12,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/cARAFfe8Hr0?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=cARAFfe8Hr0&list=PLLJ_VmZxSJuY"
+          }
+        ]
+      },
+      {
+        "id": "168638-Crunchyroll",
+        "site": "Crunchyroll",
+        "displayName": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00384009/the-worlds-strongest-witch",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#F88B24",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      },
+      {
+        "id": "170584-Bilibili TV",
+        "site": "Bilibili TV",
+        "displayName": "Bilibili",
+        "url": "https://www.bilibili.tv/en/media/2432827",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#00A1D6",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/119-NCwGvCjFADGQ.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "LIGHT_NOVEL",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "4c56b8cbfb3ec4b2"
+}
