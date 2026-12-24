@@ -1,0 +1,479 @@
+{
+  "schemaVersion": 1,
+  "malId": 64340,
+  "anilistId": 212888,
+  "status": "FINISHED",
+  "isComplete": false,
+  "createdAt": "2026-12-24T13:10:11.172Z",
+  "updatedAt": "2026-12-24T13:10:11.172Z",
+  "completeness": {
+    "episodeCount": 12,
+    "episodeStillsCount": 12,
+    "episodeOverviewsCount": 12,
+    "providersCount": 1,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 64340,
+    "idMal": 64340,
+    "anilistId": 212888,
+    "title": "Overgeared",
+    "romajiTitle": "Tempal: Item no Chikara",
+    "nativeTitle": "テムパル ～アイテムの力～",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/ki2DwqPbI2LcWeOQrq7dtaDIHFB.png",
+    "format": "TV",
+    "status": "FINISHED",
+    "description": "Shin Youngwoo (a.k.a. Grid), an unlucky man in life and a low-level player in the popular VR game \"Satisfy,\" finds a powerful item that earns him a rare legendary class title: \"Pagma's Successor.\" He's now a skilled blacksmith who can forge unique weapons and equip the game's most powerful gear. Grid resolves to use his new abilities to achieve fame and fortune, but as his very existence begins to stir up trouble in Satisfy, he realizes that life as a legend may be more than he bargained for...\n\n(Source: Tapas Media)",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 12,
+    "duration": 24,
+    "averageScore": 78,
+    "meanScore": 80,
+    "malScore": 7.83,
+    "malRank": 1128,
+    "malPopularityRank": 2077,
+    "malMembers": 127907,
+    "malScoringUsers": 53885,
+    "popularity": 127907,
+    "favourites": 2587,
+    "trending": 82,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Video Game"
+    ],
+    "source": "WEB_MANGA",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1386/160022l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg",
+    "coverColor": "#f19335",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/745xqHbiUWwO51TM60MXRCR4Onm.jpg 780w, https://image.tmdb.org/t/p/w1280/745xqHbiUWwO51TM60MXRCR4Onm.jpg 1280w",
+    "studios": [
+      "J.C.Staff"
+    ],
+    "nextAiringEpisode": null,
+    "siteUrl": "https://myanimelist.net/anime/64340",
+    "tags": [
+      {
+        "name": "Virtual World",
+        "rank": 95
+      },
+      {
+        "name": "Slapstick",
+        "rank": 93
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 92
+      },
+      {
+        "name": "Video Games",
+        "rank": 89
+      },
+      {
+        "name": "Primarily Adult Cast",
+        "rank": 82
+      },
+      {
+        "name": "Swordplay",
+        "rank": 82
+      },
+      {
+        "name": "Magic",
+        "rank": 80
+      },
+      {
+        "name": "Shounen",
+        "rank": 60
+      }
+    ],
+    "trailer": {
+      "id": "e1Km0FqUZl0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/e1Km0FqUZl0/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 127524,
+        "role": "Original Story",
+        "name": "Sae-Nal Park",
+        "nativeName": "박새날"
+      },
+      {
+        "id": 166489,
+        "role": "Original Story",
+        "name": "Dong-Wook Lee",
+        "nativeName": "이동욱"
+      },
+      {
+        "id": 166488,
+        "role": "Original Character Design",
+        "name": "Team Argo",
+        "nativeName": "Team Argo"
+      },
+      {
+        "id": 145936,
+        "role": "Director",
+        "name": "Ayako Kouno",
+        "nativeName": "河野亜矢子"
+      },
+      {
+        "id": 121054,
+        "role": "Series Composition",
+        "name": "Kenta Ihara",
+        "nativeName": "猪原健太"
+      },
+      {
+        "id": 158006,
+        "role": "Character Design",
+        "name": "Ryousuke Tanigawa",
+        "nativeName": "谷川亮介"
+      },
+      {
+        "id": 101016,
+        "role": "Sound Director",
+        "name": "Yoshikazu Iwanami",
+        "nativeName": "岩浪美和"
+      },
+      {
+        "id": 116505,
+        "role": "Music",
+        "name": "Yoshiaki Fujisawa",
+        "nativeName": "藤澤慶昌"
+      },
+      {
+        "id": 379810,
+        "role": "Theme Song Performance (ED)",
+        "name": "TAO",
+        "nativeName": "導凰"
+      },
+      {
+        "id": 406904,
+        "role": "Theme Song Performance (OP)",
+        "name": "Re:name",
+        "nativeName": null
+      },
+      {
+        "id": 175519,
+        "role": "ADR Director (Brazilian Portuguese)",
+        "name": "Mattheus Caliano",
+        "nativeName": null
+      },
+      {
+        "id": 302402,
+        "role": "Theme Song Lyrics (ED)",
+        "name": "Yuuki Tsujimura",
+        "nativeName": "辻村有記"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 181138,
+        "characterName": "Yeong-U Sin",
+        "characterNative": "신영우",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b181138-x6TUq6eHkRkN.png",
+        "role": "MAIN",
+        "voiceActorName": "Tatsumaru Tachibana",
+        "voiceActorNative": "橘龍丸",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n137436-Nm5rgzlEknqg.png"
+      },
+      {
+        "characterId": 182890,
+        "characterName": "Vantner",
+        "characterNative": "반트너",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b182890-gzil0Bn3C224.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Masaya Fukunishi",
+        "voiceActorNative": "福西勝也",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n175016-ehNBIRIxCScY.png"
+      },
+      {
+        "characterId": 182891,
+        "characterName": "Regas",
+        "characterNative": "레가스",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b182891-hojxvJHxQE1I.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kou Bonkobara",
+        "voiceActorNative": "盆子原康",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n323171-2NRqstp4uXFG.jpg"
+      },
+      {
+        "characterId": 182892,
+        "characterName": "Se-Hui Sin",
+        "characterNative": "신세희",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b182892-ANkNf32AfnBm.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Mira Kawakatsu",
+        "voiceActorNative": "川勝未来",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n278593-0n504xlpzUC7.jpg"
+      },
+      {
+        "characterId": 182894,
+        "characterName": "Toban",
+        "characterNative": "토반",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b182894-mv8WQLiacGNY.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Masaaki Mizunaka",
+        "voiceActorNative": "水中雅章",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n126794-Gal0mO4fK62D.jpg"
+      },
+      {
+        "characterId": 182895,
+        "characterName": "Euphemina",
+        "characterNative": "유페미나",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b182895-ksw8vYpMDV3E.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Saya Fukuzumi",
+        "voiceActorNative": "福積沙耶",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n159548-L5T0LrJGiTTa.png"
+      },
+      {
+        "characterId": 182896,
+        "characterName": "Jishuka",
+        "characterNative": "지슈카",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b182896-YFAm5E5hmQ8h.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Riho Sugiyama",
+        "voiceActorNative": "杉山里穂",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n125475-0CWs2AKNtmfk.png"
+      },
+      {
+        "characterId": 182897,
+        "characterName": "Katz",
+        "characterNative": "카츠",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b182897-sxhjevJVyxjI.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Chiharu Sawashiro",
+        "voiceActorNative": "沢城千春",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n120159-8g6hMPJrVUSb.png"
+      },
+      {
+        "characterId": 182898,
+        "characterName": "Faker",
+        "characterNative": "페이커",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b182898-f3T3yH0PXMZL.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Shunichi Toki",
+        "voiceActorNative": "土岐隼一",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n123971-tp8zQxlKuhfZ.jpg"
+      },
+      {
+        "characterId": 182899,
+        "characterName": "Yu-Ra",
+        "characterNative": "유라",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b182899-xtrJI0Uwm2e0.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Asami Seto",
+        "voiceActorNative": "瀬戸麻沙美",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n106787-ojpoY7XEGYgc.jpg"
+      },
+      {
+        "characterId": 215966,
+        "characterName": "Laella",
+        "characterNative": "라엘라",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b215966-PxF4T857WUEp.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Nao Shiraki",
+        "voiceActorNative": "白城なお",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n145777-RF1V1MJtA7hc.jpg"
+      },
+      {
+        "characterId": 242329,
+        "characterName": "Piaro",
+        "characterNative": "피아로",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b242329-wBMCfRWWaS59.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Ryuu Morimiya",
+        "voiceActorNative": "森宮隆",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n409251-jdZ2XcoCeLFo.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - Legendary Class",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kcuOU2FUmy2e0FDTq9YIuY6a3DW.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384004",
+        "site": "Crunchyroll",
+        "overview": "Grid hopes to strike it rich in the VR game Satisfy. While taking on an S-Ranked quest, he discovers Pagma’s Tome.",
+        "runtime": 24,
+        "airingAt": 1790899200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - First Step Towards Being a Blacksmith",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2aT5Nj4I5HQqh01nShth4tBpVqF.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384004",
+        "site": "Crunchyroll",
+        "overview": "Grid has made a fresh start. With nowhere else to turn, he begins learning the fundamentals of blacksmithing.",
+        "runtime": 24,
+        "airingAt": 1791504000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - Second Class",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jCihvtTSgkSoEOoyPOYp6NOf7tt.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384004",
+        "site": "Crunchyroll",
+        "overview": "The Mero Company sends Huroi, an Orator, to the village. There, he forcibly triggers a hidden quest...!?",
+        "runtime": 24,
+        "airingAt": 1792108800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - Item Crafting Face-Off",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qlCP7ZjYhYa8wPfyeWuUDWRVies.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384004",
+        "site": "Crunchyroll",
+        "overview": "Grid faces Euphemina in a blacksmithing contest. The contest turns into an S-Ranked quest to rescue Huroi.",
+        "runtime": 24,
+        "airingAt": 1792713600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 5 - Family's Trust",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uTQq95tDMWkMnKL65c3U1Lk5lgu.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384004",
+        "site": "Crunchyroll",
+        "overview": "Grid continues his blacksmithing. He puts up an epic armor for auction, and gets a request for more.",
+        "runtime": 24,
+        "airingAt": 1793318400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 6 - First Boss Raid",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vnY6aKuYvkPcsUY3dKjvrlvbUnj.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384004",
+        "site": "Crunchyroll",
+        "overview": "Grid goes with Khan to visit his son's grave. He gets a new job quest: to learn \"Pagma's Sword Dance.\"",
+        "runtime": 24,
+        "airingAt": 1793923200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 7 - Pagma's Sword Dance",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1POG3QRJiGJ6E7CEjTys064HghC.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384004",
+        "site": "Crunchyroll",
+        "overview": "Grid heads to Kesan Canyon for his job quest. On the way, he meets his old bullies from the real world.",
+        "runtime": 24,
+        "airingAt": 1794528000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 8 - Yatan's High Priest",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/62mF05BRnYebwnvHKZunZuirqvz.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384004",
+        "site": "Crunchyroll",
+        "overview": "Grid is asked to make the Divine Shield. He completes it, but the Yatan Church steals it.",
+        "runtime": 24,
+        "airingAt": 1795132800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 9 - Comrades in the Guild",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mOYBiT2p3yNA0r7NHZco6xjh8sN.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384004",
+        "site": "Crunchyroll",
+        "overview": "Grid fights in a raid against Malaxus. Malaxus is almost defeated when he turns the tide with powerful magic…",
+        "runtime": 24,
+        "airingAt": 1795737600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 10 - Perfect Metal",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xnUq7ZcOEgvAFnUYzGXFHsidSCz.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384004",
+        "site": "Crunchyroll",
+        "overview": "Takumi, now rich, repays his father's debts and buys a luxury car. He joyfully heads off to his class reunion.",
+        "runtime": 24,
+        "airingAt": 1796342400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 11 - Cursed Pope",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/noqO7Rzbe6c9GsE1ThdMozdChaA.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384004",
+        "site": "Crunchyroll",
+        "overview": "Grid visits the castle, where he's suspected of being a con man. He has to fight a battle against Bland…?!",
+        "runtime": 24,
+        "airingAt": 1796947200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 12 - Satisfy",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eRwpiYKpiK9s4L8kWSzrhbFQmht.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384004",
+        "site": "Crunchyroll",
+        "overview": "Grid is pushed into a corner by Drevigo. But he uses Pagma's Sword Dance to do an incredible combo…",
+        "runtime": 24,
+        "airingAt": 1797552000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "159914-Crunchyroll",
+        "site": "Crunchyroll",
+        "displayName": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00384004",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#F88B24",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "WEB_MANGA",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "622b565c8b6e6564"
+}
