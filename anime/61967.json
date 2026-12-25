@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": true,
   "createdAt": "2026-11-28T15:37:39.821Z",
-  "updatedAt": "2026-12-24T13:10:18.990Z",
+  "updatedAt": "2026-12-25T01:17:02.868Z",
   "completeness": {
     "episodeCount": 13,
     "episodeStillsCount": 13,
@@ -38,12 +38,12 @@
     "meanScore": 88,
     "malScore": 8.9,
     "malRank": 23,
-    "malPopularityRank": 1436,
-    "malMembers": 200536,
-    "malScoringUsers": 32480,
-    "popularity": 200536,
-    "favourites": 4524,
-    "trending": 81,
+    "malPopularityRank": 1435,
+    "malMembers": 200826,
+    "malScoringUsers": 32700,
+    "popularity": 200826,
+    "favourites": 4543,
+    "trending": 71,
     "genres": [
       "Action",
       "Fantasy",
@@ -61,7 +61,7 @@
     "nextAiringEpisode": {
       "airingAt": 1798293600,
       "episode": 13,
-      "timeUntilAiring": 175785
+      "timeUntilAiring": 132181
     },
     "siteUrl": "https://myanimelist.net/anime/61967",
     "tags": [
@@ -312,7 +312,7 @@
     "streamingEpisodes": [
       {
         "title": "Episode 1 - The Battle Begins",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/pn7ZN5POA455AqIVejsL4YiKxiS.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/pn7ZN5POA455AqIVejsL4YiKxiS.jpg",
         "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
         "site": "Crunchyroll",
         "overview": "Asta trains with Nacht and the Magic Knights prepare an attack to get Yami and Vangeance back.",
@@ -324,7 +324,7 @@
       },
       {
         "title": "Episode 2 - The Door to Hell",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vWPi2ABa2gVxEvhJBye6NwU5plQ.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/vWPi2ABa2gVxEvhJBye6NwU5plQ.jpg",
         "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
         "site": "Crunchyroll",
         "overview": "Mereoleona takes on the ancient demon and the Magic Knights rush to stop the Door to Hell from opening.",
@@ -336,7 +336,7 @@
       },
       {
         "title": "Episode 3 - Black Guardian",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/oB4Rn609IBoPrvDwpx7UGG3wd4B.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/oB4Rn609IBoPrvDwpx7UGG3wd4B.jpg",
         "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
         "site": "Crunchyroll",
         "overview": "The gate to the underworld finally opens. What will the Magic Knights do?",
@@ -348,7 +348,7 @@
       },
       {
         "title": "Episode 4 - Day of Atonement",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/3D5oN0sUEvGGBuptDuBzaWQy8DG.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/3D5oN0sUEvGGBuptDuBzaWQy8DG.jpg",
         "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
         "site": "Crunchyroll",
         "overview": "Nacht recalls his past as he tries to finish his battle with two supreme devils.",
@@ -360,7 +360,7 @@
       },
       {
         "title": "Episode 5 - The Highest vs. The Lowest",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/760CEPOykxK0M9PG3qGoYwMAI1u.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/760CEPOykxK0M9PG3qGoYwMAI1u.jpg",
         "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
         "site": "Crunchyroll",
         "overview": "Two unexpected Magic Knights show up to face off with Dante of the Dark Triad.",
@@ -372,7 +372,7 @@
       },
       {
         "title": "Episode 6 - The Sacred Valkyrie",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/dmEAezUnzicY81pD2ID347T69Ku.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/dmEAezUnzicY81pD2ID347T69Ku.jpg",
         "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
         "site": "Crunchyroll",
         "overview": "Noelle and Vanica have their final showdown.",
@@ -384,7 +384,7 @@
       },
       {
         "title": "Episode 7 - Beyond Tenacity",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/88PG5KGUJh1JmbfEftPkMq3CNNC.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/88PG5KGUJh1JmbfEftPkMq3CNNC.jpg",
         "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
         "site": "Crunchyroll",
         "overview": "Noelle and Nozel finally face off with Megicula and try to avenge their mother.",
@@ -396,7 +396,7 @@
       },
       {
         "title": "Episode 8 - A Devil's Heart",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/cAmUPl9Xf1SoQyMfyoDTkIFJtFm.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/cAmUPl9Xf1SoQyMfyoDTkIFJtFm.jpg",
         "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
         "site": "Crunchyroll",
         "overview": "Yuri and Langris face off with Zenon and Zenon recalls his past.",
@@ -408,7 +408,7 @@
       },
       {
         "title": "Episode 9 - Yuno Grinberryall",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/bwqFZHqtTh4Qxat8tzcNQEi1lsS.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/bwqFZHqtTh4Qxat8tzcNQEi1lsS.jpg",
         "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
         "site": "Crunchyroll",
         "overview": "Yuno finishes his battle with Zenon.",
@@ -420,7 +420,7 @@
       },
       {
         "title": "Episode 10 - Slash of the Unchosen",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/8Y0ijXEJHt07JNf40Js4NDIJY0n.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/8Y0ijXEJHt07JNf40Js4NDIJY0n.jpg",
         "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
         "site": "Crunchyroll",
         "overview": "The gate to the second level of the underworld opens.",
@@ -432,7 +432,7 @@
       },
       {
         "title": "Episode 11 - Partner",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/1ahtH31FwCPZfcD7857EItW3ADe.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/1ahtH31FwCPZfcD7857EItW3ADe.jpg",
         "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
         "site": "Crunchyroll",
         "overview": "Asta and Magic Knights Squad captains battle against Lucifero.",
@@ -444,7 +444,7 @@
       },
       {
         "title": "Episode 12 - The King of Devils and the Boys with No Magic",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/abRpstcEMF4gisg5Y52k43I06XG.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/abRpstcEMF4gisg5Y52k43I06XG.jpg",
         "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
         "site": "Crunchyroll",
         "overview": "Asta and Liebe have their final showdown with Lucifero.",
@@ -1553,5 +1553,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "b3de544b7a408c78"
+  "contentHash": "aba9ae1f013a6962"
 }
