@@ -5,11 +5,11 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-25T01:16:17.779Z",
-  "updatedAt": "2026-12-25T01:16:17.779Z",
+  "updatedAt": "2026-12-25T13:01:01.987Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
-    "episodeOverviewsCount": 11,
+    "episodeOverviewsCount": 12,
     "providersCount": 2,
     "hasTitleLogo": true,
     "hasBackdrop": true,
@@ -26,7 +26,7 @@
     "title": "The Iceblade Sorcerer Shall Rule the World II",
     "romajiTitle": "Hyouken no Majutsushi ga Sekai wo Suberu II",
     "nativeTitle": "冰剣の魔術師が世界を統べるII",
-    "titleLogo": "https://image.tmdb.org/t/p/w500/dAvdDsnOD3uS32LAUVbLvbOZWZC.png",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/8OsfCGXIj6dc65ln2Cr567zh2sj.png",
     "format": "TV",
     "status": "FINISHED",
     "description": "Second season of Hyouken no Majutsushi ga Sekai wo Suberu.",
@@ -35,15 +35,15 @@
     "episodes": 12,
     "duration": 24,
     "averageScore": 62,
-    "meanScore": 66,
-    "malScore": 6.24,
-    "malRank": 9791,
-    "malPopularityRank": 4240,
-    "malMembers": 40033,
-    "malScoringUsers": 5242,
-    "popularity": 40033,
+    "meanScore": 65,
+    "malScore": 6.19,
+    "malRank": 10065,
+    "malPopularityRank": 4222,
+    "malMembers": 40294,
+    "malScoringUsers": 5875,
+    "popularity": 40294,
     "favourites": 354,
-    "trending": 121,
+    "trending": 75,
     "genres": [
       "Action",
       "Fantasy",
@@ -53,8 +53,8 @@
     "coverImage": "https://cdn.myanimelist.net/images/anime/1190/159644l.jpg",
     "heroPoster": "https://image.tmdb.org/t/p/w500/efgmNqFfVRLsP1T9QG9cdddOaIr.jpg",
     "coverColor": "#4378e4",
-    "bannerImage": "https://image.tmdb.org/t/p/w1280/oL459mgvcnc3jL90K7zkfvXQu0.jpg",
-    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/oL459mgvcnc3jL90K7zkfvXQu0.jpg 780w, https://image.tmdb.org/t/p/w1280/oL459mgvcnc3jL90K7zkfvXQu0.jpg 1280w",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/rKU3WllOS9IkiMmSWBdibIHb49H.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/rKU3WllOS9IkiMmSWBdibIHb49H.jpg 780w, https://image.tmdb.org/t/p/w1280/rKU3WllOS9IkiMmSWBdibIHb49H.jpg 1280w",
     "studios": [
       "Zero-G"
     ],
@@ -82,15 +82,15 @@
         "rank": 60
       },
       {
+        "name": "Female Harem",
+        "rank": 60
+      },
+      {
         "name": "Class Struggle",
         "rank": 20
       },
       {
         "name": "Elf",
-        "rank": 20
-      },
-      {
-        "name": "Maids",
         "rank": 20
       }
     ],
@@ -434,7 +434,7 @@
         "thumbnail": "https://image.tmdb.org/t/p/original/k1S86wNs4b4O1W0mG8Mxr423VH4.jpg",
         "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world",
         "site": "Crunchyroll",
-        "overview": null,
+        "overview": "Ray finally catches up with Linus and Amelia, but Linus's magic is extremely powerful. What's Ray's next move?",
         "runtime": 24,
         "airingAt": 1798156800,
         "isUpcoming": false,
@@ -491,5 +491,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "a3668a7dc60aa635"
+  "contentHash": "c440af8b74be0ec8"
 }
