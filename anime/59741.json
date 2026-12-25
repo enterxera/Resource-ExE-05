@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-12-12T06:54:12.388Z",
-  "updatedAt": "2026-12-25T01:15:54.143Z",
+  "updatedAt": "2026-12-25T13:00:31.451Z",
   "completeness": {
     "episodeCount": 26,
     "episodeStillsCount": 26,
@@ -38,12 +38,12 @@
     "meanScore": 68,
     "malScore": 6.98,
     "malRank": 5095,
-    "malPopularityRank": 2173,
-    "malMembers": 120978,
-    "malScoringUsers": 30255,
-    "popularity": 120978,
+    "malPopularityRank": 2160,
+    "malMembers": 121752,
+    "malScoringUsers": 32024,
+    "popularity": 121752,
     "favourites": 1678,
-    "trending": 303,
+    "trending": 193,
     "genres": [
       "Action",
       "Adventure",
@@ -52,7 +52,7 @@
       "Reincarnation"
     ],
     "source": "WEB_MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1322/158711l.webp",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1322/158711l.jpg",
     "heroPoster": "https://image.tmdb.org/t/p/w500/bADzMfofNWYdxLnlqNuMkO6du34.jpg",
     "coverColor": "#50c9fe",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/nEZcSckXC9zC8U3O0BkxksTOVPo.jpg",
@@ -1451,5 +1451,5 @@
     "companions": []
   },
   "seasonEpisodes": {},
-  "contentHash": "4890176ba329972c"
+  "contentHash": "e645960b4c74ff4b"
 }
