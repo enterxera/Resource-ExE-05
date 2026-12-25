@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-24T13:10:11.172Z",
-  "updatedAt": "2026-12-24T13:10:11.172Z",
+  "updatedAt": "2026-12-25T01:16:32.970Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -37,20 +37,20 @@
     "averageScore": 78,
     "meanScore": 80,
     "malScore": 7.83,
-    "malRank": 1128,
-    "malPopularityRank": 2077,
-    "malMembers": 127907,
-    "malScoringUsers": 53885,
-    "popularity": 127907,
-    "favourites": 2587,
-    "trending": 82,
+    "malRank": 1127,
+    "malPopularityRank": 2067,
+    "malMembers": 128615,
+    "malScoringUsers": 54559,
+    "popularity": 128615,
+    "favourites": 2614,
+    "trending": 88,
     "genres": [
       "Action",
       "Fantasy",
       "Video Game"
     ],
     "source": "WEB_MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1386/160022l.jpg",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1386/160022l.webp",
     "heroPoster": "https://image.tmdb.org/t/p/w500/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg",
     "coverColor": "#f19335",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
@@ -299,7 +299,7 @@
     "streamingEpisodes": [
       {
         "title": "Episode 1 - Legendary Class",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/kcuOU2FUmy2e0FDTq9YIuY6a3DW.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/kcuOU2FUmy2e0FDTq9YIuY6a3DW.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384004",
         "site": "Crunchyroll",
         "overview": "Grid hopes to strike it rich in the VR game Satisfy. While taking on an S-Ranked quest, he discovers Pagma’s Tome.",
@@ -311,7 +311,7 @@
       },
       {
         "title": "Episode 2 - First Step Towards Being a Blacksmith",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/2aT5Nj4I5HQqh01nShth4tBpVqF.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/2aT5Nj4I5HQqh01nShth4tBpVqF.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384004",
         "site": "Crunchyroll",
         "overview": "Grid has made a fresh start. With nowhere else to turn, he begins learning the fundamentals of blacksmithing.",
@@ -323,7 +323,7 @@
       },
       {
         "title": "Episode 3 - Second Class",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/jCihvtTSgkSoEOoyPOYp6NOf7tt.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/jCihvtTSgkSoEOoyPOYp6NOf7tt.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384004",
         "site": "Crunchyroll",
         "overview": "The Mero Company sends Huroi, an Orator, to the village. There, he forcibly triggers a hidden quest...!?",
@@ -335,7 +335,7 @@
       },
       {
         "title": "Episode 4 - Item Crafting Face-Off",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/qlCP7ZjYhYa8wPfyeWuUDWRVies.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/qlCP7ZjYhYa8wPfyeWuUDWRVies.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384004",
         "site": "Crunchyroll",
         "overview": "Grid faces Euphemina in a blacksmithing contest. The contest turns into an S-Ranked quest to rescue Huroi.",
@@ -347,7 +347,7 @@
       },
       {
         "title": "Episode 5 - Family's Trust",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/uTQq95tDMWkMnKL65c3U1Lk5lgu.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/uTQq95tDMWkMnKL65c3U1Lk5lgu.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384004",
         "site": "Crunchyroll",
         "overview": "Grid continues his blacksmithing. He puts up an epic armor for auction, and gets a request for more.",
@@ -359,7 +359,7 @@
       },
       {
         "title": "Episode 6 - First Boss Raid",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vnY6aKuYvkPcsUY3dKjvrlvbUnj.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/vnY6aKuYvkPcsUY3dKjvrlvbUnj.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384004",
         "site": "Crunchyroll",
         "overview": "Grid goes with Khan to visit his son's grave. He gets a new job quest: to learn \"Pagma's Sword Dance.\"",
@@ -371,7 +371,7 @@
       },
       {
         "title": "Episode 7 - Pagma's Sword Dance",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/1POG3QRJiGJ6E7CEjTys064HghC.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/1POG3QRJiGJ6E7CEjTys064HghC.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384004",
         "site": "Crunchyroll",
         "overview": "Grid heads to Kesan Canyon for his job quest. On the way, he meets his old bullies from the real world.",
@@ -383,7 +383,7 @@
       },
       {
         "title": "Episode 8 - Yatan's High Priest",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/62mF05BRnYebwnvHKZunZuirqvz.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/62mF05BRnYebwnvHKZunZuirqvz.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384004",
         "site": "Crunchyroll",
         "overview": "Grid is asked to make the Divine Shield. He completes it, but the Yatan Church steals it.",
@@ -395,7 +395,7 @@
       },
       {
         "title": "Episode 9 - Comrades in the Guild",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/mOYBiT2p3yNA0r7NHZco6xjh8sN.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/mOYBiT2p3yNA0r7NHZco6xjh8sN.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384004",
         "site": "Crunchyroll",
         "overview": "Grid fights in a raid against Malaxus. Malaxus is almost defeated when he turns the tide with powerful magic…",
@@ -407,7 +407,7 @@
       },
       {
         "title": "Episode 10 - Perfect Metal",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/xnUq7ZcOEgvAFnUYzGXFHsidSCz.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/xnUq7ZcOEgvAFnUYzGXFHsidSCz.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384004",
         "site": "Crunchyroll",
         "overview": "Takumi, now rich, repays his father's debts and buys a luxury car. He joyfully heads off to his class reunion.",
@@ -419,7 +419,7 @@
       },
       {
         "title": "Episode 11 - Cursed Pope",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/noqO7Rzbe6c9GsE1ThdMozdChaA.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/noqO7Rzbe6c9GsE1ThdMozdChaA.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384004",
         "site": "Crunchyroll",
         "overview": "Grid visits the castle, where he's suspected of being a con man. He has to fight a battle against Bland…?!",
@@ -431,7 +431,7 @@
       },
       {
         "title": "Episode 12 - Satisfy",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/eRwpiYKpiK9s4L8kWSzrhbFQmht.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/eRwpiYKpiK9s4L8kWSzrhbFQmht.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384004",
         "site": "Crunchyroll",
         "overview": "Grid is pushed into a corner by Drevigo. But he uses Pagma's Sword Dance to do an incredible combo…",
@@ -475,5 +475,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "622b565c8b6e6564"
+  "contentHash": "ad73565b6dd9020c"
 }
