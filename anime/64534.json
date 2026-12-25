@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "malId": 64534,
+  "anilistId": 213805,
+  "status": "FINISHED",
+  "isComplete": false,
+  "createdAt": "2026-12-25T01:15:45.958Z",
+  "updatedAt": "2026-12-25T01:15:45.958Z",
+  "completeness": {
+    "episodeCount": 13,
+    "episodeStillsCount": 13,
+    "episodeOverviewsCount": 13,
+    "providersCount": 1,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 64534,
+    "idMal": 64534,
+    "anilistId": 213805,
+    "title": "The Ramparts of Ice Season 2",
+    "romajiTitle": "Koori no Jouheki 2nd Season",
+    "nativeTitle": "氷の城壁 第2期",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/a5okATkpmXxAClSnAjGP4ums77c.png",
+    "format": "TV",
+    "status": "FINISHED",
+    "description": "Adolescence has not been easy for Koyuki \"Koyun\" Hikawa and her friend group. While Miki Azumi tries to come to terms with a recent love confession, Koyun is in love with Minato Amamiya without knowing that his feelings are mutual. However, they are both too afraid to express their honest feelings, leaving them confused by each other's mixed signals.\n\nMeanwhile, Koyun's underclassman Momoka Kuriki grows closer to Amamiya in the hope of eventually dating him. When Kuriki finally confesses her love, Amamiya is initially ready to reject her until she takes advantage of his longstanding habit of agreeing to date anyone who asks him out. News of their relationship comes as a shock to Koyun, leaving her unsure of what to do next. But with the support of Miki and her other friends, Koyun is bound to figure out whether or not she wants to continue pursuing her love for Amamiya.\n\n[Written by MAL Rewrite]",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 13,
+    "duration": 24,
+    "averageScore": 86,
+    "meanScore": 85,
+    "malScore": 8.56,
+    "malRank": 143,
+    "malPopularityRank": 2613,
+    "malMembers": 92730,
+    "malScoringUsers": 23250,
+    "popularity": 92730,
+    "favourites": 1434,
+    "trending": 410,
+    "genres": [
+      "Drama",
+      "Romance",
+      "School"
+    ],
+    "source": "WEB_MANGA",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1963/159754l.jpg",
+    "heroPoster": "https://cdn.myanimelist.net/images/anime/1963/159754l.jpg",
+    "coverColor": "#e4a143",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg 780w, https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg 1280w",
+    "studios": [
+      "Studio KAI"
+    ],
+    "nextAiringEpisode": null,
+    "siteUrl": "https://myanimelist.net/anime/64534",
+    "tags": [
+      {
+        "name": "School",
+        "rank": 96
+      },
+      {
+        "name": "Shoujo",
+        "rank": 95
+      },
+      {
+        "name": "Coming of Age",
+        "rank": 90
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 82
+      },
+      {
+        "name": "Primarily Teen Cast",
+        "rank": 80
+      },
+      {
+        "name": "Love Triangle",
+        "rank": 74
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 73
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 72
+      }
+    ],
+    "trailer": {
+      "id": "VvzeL7UMCE8",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/VvzeL7UMCE8/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 203385,
+        "role": "Original Creator",
+        "name": "Koucha Agasawa",
+        "nativeName": "阿賀沢紅茶"
+      },
+      {
+        "id": 107300,
+        "role": "Director",
+        "name": "Mankyuu",
+        "nativeName": "まんきゅう"
+      },
+      {
+        "id": 100443,
+        "role": "Series Composition",
+        "name": "Yasuhiro Nakanishi",
+        "nativeName": "中西やすひろ"
+      },
+      {
+        "id": 132742,
+        "role": "Character Design",
+        "name": "Miki Ogino",
+        "nativeName": "荻野美希"
+      },
+      {
+        "id": 119575,
+        "role": "Sub Character Design",
+        "name": "Eriko Itou",
+        "nativeName": "伊藤依織子"
+      },
+      {
+        "id": 153763,
+        "role": "Prop Design",
+        "name": "Yuuki Hamada",
+        "nativeName": "濱田悠示"
+      },
+      {
+        "id": 242696,
+        "role": "Costume Design",
+        "name": "Yuuna Fueki",
+        "nativeName": "笛木優奈"
+      },
+      {
+        "id": 319861,
+        "role": "Costume Design",
+        "name": "Kotono",
+        "nativeName": "琴乃"
+      },
+      {
+        "id": 210688,
+        "role": "Art Director",
+        "name": "Shin Maeda",
+        "nativeName": "前田慎"
+      },
+      {
+        "id": 210688,
+        "role": "Art Design",
+        "name": "Shin Maeda",
+        "nativeName": "前田慎"
+      },
+      {
+        "id": 146515,
+        "role": "Color Design",
+        "name": "Haruko Nobori",
+        "nativeName": "のぼりはるこ"
+      },
+      {
+        "id": 168938,
+        "role": "Director of Photography",
+        "name": "Mika Watanabe",
+        "nativeName": "渡辺実花"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 354440,
+        "characterName": "Koyuki Hikawa",
+        "characterNative": "氷川小雪",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b354440-baufwO1gkKDE.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Anna Nagase",
+        "voiceActorNative": "永瀬アンナ",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n182100-drkeWjMKToYg.png"
+      },
+      {
+        "characterId": 354441,
+        "characterName": "Minato Amamiya",
+        "characterNative": "雨宮湊",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b354441-KvKq0Zb8K1nd.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Shouya Chiba",
+        "voiceActorNative": "千葉翔也",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119672-2CrLoxBEYTMk.jpg"
+      },
+      {
+        "characterId": 354442,
+        "characterName": "Miki Azumi",
+        "characterNative": "安曇美姫",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b354442-FdfLbziapdYB.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Fuuka Izumi",
+        "voiceActorNative": "和泉風花",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n164145-p1WTuYXX8or6.jpg"
+      },
+      {
+        "characterId": 354443,
+        "characterName": "Youta Hino",
+        "characterNative": "日野陽太",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b354443-SzGQVXaJn8C9.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Satoshi Inomata",
+        "voiceActorNative": "猪股慧士",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n165186-79ya8S2FORfS.png"
+      },
+      {
+        "characterId": 390626,
+        "characterName": "Tsubasa Igarashi",
+        "characterNative": "五十嵐翼",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b390626-pPHbiSKtwjQi.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Chiaki Kobayashi",
+        "voiceActorNative": "小林千晃",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n133507-oT1bd4Gax1Qg.jpg"
+      },
+      {
+        "characterId": 390628,
+        "characterName": "Ponta",
+        "characterNative": "ぽん太",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b390628-2uloY2olL3is.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": null,
+        "voiceActorNative": null,
+        "voiceActorImage": null
+      },
+      {
+        "characterId": 393702,
+        "characterName": "Tsukiko Shimojima",
+        "characterNative": "霜島月子",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b393702-1WPqdqg3C7nE.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Sakura Shinfuku",
+        "voiceActorNative": "新福桜",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n294426-C7TiCxdWt2gS.png"
+      },
+      {
+        "characterId": 394745,
+        "characterName": "Momoka Kuriki",
+        "characterNative": "栗木桃香",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b394745-i8OQPIX1pv8N.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Akari Kitou",
+        "voiceActorNative": "鬼頭明里",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119722-Ls7ORfBejJEP.jpg"
+      },
+      {
+        "characterId": 394746,
+        "characterName": "Yuki Azumi",
+        "characterNative": "安曇優希",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b394746-xhQtlpbzWLv6.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kakeru Hatano",
+        "voiceActorNative": "波多野翔",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n316611-odE08ieXke2A.png"
+      },
+      {
+        "characterId": 394747,
+        "characterName": "Akine Atagawa",
+        "characterNative": "熱川秋音",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b394747-KYdCV3Xx8BuS.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Natsumi Kawaida",
+        "voiceActorNative": "川井田夏海",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n151445-TDuyJIifzLcG.png"
+      },
+      {
+        "characterId": 396044,
+        "characterName": "Manatsu Atagawa",
+        "characterNative": "熱川真夏",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b396044-TRpLmEsz2VjD.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Hazuki Ogino",
+        "voiceActorNative": "荻野葉月",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n168158-PZPIDlARok4L.png"
+      },
+      {
+        "characterId": 396244,
+        "characterName": "Daichi Midorikawa",
+        "characterNative": "緑川大地",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b396244-ZvUNDD7yzlUy.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": null,
+        "voiceActorNative": null,
+        "voiceActorImage": null
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - Clouds and Rain",
+        "thumbnail": "https://image.tmdb.org/t/p/original/8wdW0AV65gRnvTPNFV6UUSKoNaF.jpg",
+        "url": "https://www.netflix.com/title/82031882",
+        "site": "Netflix",
+        "overview": "Gray skies mirror the group's uneasy mood. Momoka senses a chance to get closer to Minato, while Miki can barely face Yota after turning him down.",
+        "runtime": 24,
+        "airingAt": 1790812800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - Stop and Go",
+        "thumbnail": "https://image.tmdb.org/t/p/original/hVgHna4dQ2drYdvnxAZN6XlEezG.jpg",
+        "url": "https://www.netflix.com/title/82031882",
+        "site": "Netflix",
+        "overview": "Cultural festival prep begins and Miki and Yota ease back to normal. But as Minato grapples with his desire to stay close to Koyuki, Momoka makes a move.",
+        "runtime": 24,
+        "airingAt": 1791417600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - True Feelings",
+        "thumbnail": "https://image.tmdb.org/t/p/original/xLrBDefoJRnfEIIDbNIwB64Z2iS.jpg",
+        "url": "https://www.netflix.com/title/82031882",
+        "site": "Netflix",
+        "overview": "Reeling from the news that Minato and Momoka are dating, Koyuki fights to keep her composure. Miki, meanwhile, confronts Minato about his true intentions.",
+        "runtime": 24,
+        "airingAt": 1792022400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - Relief",
+        "thumbnail": "https://image.tmdb.org/t/p/original/xPsP1ZnWEjuqa3qLhHKYaB6slNg.jpg",
+        "url": "https://www.netflix.com/title/82031882",
+        "site": "Netflix",
+        "overview": "In agony over Minato, Koyuki confides in Tsukiko — who sees what Koyuki refuses to. Then a run-in with Igarashi forces her to reflect on her own walls.",
+        "runtime": 24,
+        "airingAt": 1792627200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 5 - Transition",
+        "thumbnail": "https://image.tmdb.org/t/p/original/ikSTYPR5Z8Cfb2hO0UPEYqOenuk.jpg",
+        "url": "https://www.netflix.com/title/82031882",
+        "site": "Netflix",
+        "overview": "Miki watches the group joke around at the bowling alley, amazed by how normal it all seems. Beneath the surface, though, no one's feelings are the same.",
+        "runtime": 24,
+        "airingAt": 1793232000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 6 - Cultural Festival",
+        "thumbnail": "https://image.tmdb.org/t/p/original/fjrv3rc0SxLw3ivEg4ELa2X3G34.jpg",
+        "url": "https://www.netflix.com/title/82031882",
+        "site": "Netflix",
+        "overview": "Summer's over and Class 2-2 takes the stage for the cultural festival. But while everyone else celebrates, Minato slowly realizes that something is off.",
+        "runtime": 24,
+        "airingAt": 1793836800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 7 - Misunderstandings",
+        "thumbnail": "https://image.tmdb.org/t/p/original/s4iBVBLOkApdtWZACdiKuVQv5ct.jpg",
+        "url": "https://www.netflix.com/title/82031882",
+        "site": "Netflix",
+        "overview": "Momoka suddenly asks Koyuki to meet — makes a pointed demand. Later, a surprise visitor at home forces Minato to face the reason for his stress.",
+        "runtime": 24,
+        "airingAt": 1794441600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 8 - Turning Points",
+        "thumbnail": "https://image.tmdb.org/t/p/original/cyOFLh6hwEBRptoXlazlFkQuhec.jpg",
+        "url": "https://www.netflix.com/title/82031882",
+        "site": "Netflix",
+        "overview": "Autumn arrives. Minato crosses a line he's never dared to, Momoka rethinks what she wants in a relationship and Miki's heart catches up with her.",
+        "runtime": 24,
+        "airingAt": 1795046400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 9 - Crossed Wires",
+        "thumbnail": "https://image.tmdb.org/t/p/original/deF09VQqtQ8Pq0DaUFhtllLUMcj.jpg",
+        "url": "https://www.netflix.com/title/82031882",
+        "site": "Netflix",
+        "overview": "Mired in negative thoughts, Minato closes himself off — until Koyuki breaks through. In class, a stray comment tangles the group's feelings yet again.",
+        "runtime": 24,
+        "airingAt": 1795651200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 10 - School Trip",
+        "thumbnail": "https://image.tmdb.org/t/p/original/2XVl0JdGCFMta5JaligfNIz4jjv.jpg",
+        "url": "https://www.netflix.com/title/82031882",
+        "site": "Netflix",
+        "overview": "A school trip to Kyoto shakes things up. Miki lands Koyuki with Minato through quick thinking — only to realize she's thrown herself into Yota's group.",
+        "runtime": 24,
+        "airingAt": 1796256000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 11 - Weekend",
+        "thumbnail": "https://image.tmdb.org/t/p/original/v3VZcdnLmomqWiwWotY1wbx2LCT.jpg",
+        "url": "https://www.netflix.com/title/82031882",
+        "site": "Netflix",
+        "overview": "As Koyuki and Minato enjoy their first date, Miki braces for the most terrifying moment of her life — telling Yota she likes him. How will he respond?",
+        "runtime": 24,
+        "airingAt": 1796860800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 12 - Existence",
+        "thumbnail": "https://image.tmdb.org/t/p/original/zPcj0zlWqTRRC8erg60HPO5b4Ut.jpg",
+        "url": "https://www.netflix.com/title/82031882",
+        "site": "Netflix",
+        "overview": "The holidays bring gifts, new milestones and tender moments for Koyuki and Minato. But on her birthday, a wave of loneliness catches her off guard.",
+        "runtime": 24,
+        "airingAt": 1797465600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 13 - The Thaw",
+        "thumbnail": "https://image.tmdb.org/t/p/original/dOtQlovsKEwXQHCVCWXgVHJ7kC2.jpg",
+        "url": "https://www.netflix.com/title/82031882",
+        "site": "Netflix",
+        "overview": "A long-overdue conversation with her mom cracks something open in Koyuki. As the seasons change and time passes, the last of her walls finally thaws.",
+        "runtime": 26,
+        "airingAt": 1798070400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "169999-Netflix",
+        "site": "Netflix",
+        "displayName": "Netflix",
+        "url": "https://www.netflix.com/title/82031882",
+        "accessTier": "subscription",
+        "tierLabel": "Subscription",
+        "color": "#E50914",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/10-rVGPom8RCiwH.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "WEB_MANGA",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "f7e05442f006e9fa"
+}
