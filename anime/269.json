@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-24T13:10:34.412Z",
-  "updatedAt": "2026-12-25T01:17:17.639Z",
+  "updatedAt": "2026-12-25T13:02:01.082Z",
   "completeness": {
     "episodeCount": 366,
     "episodeStillsCount": 366,
@@ -39,11 +39,11 @@
     "malScore": 8.01,
     "malRank": 755,
     "malPopularityRank": 32,
-    "malMembers": 2276617,
-    "malScoringUsers": 1298354,
-    "popularity": 2276617,
+    "malMembers": 2276712,
+    "malScoringUsers": 1298405,
+    "popularity": 2276712,
     "favourites": 34685,
-    "trending": 56,
+    "trending": 48,
     "genres": [
       "Action",
       "Adventure",
@@ -5140,5 +5140,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "e0a79b43e543e80e"
+  "contentHash": "eef3577f73f09b22"
 }
