@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": true,
   "createdAt": "2026-11-28T15:28:16.397Z",
-  "updatedAt": "2026-12-24T16:19:00.654Z",
+  "updatedAt": "2026-12-25T01:16:02.259Z",
   "completeness": {
     "episodeCount": 1181,
     "episodeStillsCount": 1178,
@@ -39,11 +39,11 @@
     "malScore": 8.72,
     "malRank": 61,
     "malPopularityRank": 17,
-    "malMembers": 2756994,
-    "malScoringUsers": 1574410,
-    "popularity": 2756994,
-    "favourites": 1574410,
-    "trending": 0,
+    "malMembers": 2757079,
+    "malScoringUsers": 1574458,
+    "popularity": 2757079,
+    "favourites": 112792,
+    "trending": 127,
     "genres": [
       "Action",
       "Adventure",
@@ -62,7 +62,7 @@
     "nextAiringEpisode": {
       "airingAt": 1798985760,
       "episode": 1181,
-      "timeUntilAiring": 856631
+      "timeUntilAiring": 824402
     },
     "siteUrl": "https://myanimelist.net/anime/21",
     "tags": [
@@ -294,66 +294,6 @@
         "voiceActorName": "Misa Watanabe",
         "voiceActorNative": "渡辺美佐",
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95230-lCHOeyeVaISA.png"
-      },
-      {
-        "characterId": 727,
-        "characterName": "Shanks",
-        "characterNative": "シャンクス",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b727-wUJx7M1z5xON.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Shuuichi Ikeda",
-        "voiceActorNative": "池田秀一",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95598-IZBrsaxRsACg.png"
-      },
-      {
-        "characterId": 1541,
-        "characterName": "Enel",
-        "characterNative": "エネル",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b1541-6c8RouunoL88.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Toshiyuki Morikawa",
-        "voiceActorNative": "森川智之",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95006-hoLuiZANeD3Q.png"
-      },
-      {
-        "characterId": 2064,
-        "characterName": "Dracule Mihawk",
-        "characterNative": "ジュラキュール・ミホーク",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/n2064-OpnF4nLi6bvL.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Takeshi Aono",
-        "voiceActorNative": "青野武",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95142-73E1XmGOOmhG.png"
-      },
-      {
-        "characterId": 2072,
-        "characterName": "Ace Portgas",
-        "characterNative": "ポートガス・D・エース",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b2072-Lc6jEdsueJUK.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Daisuke Sakaguchi",
-        "voiceActorNative": "阪口大助",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95278-IrUPhIvJCsF9.png"
-      },
-      {
-        "characterId": 2519,
-        "characterName": "Kuro",
-        "characterNative": "クロ",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b2519-OfgRt6mP6Ae8.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Kouichi Hashimoto",
-        "voiceActorNative": "橋本晃一",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95837-bikmUoB3B6B9.jpg"
-      },
-      {
-        "characterId": 2748,
-        "characterName": "Bellamy",
-        "characterNative": "ベラミー",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b2748-vnCKira7yjrp.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Wataru Takagi",
-        "voiceActorNative": "高木渉",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95133-cqDtu078voZ1.png"
       }
     ],
     "relations": [
@@ -15316,39 +15256,6 @@
       "chapters": null,
       "malId": 94534
     },
-    "ageRating": null,
-    "externalLinks": [
-      {
-        "site": "Official Site",
-        "url": "https://one-piece.com/",
-        "category": "official"
-      },
-      {
-        "site": "Official Site",
-        "url": "https://one-piece.com/op/links_eng/",
-        "category": "official"
-      },
-      {
-        "site": "X (Twitter)",
-        "url": "https://twitter.com/Eiichiro_Staff/",
-        "category": "social"
-      },
-      {
-        "site": "Instagram",
-        "url": "https://www.instagram.com/onepiece_staff/",
-        "category": "social"
-      },
-      {
-        "site": "TikTok",
-        "url": "https://www.tiktok.com/@onepiece.staff.official",
-        "category": "social"
-      },
-      {
-        "site": "MyAnimeList",
-        "url": "https://myanimelist.net/anime/21",
-        "category": "info"
-      }
-    ],
     "awards": [
       {
         "ceremony": "Crunchyroll Anime Awards",
@@ -15513,18 +15420,39 @@
         "source": "wikipedia"
       }
     ],
-    "editorialSynopsis": {
-      "summary": "One Piece is a Fall 1999 television anime series that weaves together high-stakes kinetic battles and a journey across uncharted territory. Centered around Luffy Monkey, Robin Nico, and Zoro Roronoa, the narrative explores key motifs such as pirates, travel, and ensemble cast, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by Toei Animation with direction by Kounosuke Uda, series composition from Tomohiro Nakayama, and an original score composed by Kouhei Tanaka, the production spans an ongoing serialized format averaging 24 minutes per installment. It holds widespread critical acclaim with an 87% average rating across 2,756,994 tracked viewers and 1,574,410 community favorites.",
-      "watchOrderGuide": "Watch Order Note: Enjoy One Piece as the main entry first, with \"One Piece: The Movie\" available afterward as optional companion material.",
-      "highlights": [
-        "Primary Profile: Action · Adventure · Fantasy",
-        "Animation Studio: Toei Animation",
-        "Key Focus Cast: Luffy Monkey, Robin Nico, Zoro Roronoa",
-        "Series Continuity: Standalone viewing experience"
-      ],
-      "generatedBy": "EnterXEra Editorial Engine"
-    }
+    "ageRating": null,
+    "externalLinks": [
+      {
+        "site": "Official Site",
+        "url": "https://one-piece.com/",
+        "category": "official"
+      },
+      {
+        "site": "Official Site",
+        "url": "https://one-piece.com/op/links_eng/",
+        "category": "official"
+      },
+      {
+        "site": "X (Twitter)",
+        "url": "https://twitter.com/Eiichiro_Staff/",
+        "category": "social"
+      },
+      {
+        "site": "Instagram",
+        "url": "https://www.instagram.com/onepiece_staff/",
+        "category": "social"
+      },
+      {
+        "site": "TikTok",
+        "url": "https://www.tiktok.com/@onepiece.staff.official",
+        "category": "social"
+      },
+      {
+        "site": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/21",
+        "category": "info"
+      }
+    ]
   },
   "watchOrder": {
     "animeId": 21,
@@ -19847,5 +19775,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "f7428da8130b02db"
+  "contentHash": "87742be9c0a9d1ef"
 }
