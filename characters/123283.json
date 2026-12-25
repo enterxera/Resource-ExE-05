@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "characterId": 123283,
+  "malCharacterId": 127141,
+  "isComplete": true,
+  "createdAt": "2026-12-25T15:27:03.845Z",
+  "updatedAt": "2026-12-25T15:27:03.845Z",
+  "completeness": {
+    "hasDescription": true,
+    "descriptionLength": 551,
+    "hasImage": true,
+    "appearancesCount": 10,
+    "voiceActorsCount": 10,
+    "hasLore": true,
+    "abilitiesCount": 0,
+    "hasQid": true
+  },
+  "detail": {
+    "id": 123283,
+    "name": "Noelle Silva",
+    "nativeName": "ノエル・シルヴァ",
+    "alternativeNames": [],
+    "spoilerAliases": [],
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b123283-7nJHtKha0LSm.png",
+    "imageMedium": "https://s4.anilist.co/file/anilistcdn/character/medium/b123283-7nJHtKha0LSm.png",
+    "description": "__Height:__ 161 cm (5'3\")\n\nNoelle Silva is a member of the Black Bulls and was inducted into the squad around the same time as [Asta](https://anilist.co/character/123285). She is the second daughter of one of the Clover Kingdom's royal families, House Silva, and the younger sister of the captain of the Silver Eagles, [Nozel Silva](https://anilist.co/character/124442). She likes sweets.\n\n~!Her family disowned her due to her lack of control on her magic and having [their mother](https://anilist.co/character/124972) die while giving birth to her.!~",
+    "gender": "Female",
+    "age": "15-",
+    "bloodType": "O",
+    "dateOfBirth": {
+      "year": null,
+      "month": 11,
+      "day": 15
+    },
+    "favourites": 5110,
+    "siteUrl": "https://anilist.co/character/123283",
+    "animeAppearances": [
+      {
+        "id": 34572,
+        "anilistId": 97940,
+        "malId": 34572,
+        "type": "ANIME",
+        "title": "Black Clover",
+        "romajiTitle": "Black Clover",
+        "nativeTitle": "ブラッククローバー",
+        "format": "TV",
+        "status": "FINISHED",
+        "seasonYear": 2017,
+        "averageScore": 79,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx97940-fyh8o7gNbha0.png",
+        "coverColor": "#d6c96b",
+        "characterRole": "MAIN",
+        "popularity": 616295,
+        "siteUrl": "https://anilist.co/anime/97940",
+        "voiceActors": [
+          {
+            "id": 118739,
+            "name": "Kana Yuuki",
+            "nativeName": "優木かな",
+            "language": "Japanese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n118739-hIVuGI5fgL5e.png",
+            "siteUrl": "https://anilist.co/staff/118739"
+          },
+          {
+            "id": 120733,
+            "name": "Jill Harris",
+            "nativeName": null,
+            "language": "English",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/120733-oXxfxrusFmps.jpg",
+            "siteUrl": "https://anilist.co/staff/120733"
+          },
+          {
+            "id": 182193,
+            "name": "Alicia Vélez",
+            "nativeName": null,
+            "language": "Spanish",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n182193-ccFLirPjaXJi.png",
+            "siteUrl": "https://anilist.co/staff/182193"
+          },
+          {
+            "id": 139004,
+            "name": "Ana Elena Bittencourt",
+            "nativeName": null,
+            "language": "Portuguese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n139004-ggZWLgqjvmOa.jpg",
+            "siteUrl": "https://anilist.co/staff/139004"
+          },
+          {
+            "id": 168680,
+            "name": "Valérie Bachère",
+            "nativeName": null,
+            "language": "French",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n168680-TkphOqU7H3Q1.jpg",
+            "siteUrl": "https://anilist.co/staff/168680"
+          },
+          {
+            "id": 140262,
+            "name": "Jodie Blank",
+            "nativeName": null,
+            "language": "German",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n140262-zWOru2zKOTAD.jpg",
+            "siteUrl": "https://anilist.co/staff/140262"
+          }
+        ]
+      },
+      {
+        "id": 61967,
+        "anilistId": 195604,
+        "malId": 61967,
+        "type": "ANIME",
+        "title": "Black Clover Season 2",
+        "romajiTitle": "Black Clover 2nd Season",
+        "nativeTitle": "ブラッククローバー 第2期",
+        "format": "TV",
+        "status": "RELEASING",
+        "seasonYear": 2026,
+        "averageScore": 88,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
+        "coverColor": "#f1a143",
+        "characterRole": "MAIN",
+        "popularity": 123727,
+        "siteUrl": "https://anilist.co/anime/195604",
+        "voiceActors": [
+          {
+            "id": 118739,
+            "name": "Kana Yuuki",
+            "nativeName": "優木かな",
+            "language": "Japanese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n118739-hIVuGI5fgL5e.png",
+            "siteUrl": "https://anilist.co/staff/118739"
+          },
+          {
+            "id": 120733,
+            "name": "Jill Harris",
+            "nativeName": null,
+            "language": "English",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/120733-oXxfxrusFmps.jpg",
+            "siteUrl": "https://anilist.co/staff/120733"
+          },
+          {
+            "id": 139004,
+            "name": "Ana Elena Bittencourt",
+            "nativeName": null,
+            "language": "Portuguese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n139004-ggZWLgqjvmOa.jpg",
+            "siteUrl": "https://anilist.co/staff/139004"
+          }
+        ]
+      },
+      {
+        "id": 39864,
+        "anilistId": 155017,
+        "malId": 39864,
+        "type": "ANIME",
+        "title": "Petit Clover Advance",
+        "romajiTitle": "Petit Clover Advance",
+        "nativeTitle": "プチット・クローバー アドバンス",
+        "format": "SPECIAL",
+        "status": "FINISHED",
+        "seasonYear": 2018,
+        "averageScore": 67,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b155017-9n0bV7dKsm3R.jpg",
+        "coverColor": "#e4bba1",
+        "characterRole": "MAIN",
+        "popularity": 3641,
+        "siteUrl": "https://anilist.co/anime/155017",
+        "voiceActors": [
+          {
+            "id": 118739,
+            "name": "Kana Yuuki",
+            "nativeName": "優木かな",
+            "language": "Japanese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n118739-hIVuGI5fgL5e.png",
+            "siteUrl": "https://anilist.co/staff/118739"
+          }
+        ]
+      },
+      {
+        "id": 48585,
+        "anilistId": 131680,
+        "malId": 48585,
+        "type": "ANIME",
+        "title": "Black Clover: Sword of the Wizard King",
+        "romajiTitle": "Black Clover: Mahou Tei no Ken",
+        "nativeTitle": "ブラッククローバー 魔法帝の剣",
+        "format": "MOVIE",
+        "status": "FINISHED",
+        "seasonYear": 2023,
+        "averageScore": 80,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx131680-gjs8mMQPmkOQ.png",
+        "coverColor": "#50aee4",
+        "characterRole": "SUPPORTING",
+        "popularity": 105445,
+        "siteUrl": "https://anilist.co/anime/131680",
+        "voiceActors": [
+          {
+            "id": 118739,
+            "name": "Kana Yuuki",
+            "nativeName": "優木かな",
+            "language": "Japanese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n118739-hIVuGI5fgL5e.png",
+            "siteUrl": "https://anilist.co/staff/118739"
+          },
+          {
+            "id": 120733,
+            "name": "Jill Harris",
+            "nativeName": null,
+            "language": "English",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/120733-oXxfxrusFmps.jpg",
+            "siteUrl": "https://anilist.co/staff/120733"
+          },
+          {
+            "id": 234166,
+            "name": "Simona Chirizzi",
+            "nativeName": null,
+            "language": "Italian",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg",
+            "siteUrl": "https://anilist.co/staff/234166"
+          },
+          {
+            "id": 139004,
+            "name": "Ana Elena Bittencourt",
+            "nativeName": null,
+            "language": "Portuguese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n139004-ggZWLgqjvmOa.jpg",
+            "siteUrl": "https://anilist.co/staff/139004"
+          },
+          {
+            "id": 168680,
+            "name": "Valérie Bachère",
+            "nativeName": null,
+            "language": "French",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n168680-TkphOqU7H3Q1.jpg",
+            "siteUrl": "https://anilist.co/staff/168680"
+          },
+          {
+            "id": 140262,
+            "name": "Jodie Blank",
+            "nativeName": null,
+            "language": "German",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n140262-zWOru2zKOTAD.jpg",
+            "siteUrl": "https://anilist.co/staff/140262"
+          },
+          {
+            "id": 313244,
+            "name": "Monika Daukszo",
+            "nativeName": null,
+            "language": "Polish",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n313244-2CaVrnniShBu.jpg",
+            "siteUrl": "https://anilist.co/staff/313244"
+          },
+          {
+            "id": 341462,
+            "name": "Yasemin Ertorun",
+            "nativeName": null,
+            "language": "Turkish",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n341462-eQMX7GES4y9W.jpg",
+            "siteUrl": "https://anilist.co/staff/341462"
+          },
+          {
+            "id": 334484,
+            "name": "Melati Pertiwi Putri",
+            "nativeName": null,
+            "language": "Indonesian",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n334484-IpT3jdsmLhdY.png",
+            "siteUrl": "https://anilist.co/staff/334484"
+          }
+        ]
+      },
+      {
+        "id": 38768,
+        "anilistId": 106223,
+        "malId": 38768,
+        "type": "ANIME",
+        "title": "Black Clover: The All Magic Knights Thanksgiving Festa",
+        "romajiTitle": "Black Clover: All Mahou Kishi Kanshasai",
+        "nativeTitle": "ブラッククローバー オール魔法騎士感謝祭",
+        "format": "SPECIAL",
+        "status": "FINISHED",
+        "seasonYear": 2018,
+        "averageScore": 62,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx106223-TfmLcrFbAPK7.jpg",
+        "coverColor": "#e45d6b",
+        "characterRole": "SUPPORTING",
+        "popularity": 11378,
+        "siteUrl": "https://anilist.co/anime/106223",
+        "voiceActors": [
+          {
+            "id": 118739,
+            "name": "Kana Yuuki",
+            "nativeName": "優木かな",
+            "language": "Japanese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n118739-hIVuGI5fgL5e.png",
+            "siteUrl": "https://anilist.co/staff/118739"
+          },
+          {
+            "id": 120733,
+            "name": "Jill Harris",
+            "nativeName": null,
+            "language": "English",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/120733-oXxfxrusFmps.jpg",
+            "siteUrl": "https://anilist.co/staff/120733"
+          }
+        ]
+      },
+      {
+        "id": 40031,
+        "anilistId": 110318,
+        "malId": 40031,
+        "type": "ANIME",
+        "title": "Squishy! Black Clover",
+        "romajiTitle": "Mugyutto! Black Clover",
+        "nativeTitle": "むぎゅっと！ブラッククローバー",
+        "format": "ONA",
+        "status": "FINISHED",
+        "seasonYear": 2019,
+        "averageScore": 62,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx110318-woH5gOEK638l.jpg",
+        "coverColor": "#f1d6ae",
+        "characterRole": "SUPPORTING",
+        "popularity": 7527,
+        "siteUrl": "https://anilist.co/anime/110318",
+        "voiceActors": [
+          {
+            "id": 118739,
+            "name": "Kana Yuuki",
+            "nativeName": "優木かな",
+            "language": "Japanese",
+            "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n118739-hIVuGI5fgL5e.png",
+            "siteUrl": "https://anilist.co/staff/118739"
+          }
+        ]
+      }
+    ],
+    "mangaAppearances": [
+      {
+        "id": 86337,
+        "anilistId": 86123,
+        "malId": 86337,
+        "type": "MANGA",
+        "title": "Black Clover",
+        "romajiTitle": "Black Clover",
+        "nativeTitle": "ブラッククローバー",
+        "format": "MANGA",
+        "status": "FINISHED",
+        "seasonYear": null,
+        "averageScore": 77,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86123-Ill8uBdtvWrR.png",
+        "coverColor": "#e47828",
+        "characterRole": "MAIN",
+        "popularity": 110803,
+        "siteUrl": "https://anilist.co/manga/86123",
+        "voiceActors": []
+      },
+      {
+        "id": 100561,
+        "anilistId": 100088,
+        "malId": 100561,
+        "type": "MANGA",
+        "title": "Black Clover: Abareushi no Sho",
+        "romajiTitle": "Black Clover: Abareushi no Sho",
+        "nativeTitle": "ブラッククローバー 暴牛の書",
+        "format": "NOVEL",
+        "status": "FINISHED",
+        "seasonYear": null,
+        "averageScore": 66,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx100088-LlOMRaSEhLqC.jpg",
+        "coverColor": "#e4861a",
+        "characterRole": "MAIN",
+        "popularity": 590,
+        "siteUrl": "https://anilist.co/manga/100088",
+        "voiceActors": []
+      },
+      {
+        "id": 112376,
+        "anilistId": 133876,
+        "malId": 112376,
+        "type": "MANGA",
+        "title": "Black Clover SD: Asta on the Road to the Wizard King",
+        "romajiTitle": "Black Clover SD: Asta-kun Mahou Tei e no Michi",
+        "nativeTitle": "ブラッククローバーSD アスタくん魔法帝への道",
+        "format": "MANGA",
+        "status": "FINISHED",
+        "seasonYear": null,
+        "averageScore": 54,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx133876-Aoy5gw58umHn.png",
+        "coverColor": "#f16b35",
+        "characterRole": "MAIN",
+        "popularity": 424,
+        "siteUrl": "https://anilist.co/manga/133876",
+        "voiceActors": []
+      },
+      {
+        "id": 133064,
+        "anilistId": 117983,
+        "malId": 133064,
+        "type": "MANGA",
+        "title": "Black Clover: Yuno no Sho",
+        "romajiTitle": "Black Clover: Yuno no Sho",
+        "nativeTitle": "ブラッククローバー ユノの書",
+        "format": "NOVEL",
+        "status": "FINISHED",
+        "seasonYear": null,
+        "averageScore": 64,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx117983-FSYLYNOYQrdN.png",
+        "coverColor": "#e4d650",
+        "characterRole": "SUPPORTING",
+        "popularity": 472,
+        "siteUrl": "https://anilist.co/manga/117983",
+        "voiceActors": []
+      }
+    ],
+    "voiceActors": [
+      {
+        "id": 118739,
+        "name": "Kana Yuuki",
+        "nativeName": "優木かな",
+        "language": "Japanese",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n118739-hIVuGI5fgL5e.png",
+        "siteUrl": "https://anilist.co/staff/118739",
+        "mediaTitles": [
+          "Black Clover",
+          "Black Clover Season 2",
+          "Black Clover: Sword of the Wizard King",
+          "Black Clover: The All Magic Knights Thanksgiving Festa",
+          "Squishy! Black Clover",
+          "Petit Clover Advance"
+        ]
+      },
+      {
+        "id": 120733,
+        "name": "Jill Harris",
+        "nativeName": null,
+        "language": "English",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/120733-oXxfxrusFmps.jpg",
+        "siteUrl": "https://anilist.co/staff/120733",
+        "mediaTitles": [
+          "Black Clover",
+          "Black Clover Season 2",
+          "Black Clover: Sword of the Wizard King",
+          "Black Clover: The All Magic Knights Thanksgiving Festa"
+        ]
+      },
+      {
+        "id": 182193,
+        "name": "Alicia Vélez",
+        "nativeName": null,
+        "language": "Spanish",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n182193-ccFLirPjaXJi.png",
+        "siteUrl": "https://anilist.co/staff/182193",
+        "mediaTitles": [
+          "Black Clover"
+        ]
+      },
+      {
+        "id": 139004,
+        "name": "Ana Elena Bittencourt",
+        "nativeName": null,
+        "language": "Portuguese",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n139004-ggZWLgqjvmOa.jpg",
+        "siteUrl": "https://anilist.co/staff/139004",
+        "mediaTitles": [
+          "Black Clover",
+          "Black Clover Season 2",
+          "Black Clover: Sword of the Wizard King"
+        ]
+      },
+      {
+        "id": 140262,
+        "name": "Jodie Blank",
+        "nativeName": null,
+        "language": "German",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n140262-zWOru2zKOTAD.jpg",
+        "siteUrl": "https://anilist.co/staff/140262",
+        "mediaTitles": [
+          "Black Clover",
+          "Black Clover: Sword of the Wizard King"
+        ]
+      },
+      {
+        "id": 168680,
+        "name": "Valérie Bachère",
+        "nativeName": null,
+        "language": "French",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n168680-TkphOqU7H3Q1.jpg",
+        "siteUrl": "https://anilist.co/staff/168680",
+        "mediaTitles": [
+          "Black Clover",
+          "Black Clover: Sword of the Wizard King"
+        ]
+      },
+      {
+        "id": 334484,
+        "name": "Melati Pertiwi Putri",
+        "nativeName": null,
+        "language": "Indonesian",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n334484-IpT3jdsmLhdY.png",
+        "siteUrl": "https://anilist.co/staff/334484",
+        "mediaTitles": [
+          "Black Clover: Sword of the Wizard King"
+        ]
+      },
+      {
+        "id": 313244,
+        "name": "Monika Daukszo",
+        "nativeName": null,
+        "language": "Polish",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n313244-2CaVrnniShBu.jpg",
+        "siteUrl": "https://anilist.co/staff/313244",
+        "mediaTitles": [
+          "Black Clover: Sword of the Wizard King"
+        ]
+      },
+      {
+        "id": 234166,
+        "name": "Simona Chirizzi",
+        "nativeName": null,
+        "language": "Italian",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg",
+        "siteUrl": "https://anilist.co/staff/234166",
+        "mediaTitles": [
+          "Black Clover: Sword of the Wizard King"
+        ]
+      },
+      {
+        "id": 341462,
+        "name": "Yasemin Ertorun",
+        "nativeName": null,
+        "language": "Turkish",
+        "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n341462-eQMX7GES4y9W.jpg",
+        "siteUrl": "https://anilist.co/staff/341462",
+        "mediaTitles": [
+          "Black Clover: Sword of the Wizard King"
+        ]
+      }
+    ],
+    "flagshipMedia": {
+      "id": 34572,
+      "anilistId": 97940,
+      "malId": 34572,
+      "type": "ANIME",
+      "title": "Black Clover",
+      "romajiTitle": "Black Clover",
+      "nativeTitle": "ブラッククローバー",
+      "format": "TV",
+      "status": "FINISHED",
+      "seasonYear": 2017,
+      "averageScore": 79,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx97940-fyh8o7gNbha0.png",
+      "coverColor": "#d6c96b",
+      "characterRole": "MAIN",
+      "popularity": 616295,
+      "siteUrl": "https://anilist.co/anime/97940",
+      "voiceActors": [
+        {
+          "id": 118739,
+          "name": "Kana Yuuki",
+          "nativeName": "優木かな",
+          "language": "Japanese",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n118739-hIVuGI5fgL5e.png",
+          "siteUrl": "https://anilist.co/staff/118739"
+        },
+        {
+          "id": 120733,
+          "name": "Jill Harris",
+          "nativeName": null,
+          "language": "English",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/120733-oXxfxrusFmps.jpg",
+          "siteUrl": "https://anilist.co/staff/120733"
+        },
+        {
+          "id": 182193,
+          "name": "Alicia Vélez",
+          "nativeName": null,
+          "language": "Spanish",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n182193-ccFLirPjaXJi.png",
+          "siteUrl": "https://anilist.co/staff/182193"
+        },
+        {
+          "id": 139004,
+          "name": "Ana Elena Bittencourt",
+          "nativeName": null,
+          "language": "Portuguese",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n139004-ggZWLgqjvmOa.jpg",
+          "siteUrl": "https://anilist.co/staff/139004"
+        },
+        {
+          "id": 168680,
+          "name": "Valérie Bachère",
+          "nativeName": null,
+          "language": "French",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n168680-TkphOqU7H3Q1.jpg",
+          "siteUrl": "https://anilist.co/staff/168680"
+        },
+        {
+          "id": 140262,
+          "name": "Jodie Blank",
+          "nativeName": null,
+          "language": "German",
+          "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n140262-zWOru2zKOTAD.jpg",
+          "siteUrl": "https://anilist.co/staff/140262"
+        }
+      ]
+    }
+  },
+  "lore": {
+    "characterId": 123283,
+    "qid": "Q110904202",
+    "malCharacterId": 127141,
+    "abilities": [],
+    "equipment": [],
+    "occupations": [],
+    "affiliations": [
+      "Black Bulls"
+    ],
+    "ranks": [],
+    "clans": [],
+    "creators": [],
+    "mentors": [],
+    "students": [],
+    "eyeColor": null,
+    "hairColor": null,
+    "height": null,
+    "weight": null,
+    "originPlace": null,
+    "universe": null,
+    "wikipediaTitle": "Noelle Silva",
+    "malFavorites": null,
+    "galleryImages": []
+  },
+  "contentHash": "8422cbccfbcb51a5"
+}
