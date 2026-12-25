@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-24T13:09:31.602Z",
-  "updatedAt": "2026-12-25T01:16:10.665Z",
+  "updatedAt": "2026-12-25T13:00:47.224Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -37,13 +37,13 @@
     "averageScore": 74,
     "meanScore": 74,
     "malScore": 7.36,
-    "malRank": 2908,
-    "malPopularityRank": 2634,
-    "malMembers": 91396,
-    "malScoringUsers": 27121,
-    "popularity": 91396,
+    "malRank": 2909,
+    "malPopularityRank": 2624,
+    "malMembers": 91968,
+    "malScoringUsers": 27918,
+    "popularity": 91968,
     "favourites": 1167,
-    "trending": 124,
+    "trending": 97,
     "genres": [
       "Action",
       "Comedy",
@@ -629,5 +629,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "2477418d9948206e"
+  "contentHash": "17f433ea261df412"
 }
