@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-28T15:57:39.774Z",
-  "updatedAt": "2026-12-24T13:10:03.682Z",
+  "updatedAt": "2026-12-25T01:16:25.452Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -40,12 +40,12 @@
     "meanScore": 84,
     "malScore": 8.41,
     "malRank": 230,
-    "malPopularityRank": 1115,
-    "malMembers": 262832,
-    "malScoringUsers": 60254,
-    "popularity": 262832,
-    "favourites": 3904,
-    "trending": 92,
+    "malPopularityRank": 1112,
+    "malMembers": 263398,
+    "malScoringUsers": 61251,
+    "popularity": 263398,
+    "favourites": 3919,
+    "trending": 99,
     "genres": [
       "Drama",
       "Historical",
@@ -351,7 +351,7 @@
     "streamingEpisodes": [
       {
         "title": "Episode 1 - Locusts",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/v2k4Nj11mnVwyUhqktOmYr3E4yV.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/v2k4Nj11mnVwyUhqktOmYr3E4yV.jpg",
         "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
         "site": "Crunchyroll",
         "overview": "A locust plague is looming, and mysteriously, a book on insects belonging to the Shi clan appears.",
@@ -363,7 +363,7 @@
       },
       {
         "title": "Episode 2 - The Fire-Rat Cloak",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/7DRz65EauLk7RL1MD5x2fhMLG2V.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/7DRz65EauLk7RL1MD5x2fhMLG2V.jpg",
         "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
         "site": "Crunchyroll",
         "overview": "An interesting cloak points Maomao's imagination towards international politics.",
@@ -375,7 +375,7 @@
       },
       {
         "title": "Episode 3 - Let Them Eat Cake",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/6qGra1rXcn4V6tWwgeo5O7vuOMI.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/6qGra1rXcn4V6tWwgeo5O7vuOMI.jpg",
         "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
         "site": "Crunchyroll",
         "overview": "Maomao treats a sick girl, but food poisoning and malnutrition are not the true problems that need solving.",
@@ -387,7 +387,7 @@
       },
       {
         "title": "Episode 4 - The Last Volume",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/n0nwtYSLA4ylr7XaqUBrKT4MtHH.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/n0nwtYSLA4ylr7XaqUBrKT4MtHH.jpg",
         "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
         "site": "Crunchyroll",
         "overview": "Trying to track down the missing final book, Maomao visits Suirei, who is now living with Ah-Duo.",
@@ -399,7 +399,7 @@
       },
       {
         "title": "Episode 5 - The White-Snake Immortal",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/8se2jeVA9b18GWm1jWK2yHkazL6.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/8se2jeVA9b18GWm1jWK2yHkazL6.jpg",
         "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
         "site": "Crunchyroll",
         "overview": "Maomao's stepbrother Lahan takes her to a popular show that may be more than just entertainment.",
@@ -411,7 +411,7 @@
       },
       {
         "title": "Episode 6 - The Paper Village",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/9mbKCTqtUyN7GtnElVn43hnl1Ac.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/9mbKCTqtUyN7GtnElVn43hnl1Ac.jpg",
         "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
         "site": "Crunchyroll",
         "overview": "Maomao needs to find someone to cover for her while she goes on a trip with Jinshi. A good candidate turns up.",
@@ -423,7 +423,7 @@
       },
       {
         "title": "Episode 7 - The Bet",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/am0uxr8HBLMqfRScjgO9PKX2jCj.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/am0uxr8HBLMqfRScjgO9PKX2jCj.jpg",
         "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
         "site": "Crunchyroll",
         "overview": "As paper makers and farmers hold discussions, Maomao and Jinshi notice something unusual.",
@@ -435,7 +435,7 @@
       },
       {
         "title": "Episode 8 - Hemp and Folk Religion",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/wx4DaUHyzr4bySRmxFST8L0rQB5.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/wx4DaUHyzr4bySRmxFST8L0rQB5.jpg",
         "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
         "site": "Crunchyroll",
         "overview": "Maomao, Jinshi, and Basen continue their journey west, but they aren't the only ones heading that way.",
@@ -447,7 +447,7 @@
       },
       {
         "title": "Episode 9 - Problems Accumulate",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/mSEE2BpQdT7uKKSV1mJrcXtZBMM.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/mSEE2BpQdT7uKKSV1mJrcXtZBMM.jpg",
         "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
         "site": "Crunchyroll",
         "overview": "Maomao arrives at the Western Capital and gets a first look at the political tension taking place there.",
@@ -459,7 +459,7 @@
       },
       {
         "title": "Episode 10 - The Western Capital",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/7QuFUpDZxCp9HioDXmbDMnGuepq.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/7QuFUpDZxCp9HioDXmbDMnGuepq.jpg",
         "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
         "site": "Crunchyroll",
         "overview": "Maomao attends banquets at the Western Capital. Both good food and suspicious conspiracies exist there.",
@@ -471,7 +471,7 @@
       },
       {
         "title": "Episode 11 - The Banquet",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/sUFwfiSj5i2q3iXjOeI0iMaXhbL.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/sUFwfiSj5i2q3iXjOeI0iMaXhbL.jpg",
         "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
         "site": "Crunchyroll",
         "overview": "Maomao and Lahan speak to the emissary from Shaoh. Many of the issues worrying Maomao seem to pile together.",
@@ -483,7 +483,7 @@
       },
       {
         "title": "Episode 12 - The Imperial Brother and the Princess of La",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/nZIK7XiE5Iz8YwSKOf5vTT75o96.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/nZIK7XiE5Iz8YwSKOf5vTT75o96.jpg",
         "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
         "site": "Crunchyroll",
         "overview": "Maomao is reminded by Jinshi that she too is a candidate in his search for a wife.",
@@ -1891,5 +1891,5 @@
       ]
     }
   },
-  "contentHash": "a9894b43b0f5bce3"
+  "contentHash": "184561f3bff23bf3"
 }
