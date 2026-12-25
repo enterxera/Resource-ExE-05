@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-24T13:10:26.496Z",
-  "updatedAt": "2026-12-24T13:10:26.496Z",
+  "updatedAt": "2026-12-25T01:16:47.775Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -36,14 +36,14 @@
     "duration": 24,
     "averageScore": 83,
     "meanScore": 82,
-    "malScore": 8.27,
-    "malRank": 367,
-    "malPopularityRank": 2343,
-    "malMembers": 108733,
-    "malScoringUsers": 35438,
-    "popularity": 108733,
-    "favourites": 1496,
-    "trending": 63,
+    "malScore": 8.26,
+    "malRank": 376,
+    "malPopularityRank": 2331,
+    "malMembers": 109393,
+    "malScoringUsers": 35891,
+    "popularity": 109393,
+    "favourites": 1515,
+    "trending": 82,
     "genres": [
       "Adult Cast",
       "Drama",
@@ -51,7 +51,7 @@
       "Seinen"
     ],
     "source": "MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1565/160885l.jpg",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1565/160885l.webp",
     "heroPoster": "https://image.tmdb.org/t/p/w500/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
     "coverColor": "#93281a",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
@@ -178,7 +178,7 @@
     "characters": [
       {
         "characterId": 305110,
-        "characterName": "Toshirou Kamiya",
+        "characterName": "Toushirou Kamiya",
         "characterNative": "神谷トーシロー",
         "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b305110-5RzUuMq295FD.png",
         "role": "MAIN",
@@ -301,7 +301,7 @@
     "streamingEpisodes": [
       {
         "title": "Episode 1 - Red Spider Lily",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/tlbKVi5hlgxVpH9KG1wFC5eExkl.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/tlbKVi5hlgxVpH9KG1wFC5eExkl.jpg",
         "url": "https://www.netflix.com/title/81991076",
         "site": "Netflix",
         "overview": "It's been 100 years since the world felt sunlight. Toshiro, fleeing poverty and a violent mother, decides to transflorate his body for 10 million yen.",
@@ -313,7 +313,7 @@
       },
       {
         "title": "Episode 2 - Sapphire Berry",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/aw8hVmWzYGcyRynU7FfvpitrODf.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/aw8hVmWzYGcyRynU7FfvpitrODf.jpg",
         "url": "https://www.netflix.com/title/81991076",
         "site": "Netflix",
         "overview": "On his first day at Transflora Medical, Toshiro takes on a case: a pianist searching for her father's spiriflor. Her intentions aren't what they seem.",
@@ -325,7 +325,7 @@
       },
       {
         "title": "Episode 3 - Liriope",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/t2nSYjmoyldl6eFSr61j65ZZWno.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/t2nSYjmoyldl6eFSr61j65ZZWno.jpg",
         "url": "https://www.netflix.com/title/81991076",
         "site": "Netflix",
         "overview": "With anti-transfloration tensions rising and a killer on the loose, Yomiko turns to Toshiro for help. But he's consumed by how little time he has left.",
@@ -337,7 +337,7 @@
       },
       {
         "title": "Episode 4 - Lotus",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/1dTQ7vM3x1aTU6Tvpxe317s0Zfv.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/1dTQ7vM3x1aTU6Tvpxe317s0Zfv.jpg",
         "url": "https://www.netflix.com/title/81991076",
         "site": "Netflix",
         "overview": "Toshiro joins the hunt for Ivy, driven by revenge. Meanwhile, a struggling father is drawn into the anti-transfloration movement for his daughter's sake.",
@@ -349,7 +349,7 @@
       },
       {
         "title": "Episode 5 - Uncaria rhynchophylla",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/kGiQn2B1bKm04F1sQxyPJlBIiXR.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/kGiQn2B1bKm04F1sQxyPJlBIiXR.jpg",
         "url": "https://www.netflix.com/title/81991076",
         "site": "Netflix",
         "overview": "Akira and Kanaeno are down. Toshiro braces for death — but Ivy doesn't kill him. Instead, it speaks. \"That person took my sister.\" The voice is a child's.",
@@ -361,7 +361,7 @@
       },
       {
         "title": "Episode 6 - Anemone",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/hCbOR3KReyslUM6GwmeOgQMGh79.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/hCbOR3KReyslUM6GwmeOgQMGh79.jpg",
         "url": "https://www.netflix.com/title/81991076",
         "site": "Netflix",
         "overview": "Following Ivy's mention of \"the Parade,\" Toshiro ventures into Paupertown — and discovers a ritual of sacrifice designed to keep the system alive.",
@@ -373,7 +373,7 @@
       },
       {
         "title": "Episode 7 - Forget-me-not",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/5H7Go6sbCm90gYTUJr3aQ6Abql5.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/5H7Go6sbCm90gYTUJr3aQ6Abql5.jpg",
         "url": "https://www.netflix.com/title/81991076",
         "site": "Netflix",
         "overview": "Clearing Transflora Medical's name means proving Ivy wasn't part of it. But as Toshiro and Yomiko dig, it becomes harder to believe in the system.",
@@ -385,7 +385,7 @@
       },
       {
         "title": "Episode 8 - Tansy",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/j3WQp8unPsd2J0ZT847qg0XDg2l.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/j3WQp8unPsd2J0ZT847qg0XDg2l.jpg",
         "url": "https://www.netflix.com/title/81991076",
         "site": "Netflix",
         "overview": "As Hikasa launches his anti-transfloration party, Yomiko devises a bold ambush to capture one of his men. But will it lead them to the proof they need?",
@@ -397,7 +397,7 @@
       },
       {
         "title": "Episode 9 - Fish Mint",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/yg41OGQMdLP8On7oJcDT82yJN4g.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/yg41OGQMdLP8On7oJcDT82yJN4g.jpg",
         "url": "https://www.netflix.com/title/81991076",
         "site": "Netflix",
         "overview": "The protests at the Transfloration Board are nearing a breaking point. Yomiko's gamble: forge a document and draw out the mastermind behind Ivy.",
@@ -409,7 +409,7 @@
       },
       {
         "title": "Episode 10 - Gentian",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/zBn5GosAyG78v74IYAxNIw3O6Ek.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/zBn5GosAyG78v74IYAxNIw3O6Ek.jpg",
         "url": "https://www.netflix.com/title/81991076",
         "site": "Netflix",
         "overview": "Everything falls apart. Akira is captured, the document seized — and an unexpected face suddenly appears. Meanwhile, Yomiko makes her move.",
@@ -421,7 +421,7 @@
       },
       {
         "title": "Episode 11 - Ivy",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/phlfTBf5Cc3yIt2KMUddjPKWe3E.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/phlfTBf5Cc3yIt2KMUddjPKWe3E.jpg",
         "url": "https://www.netflix.com/title/81991076",
         "site": "Netflix",
         "overview": "Shielding Yomiko in the half-destroyed train, Toshiro makes contact with Ivy and is pulled into the painful memories of the child trapped inside.",
@@ -433,7 +433,7 @@
       },
       {
         "title": "Episode 12 - Passion Flower",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/b0Hq7wk8BwmapmrI7PdBHhvsgr6.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/b0Hq7wk8BwmapmrI7PdBHhvsgr6.jpg",
         "url": "https://www.netflix.com/title/81991076",
         "site": "Netflix",
         "overview": "As a life-and-death fight rages, Mukuru asks Toshiro for friendship. Meanwhile, Yomiko makes a deal with Kudai and learns the truth behind transfloration.",
@@ -477,5 +477,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "bbfa233b997e89e9"
+  "contentHash": "bb756be7256e3608"
 }
