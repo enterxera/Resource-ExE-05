@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": true,
   "createdAt": "2026-11-28T15:37:39.821Z",
-  "updatedAt": "2026-12-25T01:17:02.868Z",
+  "updatedAt": "2026-12-25T13:01:31.369Z",
   "completeness": {
     "episodeCount": 13,
     "episodeStillsCount": 13,
@@ -38,12 +38,12 @@
     "meanScore": 88,
     "malScore": 8.9,
     "malRank": 23,
-    "malPopularityRank": 1435,
-    "malMembers": 200826,
-    "malScoringUsers": 32700,
-    "popularity": 200826,
+    "malPopularityRank": 1433,
+    "malMembers": 201073,
+    "malScoringUsers": 32855,
+    "popularity": 201073,
     "favourites": 4543,
-    "trending": 71,
+    "trending": 61,
     "genres": [
       "Action",
       "Fantasy",
@@ -61,7 +61,7 @@
     "nextAiringEpisode": {
       "airingAt": 1798293600,
       "episode": 13,
-      "timeUntilAiring": 132181
+      "timeUntilAiring": 89913
     },
     "siteUrl": "https://myanimelist.net/anime/61967",
     "tags": [
@@ -1553,5 +1553,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "aba9ae1f013a6962"
+  "contentHash": "069e11abc65c943e"
 }
