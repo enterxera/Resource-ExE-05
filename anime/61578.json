@@ -1,0 +1,516 @@
+{
+  "schemaVersion": 1,
+  "malId": 61578,
+  "anilistId": 191656,
+  "status": "RELEASING",
+  "isComplete": false,
+  "createdAt": "2026-12-25T13:01:46.023Z",
+  "updatedAt": "2026-12-25T13:01:46.023Z",
+  "completeness": {
+    "episodeCount": 12,
+    "episodeStillsCount": 11,
+    "episodeOverviewsCount": 11,
+    "providersCount": 3,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 61578,
+    "idMal": 61578,
+    "anilistId": 191656,
+    "title": "Even the Student Council Has Its Holes!",
+    "romajiTitle": "Seitokai ni mo Ana wa Aru!",
+    "nativeTitle": "生徒会にも穴はある！",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/bKvyj38ZrE7KWWh5iwQfc8jvm3k.png",
+    "format": "TV",
+    "status": "RELEASING",
+    "description": "Ume Mizunoe is a literary prodigy: he consistently earns perfect scores and even wins awards in Japanese literature. Unfortunately for him, he is utterly incompetent when it comes to mathematics and science. To improve Ume's academic record and increase his chances of receiving a favorable recommendation in the future, his homeroom teacher, Satomi Hiratsuka, throws him into the student council as its new secretary.\n\nMuch to Ume's surprise, each and every member of the student council seems to have their screws loose! The president is a closet pervert, the treasurer is feared for her intimidating presence, the public relations officer is a troublemaker who loves getting under people's skin, and the general affairs officer is a tiny, catlike girl. Nevertheless, Ume gradually finds an odd sense of belonging among these questionable misfits, making every new shenanigan unforgettable.\n\n[Written by MAL Rewrite]",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 12,
+    "duration": 24,
+    "averageScore": 79,
+    "meanScore": 76,
+    "malScore": 7.85,
+    "malRank": 1071,
+    "malPopularityRank": 2313,
+    "malMembers": 110371,
+    "malScoringUsers": 17087,
+    "popularity": 110371,
+    "favourites": 1366,
+    "trending": 52,
+    "genres": [
+      "Comedy",
+      "Ecchi",
+      "School",
+      "Shounen"
+    ],
+    "source": "4_KOMA_MANGA",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1877/160134l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/lpjQKu1KfceCLeO8ga71gwJMieg.jpg",
+    "coverColor": "#5dbbe4",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg 780w, https://image.tmdb.org/t/p/w1280/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg 1280w",
+    "studios": [
+      "Passione"
+    ],
+    "nextAiringEpisode": {
+      "airingAt": 1798299000,
+      "episode": 12,
+      "timeUntilAiring": 95298
+    },
+    "siteUrl": "https://myanimelist.net/anime/61578",
+    "tags": [
+      {
+        "name": "School Club",
+        "rank": 100
+      },
+      {
+        "name": "Slapstick",
+        "rank": 94
+      },
+      {
+        "name": "School",
+        "rank": 89
+      },
+      {
+        "name": "Primarily Teen Cast",
+        "rank": 87
+      },
+      {
+        "name": "Nudity",
+        "rank": 82
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 82
+      },
+      {
+        "name": "Mixed Gender Harem",
+        "rank": 76
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 76
+      }
+    ],
+    "trailer": {
+      "id": "VTRVLnzhl90",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/VTRVLnzhl90/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 175936,
+        "role": "Original Creator",
+        "name": "Muchimaro",
+        "nativeName": "むちまろ"
+      },
+      {
+        "id": 103584,
+        "role": "Director",
+        "name": "Naoyuki Tatsuwa",
+        "nativeName": "龍輪直征"
+      },
+      {
+        "id": 114175,
+        "role": "Series Composition",
+        "name": "Masahiro Yokotani",
+        "nativeName": "横谷昌宏"
+      },
+      {
+        "id": 122455,
+        "role": "Character Design",
+        "name": "Ryou Imamura",
+        "nativeName": "今村亮"
+      },
+      {
+        "id": 209606,
+        "role": "Title Logo Design",
+        "name": "Daiju Asami",
+        "nativeName": "浅見ダイジュ"
+      },
+      {
+        "id": 214408,
+        "role": "Main Animator",
+        "name": "Kay Yu",
+        "nativeName": "ケイユウ"
+      },
+      {
+        "id": 407037,
+        "role": "Main Animator",
+        "name": "kona ming",
+        "nativeName": "こなみんぐ"
+      },
+      {
+        "id": 262754,
+        "role": "Main Animator",
+        "name": "Asatoshi Oki",
+        "nativeName": "沖浅利"
+      },
+      {
+        "id": 227318,
+        "role": "Main Animator",
+        "name": "mockingbird",
+        "nativeName": null
+      },
+      {
+        "id": 362310,
+        "role": "Main Animator",
+        "name": "SanzashiAme",
+        "nativeName": "さんざし飴"
+      },
+      {
+        "id": 407036,
+        "role": "Main Animator",
+        "name": "Chongji",
+        "nativeName": "虫几"
+      },
+      {
+        "id": 120067,
+        "role": "Art Director",
+        "name": "Hiromichi Itou",
+        "nativeName": "伊東広道"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 341615,
+        "characterName": "Tan Otori",
+        "characterNative": "尾鳥綻",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b341615-VCzI33FKuOh2.png",
+        "role": "MAIN",
+        "voiceActorName": "Hiyori Kouno",
+        "voiceActorNative": "河野ひより",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n128640-A4tzr5vUxui9.png"
+      },
+      {
+        "characterId": 341616,
+        "characterName": "Ume Mizunoe",
+        "characterNative": "水之江梅",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b341616-5RI8Jt7YGB2N.png",
+        "role": "MAIN",
+        "voiceActorName": "Shougo Sakata",
+        "voiceActorNative": "坂田将吾",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n158510-QDmd7dD9Rg89.jpg"
+      },
+      {
+        "characterId": 341617,
+        "characterName": "Satomi Hiratsuka",
+        "characterNative": "平塚敏深",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b341617-qCDvscbcRvw9.png",
+        "role": "MAIN",
+        "voiceActorName": "Yumi Uchiyama",
+        "voiceActorNative": "内山夕実",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n106784-reDoHBLWxi7J.jpg"
+      },
+      {
+        "characterId": 341618,
+        "characterName": "Arisu Terui",
+        "characterNative": "照井有栖",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b341618-ncQmryl6AkoG.png",
+        "role": "MAIN",
+        "voiceActorName": "Shizuka Ishigami",
+        "voiceActorNative": "石上静香",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n118738-60gKflxjl80c.png"
+      },
+      {
+        "characterId": 341619,
+        "characterName": "Hisako Kotobuki",
+        "characterNative": "古都吹寿子",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b341619-irH1BudkznnF.png",
+        "role": "MAIN",
+        "voiceActorName": "Haruka Shiraishi",
+        "voiceActorNative": "白石晴香",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n112629-U0y9a5Z9ogfk.png"
+      },
+      {
+        "characterId": 341620,
+        "characterName": "Komaro Michinoku",
+        "characterNative": "陸奥こまろ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b341620-TGw3xF74c124.png",
+        "role": "MAIN",
+        "voiceActorName": "Miyu Tomita",
+        "voiceActorNative": "富田美憂",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119518-vZN7TPy12iuu.png"
+      },
+      {
+        "characterId": 341621,
+        "characterName": "Zaizen Batsunosuke",
+        "characterNative": "罰之介財前",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b341621-xCbyVFKyyE3c.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Hiromu Mineta",
+        "voiceActorNative": "峯田大夢",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n161538-kZMXIRWAgF0U.png"
+      },
+      {
+        "characterId": 386008,
+        "characterName": "Wani Janome",
+        "characterNative": "蛇目わに",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b386008-KZGYOGed8X2a.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yuuko Iida",
+        "voiceActorNative": "飯田友子",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n116245-DozCPj4pmXQB.png"
+      },
+      {
+        "characterId": 411985,
+        "characterName": "Manamir Bluegarall",
+        "characterNative": "マーナミア=ブルーガラル",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b411985-agr46tb5siHV.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Hina Natsume",
+        "voiceActorNative": "夏目妃菜",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n259585-53oyqIYUaYM9.jpg"
+      },
+      {
+        "characterId": 412355,
+        "characterName": "Shou Mizunoe",
+        "characterNative": "水之江松",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b412355-Ymy5xSjJ0X8v.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Rena Maeda",
+        "voiceActorNative": "前田玲奈",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n112101-nOHhohG1NHb9.jpg"
+      },
+      {
+        "characterId": 412637,
+        "characterName": "Kouki Kuze",
+        "characterNative": "久世こうき",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b412637-ZLJqXCTSlL1k.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yuu Kobayashi",
+        "voiceActorNative": "小林ゆう",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95034-AwobjrcmkMi9.png"
+      },
+      {
+        "characterId": 412640,
+        "characterName": "Touka Kyan",
+        "characterNative": "喜屋武桃佳",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b412640-R7Nx8Y3diBTk.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Haruna Terada",
+        "voiceActorNative": "寺田晴名",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n184384-QinvS8qINxeo.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - Even High School Boys Have Their Holes… / Ume Takes Responsibility",
+        "thumbnail": "https://image.tmdb.org/t/p/original/8mwGjt5COkuTWPvu307HxNYRe1E.jpg",
+        "url": "https://www.bilibili.tv/en/media/2433041",
+        "site": "Bilibili",
+        "overview": "Ume Mizunoe joins the student council so he doesn't have to repeat a year, but everyone there has such unique personalities. He nervously starts working there and gets thrown around by the council's strong personalities!",
+        "runtime": 24,
+        "airingAt": 1791072000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - Savior Tan / The Seven Mysteries of the Academy and the Council’s Night Patrol / Komaro Is Here!",
+        "thumbnail": "https://image.tmdb.org/t/p/original/eHvSM57hE07nFUnq7aeK2aYX41w.jpg",
+        "url": "https://www.bilibili.tv/en/media/2433041",
+        "site": "Bilibili",
+        "overview": "Ume drops by the student council room as he takes care of something early in the morning. He then finds a young girl covered in blood slumped over a desk! And it seems the girl has become quite attached to Ume!?",
+        "runtime": 24,
+        "airingAt": 1791676800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - Pool Cleaning and the Swimsuit Episode / I’m Happy for You",
+        "thumbnail": "https://image.tmdb.org/t/p/original/AuNDMinFYPeiI0kje2lggPGakiQ.jpg",
+        "url": "https://www.bilibili.tv/en/media/2433041",
+        "site": "Bilibili",
+        "overview": "When Ume gets home, he finds a suspicious figure—who turns out to be none other than his sister, Sho Mizunoe! Sho, Arisu, and Komaro engage in a who-knows-Ume-more one-upping battle. What's going on here!?",
+        "runtime": 24,
+        "airingAt": 1792281600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - Komaro and Her Suggestion Box / Terui-senpai’s Secret / Koki-chan and the Light Music Club / Rendezvous in the Gym Storage Room!!",
+        "thumbnail": "https://image.tmdb.org/t/p/original/bovL8nJ9p66gGkh9JlHKPKewtkF.jpg",
+        "url": "https://www.bilibili.tv/en/media/2433041",
+        "site": "Bilibili",
+        "overview": "The student council receives a complaint from the British tea ceremony club that the nearby music club is too noisy. It's not the instruments causing the noise, but something a bit more sensual!?",
+        "runtime": 24,
+        "airingAt": 1792886400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 5 - The Student Council’s Bonding Retreat!! / Operation Ume Tan-Tan! / Ume Shares His Umbrella",
+        "thumbnail": "https://image.tmdb.org/t/p/original/y7z912TEqLT92V5tzVsg81SFTz4.jpg",
+        "url": "https://www.bilibili.tv/en/media/2433041",
+        "site": "Bilibili",
+        "overview": "Ume and Tan sneak around to study Arisu, whose true nature remains a bit of a mystery. When they see an opening and rummage through Arisu's things, she suddenly comes back out of nowhere! What are they going to do now!?",
+        "runtime": 24,
+        "airingAt": 1793491200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 6 - Lost in the Moment / Ume and Hiratsuka-sensei / A Day in Komaro’s Life",
+        "thumbnail": "https://image.tmdb.org/t/p/original/g1FKcBY33Gf505v2zgljPNTU53Q.jpg",
+        "url": "https://www.bilibili.tv/en/media/2433041",
+        "site": "Bilibili",
+        "overview": "As a thank-you for their help, the student council joins the British tea ceremony club for one of their activities. Hisako finishes up in the restroom, and she tries to go back to her seat but is unable to open the toilet stall door!?",
+        "runtime": 24,
+        "airingAt": 1794096000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 7 - Komaro’s Challenge",
+        "thumbnail": "https://image.tmdb.org/t/p/original/cHM7uUYuctrjwww5D5DL2NY0zJz.jpg",
+        "url": "https://www.bilibili.tv/en/media/2433041",
+        "site": "Bilibili",
+        "overview": "There's a comment in the suggestion box! After seeing the suggestion, Komaro suggests selling affordable rice balls for the students. The student council moves to fulfill Komaro's and the students' wishes!",
+        "runtime": 24,
+        "airingAt": 1794700800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 8 - A Day in Satomi’s Life / Cleanup Duty and Boobs / Get Well Soon! / Ume’s Playboy Allegations / Tan’s Scheme / Cold Alone, Warm Together",
+        "thumbnail": "https://image.tmdb.org/t/p/original/A0xJkHckzAGj0dZ1MKGz0kOgXC4.jpg",
+        "url": "https://www.bilibili.tv/en/media/2433041",
+        "site": "Bilibili",
+        "overview": "On a cold winter day, Tan manages to fleece Ume out of some money under the pretense of giving him a hand warmer! Arisu sees this and thinks there's something more to the story, so she and Ume start to follow Tan around!",
+        "runtime": 24,
+        "airingAt": 1795305600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 9 - Komaro and the Zoo / Arisu in No-Bra-Land",
+        "thumbnail": "https://image.tmdb.org/t/p/original/wZJGzxE7UwdJNIWVd21fgDUbDrm.jpg",
+        "url": "https://www.bilibili.tv/en/media/2433041",
+        "site": "Bilibili",
+        "overview": "Arisu goes to school without wearing a bra because of a mistake her mom made. Unfortunately for Arisu, Tan messes with her too! To punish Arisu, they play \"hit-the-xxx!\"",
+        "runtime": 24,
+        "airingAt": 1796515200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 10 - Komaro and a Taste of Ramen / Komaro’s First Part-Time Job / Hisako’s True Feelings",
+        "thumbnail": "https://image.tmdb.org/t/p/original/5AYBUUds3wi7HWs3rJv6u8ofW0a.jpg",
+        "url": "https://www.bilibili.tv/en/media/2433041",
+        "site": "Bilibili",
+        "overview": "Komaro decides to start a part-time job. She heads to the interview full of motivation, taking Ume and Arisu's advice to heart. Maybe with a little too much motivation…everything now descends unexpectedly into chaos!?",
+        "runtime": 24,
+        "airingAt": 1797120000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 11 - The Student Council's Summer Beach Trip!",
+        "thumbnail": "https://image.tmdb.org/t/p/original/d1pbjWFqotVf1IvN2TPybOpM3u1.jpg",
+        "url": "https://www.bilibili.tv/en/media/2433041",
+        "site": "Bilibili",
+        "overview": "The long-awaited summer vacation! The student council decides to go on an overnight beach trip together! They thought they would change into their swimsuits and head to the sea, but it seems something's strange about Hisako!?",
+        "runtime": 24,
+        "airingAt": 1797724800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 12 - Welcome Back!",
+        "thumbnail": null,
+        "url": "https://www.bilibili.tv/en/media/2433041",
+        "site": "Bilibili",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": 1798299000,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "170563-Bilibili TV",
+        "site": "Bilibili TV",
+        "displayName": "Bilibili",
+        "url": "https://www.bilibili.tv/en/media/2433041",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#00A1D6",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/119-NCwGvCjFADGQ.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      },
+      {
+        "id": "170564-iQ",
+        "site": "iQ",
+        "displayName": "iQIYI",
+        "url": "https://www.iq.com/album/28ki6pjn6a1",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#00CC36",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/122-EPBJ2E0oPt5C.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      },
+      {
+        "id": "170224-OceanVeil",
+        "site": "OceanVeil",
+        "displayName": "OceanVeil",
+        "url": "https://oceanveil.net/anime_titles/542",
+        "accessTier": "subscription",
+        "tierLabel": "Subscription",
+        "color": "#00D0D3",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/249-CFCxdC7MiNX3.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "4_KOMA_MANGA",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "df82b272759890c2"
+}
