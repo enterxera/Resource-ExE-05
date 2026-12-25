@@ -1,0 +1,922 @@
+{
+  "schemaVersion": 1,
+  "malId": 52480,
+  "anilistId": 152677,
+  "status": "RELEASING",
+  "isComplete": true,
+  "createdAt": "2026-12-25T16:08:11.060Z",
+  "updatedAt": "2026-12-25T16:08:11.060Z",
+  "completeness": {
+    "episodeCount": 13,
+    "episodeStillsCount": 12,
+    "episodeOverviewsCount": 12,
+    "providersCount": 1,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": true,
+    "watchOrderStepsCount": 2,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 52480,
+    "idMal": 52480,
+    "anilistId": 152677,
+    "title": "The Detective Is Already Dead Season 2",
+    "romajiTitle": "Tantei wa Mou, Shindeiru. Season 2",
+    "nativeTitle": "探偵はもう、死んでいる。Season2",
+    "titleLogo": "/api/img?url=https%3A%2F%2Fartworks.thetvdb.com%2Fbanners%2Fv4%2Fseries%2F397197%2Fclearlogo%2F612180a703bd0.png",
+    "format": "TV",
+    "status": "RELEASING",
+    "description": "Second season of Tantei wa Mou, Shindeiru.",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 13,
+    "duration": 24,
+    "averageScore": 67,
+    "meanScore": 67,
+    "malScore": 6.71,
+    "malRank": 6791,
+    "malPopularityRank": 3084,
+    "malMembers": 70703,
+    "malScoringUsers": 3298,
+    "popularity": 70703,
+    "favourites": 3298,
+    "trending": 0,
+    "genres": [
+      "Comedy",
+      "Detective",
+      "Mystery",
+      "Romance"
+    ],
+    "source": "LIGHT_NOVEL",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1475/162292l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/gob5oouCFv74rO3MaVAm3hKqc7r.jpg",
+    "coverColor": null,
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/aqETSDXdeYqcD1PPd2WBfeWtoct.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/aqETSDXdeYqcD1PPd2WBfeWtoct.jpg 780w, https://image.tmdb.org/t/p/w1280/aqETSDXdeYqcD1PPd2WBfeWtoct.jpg 1280w",
+    "studios": [
+      "ENGI"
+    ],
+    "nextAiringEpisode": {
+      "airingAt": 1798633800,
+      "episode": 13,
+      "timeUntilAiring": 418912
+    },
+    "siteUrl": "https://myanimelist.net/anime/52480",
+    "tags": [
+      {
+        "name": "Heterosexual",
+        "rank": 73
+      },
+      {
+        "name": "Detective",
+        "rank": 72
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 66
+      },
+      {
+        "name": "Aliens",
+        "rank": 50
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 50
+      },
+      {
+        "name": "Idol",
+        "rank": 20
+      }
+    ],
+    "trailer": {
+      "id": "8AnNxEp733c",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/8AnNxEp733c/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 155454,
+        "role": "Original Story",
+        "name": "Nigojuu",
+        "nativeName": "二語十"
+      },
+      {
+        "id": 155453,
+        "role": "Original Character Design",
+        "name": "Umibouzu",
+        "nativeName": "うみぼうず"
+      },
+      {
+        "id": 133642,
+        "role": "Director",
+        "name": "Manabu Kurihara",
+        "nativeName": "栗原学"
+      },
+      {
+        "id": 104540,
+        "role": "Series Composition",
+        "name": "Hitomi Mieno",
+        "nativeName": "三重野瞳"
+      },
+      {
+        "id": 177097,
+        "role": "Character Design",
+        "name": "Yousuke Itou",
+        "nativeName": "伊藤陽祐"
+      },
+      {
+        "id": 190637,
+        "role": "Art Design",
+        "name": "Haruka Miyada",
+        "nativeName": "宮田遥可"
+      },
+      {
+        "id": 196319,
+        "role": "Color Design",
+        "name": "Eiko Nishi",
+        "nativeName": "西栄子"
+      },
+      {
+        "id": 165109,
+        "role": "Director of Photography",
+        "name": "Ayumi Itakura",
+        "nativeName": "板倉あゆみ"
+      },
+      {
+        "id": 200502,
+        "role": "Director of Photography",
+        "name": "Yuusuke Yamamoto",
+        "nativeName": "山本雄介"
+      },
+      {
+        "id": 191093,
+        "role": "CG Producer",
+        "name": "Satoshi Iijima",
+        "nativeName": "飯島哲"
+      },
+      {
+        "id": 223992,
+        "role": "CG Director",
+        "name": "Shouta Tsukuda",
+        "nativeName": "佃将太"
+      },
+      {
+        "id": 119893,
+        "role": "Sound Director",
+        "name": "Nobuyuki Abe",
+        "nativeName": "阿部信行"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 161741,
+        "characterName": "Kimihiko Kimizuka",
+        "characterNative": "君塚君彦",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b161741-vkQIscqFltd9.png",
+        "role": "MAIN",
+        "voiceActorName": "Shin Nagai",
+        "voiceActorNative": "長井新",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n179356-zeJyNLpS8Kil.jpg"
+      },
+      {
+        "characterId": 161742,
+        "characterName": "Siesta",
+        "characterNative": "シエスタ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b161742-5YJ759FUsZNf.png",
+        "role": "MAIN",
+        "voiceActorName": "Saki Miyashita",
+        "voiceActorNative": "宮下早紀",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n126572-5ni2qLZWAGMz.jpg"
+      },
+      {
+        "characterId": 161743,
+        "characterName": "Nagisa Natsunagi",
+        "characterNative": "夏凪渚",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b161743-D8umYK2UVPpq.png",
+        "role": "MAIN",
+        "voiceActorName": "Ayana Taketatsu",
+        "voiceActorNative": "竹達彩奈",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n101996-7GM2C37RembP.jpg"
+      },
+      {
+        "characterId": 161745,
+        "characterName": "Yui Saikawa",
+        "characterNative": "斎川唯",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b161745-iVz7gcANtusW.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kanon Takao",
+        "voiceActorNative": "高尾奏音",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n132283-a9A6RV0PrULQ.jpg"
+      },
+      {
+        "characterId": 161746,
+        "characterName": "Charlotte Arisaka Anderson",
+        "characterNative": "シャーロット・有坂・アンダーソン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b161746-gUSOUzmS6wwA.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Saho Shirasu",
+        "voiceActorNative": "白砂沙帆",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n205010-aKqMPkF9Aj3f.jpg"
+      },
+      {
+        "characterId": 205011,
+        "characterName": "Chameleon",
+        "characterNative": "カメレオン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b205011-S6tv5XYSK0GO.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Takehito Koyasu",
+        "voiceActorNative": "子安武人",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95160-jWevcH7BmfE1.jpg"
+      },
+      {
+        "characterId": 205012,
+        "characterName": "Koumori",
+        "characterNative": "コウモリ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b205012-zaeEb3mKnEHp.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yoshitsugu Matsuoka",
+        "voiceActorNative": "松岡禎丞",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n106817-mioGQjbTWWQ6.png"
+      },
+      {
+        "characterId": 230268,
+        "characterName": "Alicia",
+        "characterNative": "アリシア",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b230268-mmXwCmfWRFY8.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Maria Naganawa",
+        "voiceActorNative": "長縄まりあ",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n118923-bYbaw5gwD25l.png"
+      },
+      {
+        "characterId": 230273,
+        "characterName": "Fubi Kase",
+        "characterNative": "加瀬風靡",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b230273-b9GLcL6HZBJ8.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Mai Fuchigami",
+        "voiceActorNative": "渕上舞",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n104593-8CAR16KSIqYE.jpg"
+      },
+      {
+        "characterId": 230274,
+        "characterName": "Scarlet",
+        "characterNative": "スカーレット",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b230274-Nfe95Iwco8nv.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Nobuhiko Okamoto",
+        "voiceActorNative": "岡本信彦",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95270-LqNIF238L59u.png"
+      },
+      {
+        "characterId": 236533,
+        "characterName": "Stephen Bluefield",
+        "characterNative": "スティーブン・ブルーフィールド",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b236533-e1kQilUFH9G8.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Junji Majima",
+        "voiceActorNative": "間島淳司",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95820-5Fuosf1ljdSc.png"
+      },
+      {
+        "characterId": 236534,
+        "characterName": "Mia Whitlock",
+        "characterNative": "ミア・ホイットロック",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b236534-MSclO7cHX2r4.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Akari Komiyama",
+        "voiceActorNative": "小宮山あかり",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n404432-m8seXJODsSA1.jpg"
+      },
+      {
+        "characterId": 242718,
+        "characterName": "Hel",
+        "characterNative": "ヘル",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b242718-IITxnrhe6qxK.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yumiri Hanamori",
+        "voiceActorNative": "花守ゆみり",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n116543-ugu1HZWiQkqi.jpg"
+      },
+      {
+        "characterId": 245625,
+        "characterName": "Rose Bennett",
+        "characterNative": "ローズ・ベネット",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b245625-ZqZVx6RZCZKl.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Aya Hisakawa",
+        "voiceActorNative": "久川綾",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95080-7dOAcrnsSghI.jpg"
+      },
+      {
+        "characterId": 264617,
+        "characterName": "Seed",
+        "characterNative": "Seed",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b264617-h02i5aXEBFh7.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Hiroki Yasumoto",
+        "voiceActorNative": "安元洋貴",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95025-LGHr4VufmfCc.jpg"
+      },
+      {
+        "characterId": 284677,
+        "characterName": "Olivia",
+        "characterNative": "オリビア",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b284677-M9m8IFUCurue.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yurina Amami",
+        "voiceActorNative": "天海由梨奈",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n162030-C2qHFnngFjgn.jpg"
+      },
+      {
+        "characterId": 406666,
+        "characterName": "Noches",
+        "characterNative": "ノーチェス",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b406666-zbcf1nWSggRh.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Saki Miyashita",
+        "voiceActorNative": "宮下早紀",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n126572-5ni2qLZWAGMz.jpg"
+      },
+      {
+        "characterId": 280371,
+        "characterName": "Iroha Kazama",
+        "characterNative": "風真いろは",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b280371-gWb3yX04258R.png",
+        "role": "BACKGROUND",
+        "voiceActorName": "Iroha Kazama",
+        "voiceActorNative": "風真いろは",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n280372-ogVOWDelQRmc.png"
+      }
+    ],
+    "relations": [
+      {
+        "id": 46471,
+        "relationType": "PREQUEL",
+        "title": "The Detective Is Already Dead",
+        "format": "TV",
+        "episodes": 12,
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1843/115815l.webp"
+      }
+    ],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - To See You Once More",
+        "thumbnail": "https://image.tmdb.org/t/p/original/cRGnY53etSQkpHi3o6p8xEAjIkd.jpg",
+        "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
+        "site": "Crunchyroll",
+        "overview": "Kimihiko and his friends are kidnapped as they go to visit Siesta's grave.",
+        "runtime": 24,
+        "airingAt": 1791331200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - A Story of That Day No One Knows",
+        "thumbnail": "https://image.tmdb.org/t/p/original/7nY4snj9mPlWTTcGjSTMkDuKDVa.jpg",
+        "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
+        "site": "Crunchyroll",
+        "overview": "Siesta is gone, but Kimihiko and his friends must uncover a new mystery tied to her legacy.",
+        "runtime": 24,
+        "airingAt": 1791936000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - An Easy Way to Support Your Favorite by Being an Idol Producer",
+        "thumbnail": "https://image.tmdb.org/t/p/original/indy2MmFLvOcupKJlsDCo5zRHe6.jpg",
+        "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
+        "site": "Crunchyroll",
+        "overview": "Saikawa comes to Kimizuka and asks him to be her producer.",
+        "runtime": 24,
+        "airingAt": 1792540800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - What We, the Living, Can Do",
+        "thumbnail": "https://image.tmdb.org/t/p/original/1qyVPToMbapW5OzS7pEncQrzIS5.jpg",
+        "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
+        "site": "Crunchyroll",
+        "overview": "Scarlet and Bat attempt to recruit Yui.",
+        "runtime": 24,
+        "airingAt": 1793145600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 5 - That Was Their Final Answer",
+        "thumbnail": "https://image.tmdb.org/t/p/original/44zoaCKpwS3CcW7YLzuAQWznCPQ.jpg",
+        "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
+        "site": "Crunchyroll",
+        "overview": "Kimizuka battles Charlotte and Fuubi to protect Nagisa.",
+        "runtime": 24,
+        "airingAt": 1793750400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 6 - Guardian of the World",
+        "thumbnail": "https://image.tmdb.org/t/p/original/a8OGYNV6FbqbUeCoR1Fz8r8Nlmw.jpg",
+        "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
+        "site": "Crunchyroll",
+        "overview": "Kimizuka and Nagisa travel to look for a clue that Siesta left behind, while Charl and Yui train.",
+        "runtime": 24,
+        "airingAt": 1794355200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 7 - Searching for a Single Future",
+        "thumbnail": "https://image.tmdb.org/t/p/original/5O5814vYZaCU6EsyqjlK16xV5rO.jpg",
+        "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
+        "site": "Crunchyroll",
+        "overview": "Kimizuka meets Mia Whitlock, a girl who can see the future.",
+        "runtime": 24,
+        "airingAt": 1794960000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 8 - On a Moonlit Night, You Make a Vow",
+        "thumbnail": "https://image.tmdb.org/t/p/original/bMneO2yMgVLwg8g70Di5PMZ5Qk1.jpg",
+        "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
+        "site": "Crunchyroll",
+        "overview": "Bat helps Saikawa as Kimihiko goes in search of answers at Siesta's old home.",
+        "runtime": 24,
+        "airingAt": 1795564800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 9 - Acting Detective",
+        "thumbnail": "https://image.tmdb.org/t/p/original/cTwc0TpuiKjuNc4Q5DTP2zaqIM7.jpg",
+        "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
+        "site": "Crunchyroll",
+        "overview": "Kimihiko and his friends corner Seed in an underground building.",
+        "runtime": 24,
+        "airingAt": 1796169600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 10 - The Great Detective Vows Twice",
+        "thumbnail": "https://image.tmdb.org/t/p/original/7PKbcbOXKoswyh91051K1lqT47Y.jpg",
+        "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
+        "site": "Crunchyroll",
+        "overview": "Kimihiko goes to stop Seed for good.",
+        "runtime": 24,
+        "airingAt": 1796774400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 11 - The Unlucky Prince and the Happy Swallow",
+        "thumbnail": "https://image.tmdb.org/t/p/original/dyfmPZwZBF2fNistgQBsvCDEL6T.jpg",
+        "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
+        "site": "Crunchyroll",
+        "overview": "Hel, Siesta, and Kimihiko try to stop Seed from taking over the world.",
+        "runtime": 24,
+        "airingAt": 1797379200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 12 - Scales of Justice",
+        "thumbnail": "https://image.tmdb.org/t/p/original/ctfoRyUbGA6JPTy2CoJspRDPoxy.jpg",
+        "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
+        "site": "Crunchyroll",
+        "overview": "Siesta and Kimizuka attend a meeting of the Tuners to find a way to wake Natsunagi.",
+        "runtime": 24,
+        "airingAt": 1797984000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 13 - That Is My \"To Live\"",
+        "thumbnail": null,
+        "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
+        "site": "Crunchyroll",
+        "overview": null,
+        "runtime": 47,
+        "airingAt": 1798633800,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "168634-Crunchyroll",
+        "site": "Crunchyroll",
+        "displayName": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#F88B24",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [
+      {
+        "id": 62964,
+        "idMal": 62964,
+        "anilistId": 202381,
+        "title": "Killed again, Mr. Detective.",
+        "romajiTitle": "Mata Korosarete Shimatta no desu ne, Tantei-sama",
+        "nativeTitle": "また殺されてしまったのですね、探偵様",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "Sakuya Otsuki is the son of a legendary detective, working to follow in his father's footsteps with his assistant, Lilithea. However, something's different about this high-school sleuth. Wherever he goes, he always manages to get himself entangled in his cases—as a murder victim! When Sakuya is tasked to infiltrate a luxury cruise ship, he finds himself killed once again. But every time he reopens his eyes, Lilithea is there by his side, ready to help him get to the bottom of the mystery…\n\n(Source: Yen Press)",
+        "season": "SPRING",
+        "seasonYear": 2026,
+        "episodes": 12,
+        "duration": 24,
+        "averageScore": 60,
+        "meanScore": 60,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 19340,
+        "favourites": 196,
+        "trending": 1,
+        "genres": [
+          "Mystery",
+          "Psychological",
+          "Supernatural"
+        ],
+        "source": "LIGHT_NOVEL",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202381-bxgyUXGtGtZj.jpg",
+        "heroPoster": null,
+        "coverColor": null,
+        "bannerImage": null,
+        "bannerSrcSet": null,
+        "studios": [
+          "LIDENFILMS"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/62964"
+      },
+      {
+        "id": 31716,
+        "idMal": 31716,
+        "anilistId": 21382,
+        "title": "Rewrite",
+        "romajiTitle": "Rewrite",
+        "nativeTitle": "Rewrite",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "Rewrite is set in the fictional city Kazamatsuri, where treeplanting and afforestation have caused the city to become overgrown with trees and flowers in much the same way that other cities are filled by buildings. However, while most of the city appears to be rural, there are many traditional city elements as well. While set in a modern setting, the city also gives off a strange sense of nostalgia.\n\nTennouji Kotarou lives here. He's a high school student who has the ability to rewrite his own body; he can become stronger and faster at any time he chooses. He investigates supernatural mysteries with five girls from his school.\n\n(Source: VNDB)\n\nNote: The first episode aired with a runtime of 48 minutes as opposed to the standard 24 minute long episode.",
+        "season": "SUMMER",
+        "seasonYear": 2016,
+        "episodes": 13,
+        "duration": 26,
+        "averageScore": 62,
+        "meanScore": 62,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 50098,
+        "favourites": 493,
+        "trending": 2,
+        "genres": [
+          "Drama",
+          "Mystery",
+          "Romance",
+          "Slice of Life",
+          "Supernatural"
+        ],
+        "source": "VISUAL_NOVEL",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21382-bBJghvjTP8Dr.jpg",
+        "heroPoster": null,
+        "coverColor": "#5daee4",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21382-WylQ6DZFuGLK.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "8-bit"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/31716"
+      },
+      {
+        "id": 5081,
+        "idMal": 5081,
+        "anilistId": 5081,
+        "title": "Bakemonogatari",
+        "romajiTitle": "Bakemonogatari",
+        "nativeTitle": "化物語",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "First season of the Monogatari Series, part 1/6. Contains the arcs Hitagi Crab, Mayoi Snail, Suruga Monkey, Nadeko Snake, and Tsubasa Cat from the Bakemonogatari light novels.\n\nThanks to Meme Oshino, Koyomi Araragi, a high school student, is able to remain a human after coming across a female vampire... However, since the incident, Koyomi seems to meet girls who have an apparition-related issue. Hitagi Senjougahara doesn’t weigh anything, Suruga Kanbaru’s right arm becomes like that of a monkey’s, and a young girl, Mayoi, cannot find her way home no matter how many times she tries. Koyomi, a Mr. Nice Guy, ends up helping each and every girl solve her problem with the help of Meme Oshino.\n\n(Source: Aniplex)\n\nNote: Only the first 12 episodes were broadcast on television; the remaining three episodes were distributed on the anime's website between November 3, 2009, and June 25, 2010.",
+        "season": "SUMMER",
+        "seasonYear": 2009,
+        "episodes": 15,
+        "duration": 24,
+        "averageScore": 82,
+        "meanScore": 82,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 352472,
+        "favourites": 18699,
+        "trending": 10,
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Mystery",
+          "Psychological",
+          "Romance",
+          "Supernatural"
+        ],
+        "source": "LIGHT_NOVEL",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx5081-9GocceQ5Z865.jpg",
+        "heroPoster": null,
+        "coverColor": "#4393e4",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n5081-0Zcn5GOFYHMc.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "Shaft"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/5081"
+      },
+      {
+        "id": 37450,
+        "idMal": 37450,
+        "anilistId": 101291,
+        "title": "Rascal Does Not Dream of Bunny Girl Senpai",
+        "romajiTitle": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
+        "nativeTitle": "青春ブタ野郎はバニーガール先輩の夢を見ない",
+        "titleLogo": null,
+        "format": "TV",
+        "status": "FINISHED",
+        "description": "There's a rumor about a mysterious phenomenon called \"puberty syndrome.\" For example, Sakuta Azusagawa is a high school student who suddenly sees a bunny girl appear in front of him. The girl is actually a girl named Mai Sakurajima, who is Sakuta's upperclassman who is also a famous actress who has gone on hiatus from the entertainment industry. For some reason, the people around Mai cannot see her bunny-girl figure. Sakuta sets out to solve this mystery, and as he spends time with Mai, he learns her secret feelings. Other heroines who have \"puberty syndrome\" start to appear in front of Sakuta.\n\n(Source: Anime News Network)",
+        "season": "FALL",
+        "seasonYear": 2018,
+        "episodes": 13,
+        "duration": 25,
+        "averageScore": 81,
+        "meanScore": 81,
+        "malScore": null,
+        "malRank": null,
+        "malPopularityRank": null,
+        "malMembers": null,
+        "malScoringUsers": null,
+        "popularity": 600080,
+        "favourites": 32796,
+        "trending": 15,
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Mystery",
+          "Psychological",
+          "Romance",
+          "Supernatural"
+        ],
+        "source": "LIGHT_NOVEL",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx101291-wfEdgPqtfU0l.jpg",
+        "heroPoster": null,
+        "coverColor": "#0d43f1",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n101291-fqIUvQ6apEtD.jpg",
+        "bannerSrcSet": null,
+        "studios": [
+          "CloverWorks"
+        ],
+        "nextAiringEpisode": null,
+        "siteUrl": "https://myanimelist.net/anime/37450"
+      }
+    ],
+    "themeSongs": {
+      "openings": [],
+      "endings": []
+    },
+    "sourceMaterial": {
+      "source": "LIGHT_NOVEL",
+      "title": "The Detective is Already Dead",
+      "format": "NOVEL",
+      "status": "RELEASING",
+      "volumes": null,
+      "chapters": null,
+      "malId": 128721
+    },
+    "ageRating": null,
+    "externalLinks": [
+      {
+        "site": "Official Site",
+        "url": "https://tanmoshi-anime.jp/Season2/",
+        "category": "official"
+      },
+      {
+        "site": "X (Twitter)",
+        "url": "https://twitter.com/tanteiwamou_",
+        "category": "social"
+      },
+      {
+        "site": "MyAnimeList",
+        "url": "https://myanimelist.net/anime/52480",
+        "category": "info"
+      }
+    ],
+    "awards": [],
+    "editorialSynopsis": {
+      "summary": "Blending character-driven humor and twisting puzzle-box storytelling, The Detective Is Already Dead Season 2 stands out within Fall 2026 as a compelling television anime series. Centered around Kimihiko Kimizuka, Siesta, and Nagisa Natsunagi, the narrative explores key motifs such as heterosexual, detective, and male protagonist, adapting an acclaimed light novel series for the screen.",
+      "productionBrief": "Animated by ENGI with direction by Manabu Kurihara and series composition from Hitomi Mieno, the production spans a single-cour structure spanning 13 episodes at roughly 24 minutes each. It holds steady genre following with a 67% average rating across 70,703 tracked viewers and 3,298 community favorites.",
+      "watchOrderGuide": "Watch Order Note: Catch up with \"The Detective Is Already Dead\" prior to starting The Detective Is Already Dead Season 2 so returning character arcs and world events carry full weight.",
+      "highlights": [
+        "Primary Profile: Comedy · Detective · Mystery",
+        "Animation Studio: ENGI",
+        "Key Focus Cast: Kimihiko Kimizuka, Siesta, Nagisa Natsunagi",
+        "Series Continuity: Direct sequel / continuation of The Detective Is Already Dead"
+      ],
+      "generatedBy": "EnterXEra Editorial Engine"
+    }
+  },
+  "watchOrder": {
+    "animeId": 52480,
+    "anchorMalId": 52480,
+    "anchorAnilistId": 152677,
+    "franchiseTitle": "The Detective Is Already Dead",
+    "isStandalone": false,
+    "ordersDiffer": false,
+    "defaultOrder": "release",
+    "attachedViaParentTitle": null,
+    "releaseOrder": [
+      {
+        "id": 46471,
+        "anilistId": 128712,
+        "malId": 46471,
+        "stepNumber": 1,
+        "parallelLabel": null,
+        "title": "The Detective Is Already Dead",
+        "romajiTitle": "Tantei wa Mou, Shindeiru.",
+        "format": "TV",
+        "status": "FINISHED",
+        "episodes": 12,
+        "duration": 24,
+        "season": "SUMMER",
+        "seasonYear": 2021,
+        "startYear": 2021,
+        "startMonth": 7,
+        "startDay": 4,
+        "averageScore": 61,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx128712-AlVwHbrugvj6.jpg",
+        "siteUrl": "https://myanimelist.net/anime/46471",
+        "isCurrent": false,
+        "isUpcoming": false,
+        "relationToCurrent": "Start Here"
+      },
+      {
+        "id": 52480,
+        "anilistId": 152677,
+        "malId": 52480,
+        "stepNumber": 2,
+        "parallelLabel": null,
+        "title": "The Detective Is Already Dead Season 2",
+        "romajiTitle": "Tantei wa Mou, Shindeiru. Season 2",
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": 13,
+        "duration": 24,
+        "season": "FALL",
+        "seasonYear": 2026,
+        "startYear": 2026,
+        "startMonth": 10,
+        "startDay": 7,
+        "averageScore": 69,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png",
+        "siteUrl": "https://myanimelist.net/anime/52480",
+        "isCurrent": true,
+        "isUpcoming": false,
+        "relationToCurrent": "Current Entry"
+      }
+    ],
+    "chronologicalOrder": [
+      {
+        "id": 46471,
+        "anilistId": 128712,
+        "malId": 46471,
+        "stepNumber": 1,
+        "parallelLabel": null,
+        "title": "The Detective Is Already Dead",
+        "romajiTitle": "Tantei wa Mou, Shindeiru.",
+        "format": "TV",
+        "status": "FINISHED",
+        "episodes": 12,
+        "duration": 24,
+        "season": "SUMMER",
+        "seasonYear": 2021,
+        "startYear": 2021,
+        "startMonth": 7,
+        "startDay": 4,
+        "averageScore": 61,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx128712-AlVwHbrugvj6.jpg",
+        "siteUrl": "https://myanimelist.net/anime/46471",
+        "isCurrent": false,
+        "isUpcoming": false,
+        "relationToCurrent": "Start Here"
+      },
+      {
+        "id": 52480,
+        "anilistId": 152677,
+        "malId": 52480,
+        "stepNumber": 2,
+        "parallelLabel": null,
+        "title": "The Detective Is Already Dead Season 2",
+        "romajiTitle": "Tantei wa Mou, Shindeiru. Season 2",
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": 13,
+        "duration": 24,
+        "season": "FALL",
+        "seasonYear": 2026,
+        "startYear": 2026,
+        "startMonth": 10,
+        "startDay": 7,
+        "averageScore": 69,
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png",
+        "siteUrl": "https://myanimelist.net/anime/52480",
+        "isCurrent": true,
+        "isUpcoming": false,
+        "relationToCurrent": "Current Entry"
+      }
+    ],
+    "movies": [],
+    "ovas": [],
+    "onas": [
+      {
+        "id": 49510,
+        "anilistId": 151987,
+        "malId": 49510,
+        "title": "The Detective Is Already Dead Mini Anime",
+        "romajiTitle": "Tantei wa Mou, Shindeiru. Mini Anime",
+        "format": "ONA",
+        "status": "FINISHED",
+        "episodes": 5,
+        "duration": 2,
+        "seasonYear": 2021,
+        "averageScore": 60,
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1467/116797l.jpg",
+        "relationType": "ONA",
+        "relatedToTitle": "The Detective Is Already Dead",
+        "isCurrent": false,
+        "inMainOrder": false
+      }
+    ],
+    "specials": [],
+    "sideStories": [],
+    "alternatives": [],
+    "summaries": [
+      {
+        "id": 49510,
+        "anilistId": 151987,
+        "malId": 49510,
+        "title": "The Detective Is Already Dead Mini Anime",
+        "romajiTitle": "Tantei wa Mou, Shindeiru. Mini Anime",
+        "format": "ONA",
+        "status": "FINISHED",
+        "episodes": 5,
+        "duration": 2,
+        "seasonYear": 2021,
+        "averageScore": 60,
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1467/116797l.jpg",
+        "relationType": "ONA",
+        "relatedToTitle": "The Detective Is Already Dead",
+        "isCurrent": false,
+        "inMainOrder": false
+      }
+    ],
+    "companions": []
+  },
+  "seasonEpisodes": {},
+  "contentHash": "b6f9b41a9de9d351"
+}
