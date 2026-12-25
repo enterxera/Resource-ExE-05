@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "malId": 59217,
+  "anilistId": 178972,
+  "status": "FINISHED",
+  "isComplete": false,
+  "createdAt": "2026-12-25T01:17:25.027Z",
+  "updatedAt": "2026-12-25T01:17:25.027Z",
+  "completeness": {
+    "episodeCount": 1,
+    "episodeStillsCount": 1,
+    "episodeOverviewsCount": 1,
+    "providersCount": 1,
+    "hasTitleLogo": false,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 59217,
+    "idMal": 59217,
+    "anilistId": 178972,
+    "title": "Grotesqqque",
+    "romajiTitle": "Grotesqqque",
+    "nativeTitle": "GROTESQQQUE-グロテスク-",
+    "titleLogo": null,
+    "format": "MOVIE",
+    "status": "FINISHED",
+    "description": "The film features three distinct segments, each with its own unique setting and premise, blending together into a single cohesive anthology. The first segment, titled Æliens, follows an alien girl who teams up with a space agency civil servant on a frantic search for friends.\n\nFollowing that is Yoroshiku★Shoujo, a chaotic battle royale narrative that centers on a group of girls competing in a fierce game known as \"Queen of Butterfly.\"\n\nThe final story, Nocturn: En Cette Nuit Grotesque, chronicles the journey of a pureblood vampire and three girls who managed to survive by becoming infected after she fed on them.",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 3,
+    "duration": 34,
+    "averageScore": 73,
+    "meanScore": 74,
+    "malScore": 7.31,
+    "malRank": 3146,
+    "malPopularityRank": 5757,
+    "malMembers": 19558,
+    "malScoringUsers": 454,
+    "popularity": 19558,
+    "favourites": 159,
+    "trending": 55,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama",
+      "Sci-Fi",
+      "Slice of Life",
+      "Supernatural"
+    ],
+    "source": "ORIGINAL",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1865/158895l.jpg",
+    "heroPoster": "https://cdn.myanimelist.net/images/anime/1865/158895l.jpg",
+    "coverColor": "#f1e40d",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/mKUCCoBntwXt0WpSxoAhgFpV71b.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/mKUCCoBntwXt0WpSxoAhgFpV71b.jpg 780w, https://image.tmdb.org/t/p/w1280/mKUCCoBntwXt0WpSxoAhgFpV71b.jpg 1280w",
+    "studios": [
+      "CloverWorks"
+    ],
+    "nextAiringEpisode": null,
+    "siteUrl": "https://myanimelist.net/anime/59217",
+    "tags": [
+      {
+        "name": "Anthology",
+        "rank": 96
+      },
+      {
+        "name": "Found Family",
+        "rank": 80
+      },
+      {
+        "name": "Gyaru",
+        "rank": 79
+      },
+      {
+        "name": "Video Games",
+        "rank": 79
+      },
+      {
+        "name": "Monster Girl",
+        "rank": 79
+      },
+      {
+        "name": "Aliens",
+        "rank": 79
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 79
+      },
+      {
+        "name": "Vampire",
+        "rank": 79
+      }
+    ],
+    "trailer": {
+      "id": "s4dAQP5MlCs",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/s4dAQP5MlCs/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 104029,
+        "role": "Original Character Design",
+        "name": "Atsushi Nishigori",
+        "nativeName": "錦織敦史"
+      },
+      {
+        "id": 104029,
+        "role": "Director",
+        "name": "Atsushi Nishigori",
+        "nativeName": "錦織敦史"
+      },
+      {
+        "id": 225502,
+        "role": "Art Director",
+        "name": "Tomoyuki Arima",
+        "nativeName": "有馬トモユキ"
+      },
+      {
+        "id": 104353,
+        "role": "Color Design",
+        "name": "Kazuko Nakashima",
+        "nativeName": "中島和子"
+      },
+      {
+        "id": 142580,
+        "role": "Editing",
+        "name": "Akinori  Mishima",
+        "nativeName": "三嶋章紀"
+      },
+      {
+        "id": 168264,
+        "role": "Sound Director",
+        "name": "Daiki Yamaki",
+        "nativeName": "八巻大樹"
+      },
+      {
+        "id": 225515,
+        "role": "Music Producer",
+        "name": "Yousuke Hasegawa",
+        "nativeName": "長谷川洋輔"
+      },
+      {
+        "id": 403382,
+        "role": "Music Producer",
+        "name": "Tetsuya Iwasaki",
+        "nativeName": "岩崎哲也"
+      },
+      {
+        "id": 190858,
+        "role": "Production Desk",
+        "name": "Mizuki Yamamoto",
+        "nativeName": "山元瑞生"
+      },
+      {
+        "id": 307945,
+        "role": "2D Works",
+        "name": "Mana Watanabe",
+        "nativeName": "渡邉まな"
+      },
+      {
+        "id": 109031,
+        "role": "Planning",
+        "name": "Atsuhiro Iwakami",
+        "nativeName": "岩上敦宏"
+      },
+      {
+        "id": 134809,
+        "role": "Planning",
+        "name": "Akira Shimizu",
+        "nativeName": "清水暁"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 403373,
+        "characterName": "Elien Hoshigi",
+        "characterNative": "星戯英理杏",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b403373-s8q5k5SWc3Yp.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Kana Ichinose",
+        "voiceActorNative": "市ノ瀬加那",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n124390-03LHel2XSFel.png"
+      },
+      {
+        "characterId": 404635,
+        "characterName": "Kento Kunikura",
+        "characterNative": "國蔵謙人",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b404635-yzpXekL9VwFE.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Gen Hoshino",
+        "voiceActorNative": "星野源",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n115206-gx51TeG6gvJf.jpg"
+      },
+      {
+        "characterId": 404636,
+        "characterName": "Nanashi",
+        "characterNative": "名無し",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b404636-67wAAa6W0tqO.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Ikumi Hasegawa",
+        "voiceActorNative": "長谷川育美",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n132768-r4FwpBpHnRtZ.png"
+      },
+      {
+        "characterId": 404637,
+        "characterName": "STELLA",
+        "characterNative": "ステラ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b404637-3ruZ70jsTn2T.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Sara Minami",
+        "voiceActorNative": "南沙良",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/default.jpg"
+      },
+      {
+        "characterId": 404640,
+        "characterName": "Ayame",
+        "characterNative": "アヤメ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b404640-4kfkFJ9rwqFY.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Nagi Inoue",
+        "voiceActorNative": "井上和",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n404650-LSz0dVNlHrv1.jpg"
+      },
+      {
+        "characterId": 404644,
+        "characterName": "Shion",
+        "characterNative": "シオン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b404644-MfVFVjw5V9in.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Aruno Nakanishi",
+        "voiceActorNative": "中西アルノ",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n404649-f4EzNHWXGStI.jpg"
+      },
+      {
+        "characterId": 404645,
+        "characterName": "Canna",
+        "characterNative": "カンナ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b404645-rbbjS7lP5hFm.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Nao Tomisato",
+        "voiceActorNative": "冨里奈央",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n404652-A9ywOq4YPTgu.jpg"
+      },
+      {
+        "characterId": 404646,
+        "characterName": "Momo",
+        "characterNative": "モモ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b404646-MyYoNNU90tmY.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Miku Ichinose",
+        "voiceActorNative": "一ノ瀬美空",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n404651-unYX5xkdKMDs.jpg"
+      },
+      {
+        "characterId": 404638,
+        "characterName": "Hikarin",
+        "characterNative": "ヒカリン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b404638-Ktw1r7JW5sb9.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Saori Hayami",
+        "voiceActorNative": "早見沙織",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95869-qCQ0EaWpq1QT.png"
+      },
+      {
+        "characterId": 404639,
+        "characterName": "Sword",
+        "characterNative": "ソード",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b404639-Se6XYi6CCvZN.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Chika Anzai",
+        "voiceActorNative": "安済知佳",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n106030-oz4RUJZ3D9v9.png"
+      },
+      {
+        "characterId": 404641,
+        "characterName": "Papico",
+        "characterNative": "ぱぴこ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b404641-jCsR8qfRCZnn.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Rumi Ookubo",
+        "voiceActorNative": "大久保瑠美",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n107041-ZqPloXZhcuQw.jpg"
+      },
+      {
+        "characterId": 404642,
+        "characterName": "GORGEOUS☆MIKA",
+        "characterNative": "ゴージャス☆MIKA",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b404642-veEWP2uYH0RZ.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Maaya Uchida",
+        "voiceActorNative": "内田真礼",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n108639-LLrR4WptCh5s.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - GROTESQQQUE",
+        "thumbnail": "https://image.tmdb.org/t/p/original/mKUCCoBntwXt0WpSxoAhgFpV71b.jpg",
+        "url": "https://www.netflix.com/title/83185761",
+        "site": "Netflix",
+        "overview": "An alien and a civil servant search for friends, girls clash in a wild battle royal and a vampire roams a dead world in this three-part anime anthology.",
+        "runtime": 104,
+        "airingAt": null,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "176163-Netflix",
+        "site": "Netflix",
+        "displayName": "Netflix",
+        "url": "https://www.netflix.com/title/83185761",
+        "accessTier": "subscription",
+        "tierLabel": "Subscription",
+        "color": "#E50914",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/10-rVGPom8RCiwH.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "ORIGINAL",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "b67326b278833a1a"
+}
