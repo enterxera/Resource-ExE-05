@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-29T04:45:53.006Z",
-  "updatedAt": "2026-12-24T13:09:48.486Z",
+  "updatedAt": "2026-12-25T01:16:40.367Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -36,14 +36,14 @@
     "duration": 24,
     "averageScore": 70,
     "meanScore": 70,
-    "malScore": 6.99,
-    "malRank": 5025,
-    "malPopularityRank": 3116,
-    "malMembers": 69277,
-    "malScoringUsers": 8700,
-    "popularity": 69277,
-    "favourites": 560,
-    "trending": 123,
+    "malScore": 7,
+    "malRank": 4969,
+    "malPopularityRank": 3110,
+    "malMembers": 69739,
+    "malScoringUsers": 9657,
+    "popularity": 69739,
+    "favourites": 570,
+    "trending": 87,
     "genres": [
       "Action",
       "Fantasy",
@@ -51,8 +51,8 @@
       "Time Travel"
     ],
     "source": "WEB_MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1740/160052l.jpg",
-    "heroPoster": "https://cdn.myanimelist.net/images/anime/1740/160052l.jpg",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1740/160052l.webp",
+    "heroPoster": "https://cdn.myanimelist.net/images/anime/1740/160052l.webp",
     "coverColor": "#f19328",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg",
     "bannerSrcSet": "https://image.tmdb.org/t/p/w780/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg 780w, https://image.tmdb.org/t/p/w1280/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg 1280w",
@@ -233,7 +233,7 @@
     "streamingEpisodes": [
       {
         "title": "Episode 1 - Into the Shadow",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/eUVjpJOjKIzof4v2jpAjVWKHpiS.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/eUVjpJOjKIzof4v2jpAjVWKHpiS.jpg",
         "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
         "site": "Crunchyroll",
         "overview": "Desir and the others counterattack Esteban in the Shadow World's Evernatten to correct mistakes in history.",
@@ -245,7 +245,7 @@
       },
       {
         "title": "Episode 2 - Judgment",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/qlsynqFZga28Wis2q3sT2hkwUxC.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/qlsynqFZga28Wis2q3sT2hkwUxC.jpg",
         "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
         "site": "Crunchyroll",
         "overview": "Having solved the conflict with Esteban, Desir and the others now must solve the refugee crisis.",
@@ -257,7 +257,7 @@
       },
       {
         "title": "Episode 3 - Yellow Ocean",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/wXFuA7q9sgiQhFlkI2FFgSeuEnW.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/wXFuA7q9sgiQhFlkI2FFgSeuEnW.jpg",
         "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
         "site": "Crunchyroll",
         "overview": "Desir and his party visit Prillecha Kingdom to do special training for the Yellow Ocean Championship.",
@@ -269,7 +269,7 @@
       },
       {
         "title": "Episode 4 - Beginning",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/dOVcn2eDLCWChHGqnOspJwaTJ9E.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/dOVcn2eDLCWChHGqnOspJwaTJ9E.jpg",
         "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
         "site": "Crunchyroll",
         "overview": "While Romantica, Pram, and Azest advance in the championship, a man in a crow mask attacks the castle.",
@@ -281,7 +281,7 @@
       },
       {
         "title": "Episode 5 - Error",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/rhYfALuA75fidn4iOGgDw2lvYQm.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/rhYfALuA75fidn4iOGgDw2lvYQm.jpg",
         "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
         "site": "Crunchyroll",
         "overview": "Desir and his team confront Batour, Talka, and Sharina, who seem to work under the Crow Mask.",
@@ -293,7 +293,7 @@
       },
       {
         "title": "Episode 6 - Arch Wizard",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/y2CiwnwGoHAIBkIsL2ff7sPT9Zy.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/y2CiwnwGoHAIBkIsL2ff7sPT9Zy.jpg",
         "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
         "site": "Crunchyroll",
         "overview": "Dadeinuf appears out of nowhere, and the Crow Mask attacks Desir and the others.",
@@ -305,7 +305,7 @@
       },
       {
         "title": "Episode 7 - Awakening",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/qSbxGylXkQUKYQRrc8ld27e05GZ.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/qSbxGylXkQUKYQRrc8ld27e05GZ.jpg",
         "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
         "site": "Crunchyroll",
         "overview": "Desir faces the Crow Mask, and Zod clashes against Dadeinuf. Then, a bigger threat appears in front of Desir.",
@@ -317,7 +317,7 @@
       },
       {
         "title": "Episode 8 - Words of Destruction",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/Ag8VcLB08VYvOqm9vsCHnWglXjU.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/Ag8VcLB08VYvOqm9vsCHnWglXjU.jpg",
         "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
         "site": "Crunchyroll",
         "overview": "Desir activates Draconian magic to face Dadeinuf, striking a blow that can cost him his life.",
@@ -329,7 +329,7 @@
       },
       {
         "title": "Episode 9 - New Hope",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/cg9q0FkLcYNn4IaaWI00ayAVWcD.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/cg9q0FkLcYNn4IaaWI00ayAVWcD.jpg",
         "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
         "site": "Crunchyroll",
         "overview": "Kelt and Desir compete at the joint exercise. Then, Desir welcomes new members to enter the party competition.",
@@ -341,7 +341,7 @@
       },
       {
         "title": "Episode 10 - Dungeon Attack",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/71fgUZnJEuO2PTpzYb0gtkLpDmF.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/71fgUZnJEuO2PTpzYb0gtkLpDmF.jpg",
         "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
         "site": "Crunchyroll",
         "overview": "Desir and his party take on the dungeon of Arwinbets while Arzeria regards Desir as his rival.",
@@ -353,7 +353,7 @@
       },
       {
         "title": "Episode 11 - Mother Worm",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/1GUeQhE4Xqi8qxqZePZ1yeZDh4D.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/1GUeQhE4Xqi8qxqZePZ1yeZDh4D.jpg",
         "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
         "site": "Crunchyroll",
         "overview": "The fight with the mother worm is now a real fight to the death due to the abnormality in the Shadow World.",
@@ -365,7 +365,7 @@
       },
       {
         "title": "Episode 12 - Imperial Sword \"Royal Guard\"",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/jNv4BOyVGA9VwCGV3GsHKEJ94Wf.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/jNv4BOyVGA9VwCGV3GsHKEJ94Wf.jpg",
         "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
         "site": "Crunchyroll",
         "overview": "After the National Day festivities, Brigitte summons Desir to meet someone, who turns out to be...",
@@ -545,5 +545,5 @@
     "companions": []
   },
   "seasonEpisodes": {},
-  "contentHash": "18b4e04d9e6e0115"
+  "contentHash": "550e59f2fa5a7bad"
 }
