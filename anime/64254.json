@@ -1,0 +1,495 @@
+{
+  "schemaVersion": 1,
+  "malId": 64254,
+  "anilistId": 212503,
+  "status": "FINISHED",
+  "isComplete": false,
+  "createdAt": "2026-12-25T01:16:17.779Z",
+  "updatedAt": "2026-12-25T01:16:17.779Z",
+  "completeness": {
+    "episodeCount": 12,
+    "episodeStillsCount": 12,
+    "episodeOverviewsCount": 11,
+    "providersCount": 2,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 64254,
+    "idMal": 64254,
+    "anilistId": 212503,
+    "title": "The Iceblade Sorcerer Shall Rule the World II",
+    "romajiTitle": "Hyouken no Majutsushi ga Sekai wo Suberu II",
+    "nativeTitle": "冰剣の魔術師が世界を統べるII",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/dAvdDsnOD3uS32LAUVbLvbOZWZC.png",
+    "format": "TV",
+    "status": "FINISHED",
+    "description": "Second season of Hyouken no Majutsushi ga Sekai wo Suberu.",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 12,
+    "duration": 24,
+    "averageScore": 62,
+    "meanScore": 66,
+    "malScore": 6.24,
+    "malRank": 9791,
+    "malPopularityRank": 4240,
+    "malMembers": 40033,
+    "malScoringUsers": 5242,
+    "popularity": 40033,
+    "favourites": 354,
+    "trending": 121,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "School"
+    ],
+    "source": "LIGHT_NOVEL",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1190/159644l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/efgmNqFfVRLsP1T9QG9cdddOaIr.jpg",
+    "coverColor": "#4378e4",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/oL459mgvcnc3jL90K7zkfvXQu0.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/oL459mgvcnc3jL90K7zkfvXQu0.jpg 780w, https://image.tmdb.org/t/p/w1280/oL459mgvcnc3jL90K7zkfvXQu0.jpg 1280w",
+    "studios": [
+      "Zero-G"
+    ],
+    "nextAiringEpisode": null,
+    "siteUrl": "https://myanimelist.net/anime/64254",
+    "tags": [
+      {
+        "name": "Male Protagonist",
+        "rank": 79
+      },
+      {
+        "name": "School",
+        "rank": 79
+      },
+      {
+        "name": "Magic",
+        "rank": 79
+      },
+      {
+        "name": "Crossdressing",
+        "rank": 60
+      },
+      {
+        "name": "Swordplay",
+        "rank": 60
+      },
+      {
+        "name": "Class Struggle",
+        "rank": 20
+      },
+      {
+        "name": "Elf",
+        "rank": 20
+      },
+      {
+        "name": "Maids",
+        "rank": 20
+      }
+    ],
+    "trailer": {
+      "id": "oxkxyAcKv2g",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/oxkxyAcKv2g/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 184268,
+        "role": "Original Story",
+        "name": "Nana Mikoshiba",
+        "nativeName": "御子柴奈々"
+      },
+      {
+        "id": 108131,
+        "role": "Original Character Design",
+        "name": "Riko Korie",
+        "nativeName": "梱枝りこ"
+      },
+      {
+        "id": 119425,
+        "role": "Director",
+        "name": "Masahiro Takata",
+        "nativeName": "高田真宏"
+      },
+      {
+        "id": 119425,
+        "role": "Series Composition",
+        "name": "Masahiro Takata",
+        "nativeName": "高田真宏"
+      },
+      {
+        "id": 161941,
+        "role": "Character Design",
+        "name": "Mariko Kawamoto",
+        "nativeName": "川元まりこ"
+      },
+      {
+        "id": 325167,
+        "role": "Art Director",
+        "name": "Yoshie Wasano",
+        "nativeName": "和佐野ヨシエ"
+      },
+      {
+        "id": 132777,
+        "role": "Art Design",
+        "name": "Junichirou Nishikawa",
+        "nativeName": "西川淳一郎"
+      },
+      {
+        "id": 148423,
+        "role": "Color Design",
+        "name": "Fuyuto Muraguchi",
+        "nativeName": "村口冬仁"
+      },
+      {
+        "id": 123643,
+        "role": "Director of Photography",
+        "name": "Tomomi Saitou",
+        "nativeName": "斉藤朋美"
+      },
+      {
+        "id": 137937,
+        "role": "Editing",
+        "name": "Masaki Utsunomiya",
+        "nativeName": "宇都宮正記"
+      },
+      {
+        "id": 119425,
+        "role": "Sound Director",
+        "name": "Masahiro Takata",
+        "nativeName": "高田真宏"
+      },
+      {
+        "id": 148507,
+        "role": "Music",
+        "name": "Tatsuhiko Saiki",
+        "nativeName": "斎木達彦"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 288007,
+        "characterName": "Ray White",
+        "characterNative": "レイ＝ホワイト",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b288007-QpoN6YVsVkW1.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Junya Enoki",
+        "voiceActorNative": "榎木淳弥",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119319-yIrrUOUaJuSm.png"
+      },
+      {
+        "characterId": 288008,
+        "characterName": "Amelia Rose",
+        "characterNative": "アメリア＝ローズ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b288008-DzS0IEBKTpn0.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Iori Saeki",
+        "voiceActorNative": "佐伯伊織",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n139844-zjqS38xT2FK4.png"
+      },
+      {
+        "characterId": 288009,
+        "characterName": "Elisa Griffith",
+        "characterNative": "エリサ＝グリフィス",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b288009-1DOMkf6QWl1X.png",
+        "role": "MAIN",
+        "voiceActorName": "Miyu Kubota",
+        "voiceActorNative": "久保田未夢",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119204-WOk8bEMVinpP.jpg"
+      },
+      {
+        "characterId": 292025,
+        "characterName": "Rebecca Bradley",
+        "characterNative": "レベッカ＝ブラッドリィ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b292025-KAuekQApoAgm.png",
+        "role": "MAIN",
+        "voiceActorName": "Azumi Waki",
+        "voiceActorNative": "和氣あず未",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119517-ggxWaTnTOrxW.jpg"
+      },
+      {
+        "characterId": 292027,
+        "characterName": "Ariane Algren",
+        "characterNative": "アリアーヌ＝オルグレン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b292027-OiXPW4CXknnY.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Akira Sekine",
+        "voiceActorNative": "関根明良",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119155-uMmkwn0L33Im.jpg"
+      },
+      {
+        "characterId": 292026,
+        "characterName": "Claris Cleveland",
+        "characterNative": "クラリス＝クリーヴランド",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b292026-KUJ6nSsDuIuZ.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kaede Hondo",
+        "voiceActorNative": "本渡楓",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119416-7RC2mPKDKydB.jpg"
+      },
+      {
+        "characterId": 292028,
+        "characterName": "Lydia Ainsworth",
+        "characterNative": "リディア＝エインズワース",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b292028-NdR65Y3XypqS.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": null,
+        "voiceActorNative": null,
+        "voiceActorImage": null
+      },
+      {
+        "characterId": 292029,
+        "characterName": "Abbie Garnet",
+        "characterNative": "アビー＝ガーネット",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b292029-AvwOe7amAe28.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": null,
+        "voiceActorNative": null,
+        "voiceActorImage": null
+      },
+      {
+        "characterId": 292030,
+        "characterName": "Carol Caroline",
+        "characterNative": "キャロル＝キャロライン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b292030-0JY2Rhz5puiy.png",
+        "role": "SUPPORTING",
+        "voiceActorName": null,
+        "voiceActorNative": null,
+        "voiceActorImage": null
+      },
+      {
+        "characterId": 292031,
+        "characterName": "Evi Armstrong",
+        "characterNative": "エヴィ＝アームストロング",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b292031-2RAOsmEG9D8L.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yuuichirou Umehara",
+        "voiceActorNative": "梅原裕一郎",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n118908-a6LPeZI87Pf9.jpg"
+      },
+      {
+        "characterId": 296597,
+        "characterName": "Albert Alium",
+        "characterNative": "アルバート＝アリウム",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b296597-71wl23kiRp6z.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kouhei Amasaki",
+        "voiceActorNative": "天崎滉平",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119871-5vrVNbNVscp6.jpg"
+      },
+      {
+        "characterId": 296598,
+        "characterName": "Cusuechs Igul",
+        "characterNative": "クスエクス＝イグル",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b296598-txLkKivcm9wB.png",
+        "role": "SUPPORTING",
+        "voiceActorName": null,
+        "voiceActorNative": null,
+        "voiceActorImage": null
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - The Boy Who Is the World’s Strongest Sorcerer Participates in a Large Scale Magic Battle Tournament",
+        "thumbnail": "https://image.tmdb.org/t/p/original/vPHdzNIr0WkHKTJYoVivcM2t2QS.jpg",
+        "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world",
+        "site": "Crunchyroll",
+        "overview": "Ray, Ariane, and Amelia form a team to participate in the Magicks War tournament. Now it's time to train!",
+        "runtime": 25,
+        "airingAt": 1791504000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - The Boy Who Is the World's Strongest Sorcerer Dons a Mask... Again",
+        "thumbnail": "https://image.tmdb.org/t/p/original/5hFMVLllVFnRIWP8QFnKLY6avkv.jpg",
+        "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world",
+        "site": "Crunchyroll",
+        "overview": "Ray trains Ariane, while Lieselotte trains Amelia. Ray's mom also wants Ariane to get ahead in love?!",
+        "runtime": 25,
+        "airingAt": 1792108800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - The Boy Who Is the World's Strongest Sorcerer Keeps Winning With His Team",
+        "thumbnail": "https://image.tmdb.org/t/p/original/ggmwwOPvC9YrRfy3D1hM2uCnnHf.jpg",
+        "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world",
+        "site": "Crunchyroll",
+        "overview": "Ray's team makes it to the finals of Magicks War, where they have to face Evi, Albert, and Lucas.",
+        "runtime": 25,
+        "airingAt": 1792713600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - The Boy Who Is the World's Strongest Sorcerer and His Friends Converse With Their Fists",
+        "thumbnail": "https://image.tmdb.org/t/p/original/1eBH3kE1AqXWgN1cjTG7Tj7EDM6.jpg",
+        "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world",
+        "site": "Crunchyroll",
+        "overview": "It's Lucas vs Ariane and Amelia, and Ray vs Evi and Albert! Neither side is backing down, who is going to win?",
+        "runtime": 25,
+        "airingAt": 1793318400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 5 - The Boy Who Is the World's Strongest Sorcerer Goes on a Date With That Girl in a Foreign Land",
+        "thumbnail": "https://image.tmdb.org/t/p/original/sJ2FqHQ6dC6B2OXtYanqxrduOO6.jpg",
+        "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world",
+        "site": "Crunchyroll",
+        "overview": "Elisa is the 4th crown princess of Alpheria, and Ray has to assume the role of her boyfriend?!",
+        "runtime": 25,
+        "airingAt": 1793923200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 6 - The Boy Who Is the World's Strongest Sorcerer Faces the Incoming Trials",
+        "thumbnail": "https://image.tmdb.org/t/p/original/r9WAGT36PEj65mHuiEzU9OOwl1b.jpg",
+        "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world",
+        "site": "Crunchyroll",
+        "overview": "Ray has to endure more of Cathy's trials, but they pose no problem. But then Eugenics make a move...",
+        "runtime": 25,
+        "airingAt": 1794528000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 7 - The Boy Who Is the World's Strongest Sorcerer Carries an Underdeveloped Power",
+        "thumbnail": "https://image.tmdb.org/t/p/original/hy1gnLqOfqX0i4kUTqYNyh1hrnX.jpg",
+        "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world",
+        "site": "Crunchyroll",
+        "overview": "Ray suggests Cyril stands down, but he has a fark secret that allows him to fight against Ray...",
+        "runtime": 25,
+        "airingAt": 1795132800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 8 - The Boy Who Is the World's Strongest Sorcerer Faces the New Students",
+        "thumbnail": "https://image.tmdb.org/t/p/original/4wVEdKVZNbvmqncixwhFvosdGUC.jpg",
+        "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world",
+        "site": "Crunchyroll",
+        "overview": "New students have arrived at Arnold Academy. However, one of them, Nate Hoskins has a vendetta against Ray?",
+        "runtime": 25,
+        "airingAt": 1795737600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 9 - The Girl Who Is the World's Strongest Sorcerer Escorts the Princess!",
+        "thumbnail": "https://image.tmdb.org/t/p/original/duxxrUiYtKgAJaUeJJNy5jjcQ2j.jpg",
+        "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world",
+        "site": "Crunchyroll",
+        "overview": "Olivia needs a bodyguard because of Eugenics activity. Ray can't be seen with her too much, so Lily steps in.",
+        "runtime": 25,
+        "airingAt": 1796342400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 10 - The Boy Who Is the World's Strongest Sorcerer Confronts Ghosts",
+        "thumbnail": "https://image.tmdb.org/t/p/original/kAyXDguTnObVKlWONP1wLyJoH4u.jpg",
+        "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world",
+        "site": "Crunchyroll",
+        "overview": "Ghosts from the past, from the Far East War, have come back to haunt Ray. Are they really back?",
+        "runtime": 25,
+        "airingAt": 1796947200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 11 - The Boy Who Is the World's Strongest Sorcerer Stands on the Battlefield Again",
+        "thumbnail": "https://image.tmdb.org/t/p/original/g97aNoHKnVPTWEcg2MdC5qSEMgZ.jpg",
+        "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world",
+        "site": "Crunchyroll",
+        "overview": "How are the Seven Sages alive when they should be dead? And why does Eins look so much like Ray?",
+        "runtime": 25,
+        "airingAt": 1797552000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 12 - The Boy Who Is the World's Strongest Sorcerer Makes the World...",
+        "thumbnail": "https://image.tmdb.org/t/p/original/k1S86wNs4b4O1W0mG8Mxr423VH4.jpg",
+        "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world",
+        "site": "Crunchyroll",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": 1798156800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "164598-Crunchyroll",
+        "site": "Crunchyroll",
+        "displayName": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#F88B24",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      },
+      {
+        "id": "170588-Bilibili TV",
+        "site": "Bilibili TV",
+        "displayName": "Bilibili",
+        "url": "https://www.bilibili.tv/en/media/2432333",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#00A1D6",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/119-NCwGvCjFADGQ.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "LIGHT_NOVEL",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "a3668a7dc60aa635"
+}
