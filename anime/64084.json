@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-24T13:09:55.725Z",
-  "updatedAt": "2026-12-25T01:17:10.176Z",
+  "updatedAt": "2026-12-25T13:02:08.788Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -38,12 +38,12 @@
     "meanScore": 72,
     "malScore": 7.19,
     "malRank": 3914,
-    "malPopularityRank": 4199,
-    "malMembers": 40622,
-    "malScoringUsers": 11304,
-    "popularity": 40622,
+    "malPopularityRank": 4178,
+    "malMembers": 40973,
+    "malScoringUsers": 11850,
+    "popularity": 40973,
     "favourites": 402,
-    "trending": 63,
+    "trending": 46,
     "genres": [
       "Adventure",
       "Comedy",
@@ -63,11 +63,15 @@
     "siteUrl": "https://myanimelist.net/anime/64084",
     "tags": [
       {
-        "name": "Travel",
-        "rank": 85
+        "name": "Virtual World",
+        "rank": 95
       },
       {
         "name": "Meta",
+        "rank": 86
+      },
+      {
+        "name": "Travel",
         "rank": 85
       },
       {
@@ -85,10 +89,6 @@
       {
         "name": "Parody",
         "rank": 82
-      },
-      {
-        "name": "Virtual World",
-        "rank": 79
       },
       {
         "name": "Female Protagonist",
@@ -610,5 +610,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "87d53b5910eb7b6d"
+  "contentHash": "ace6d0c4253bf214"
 }
