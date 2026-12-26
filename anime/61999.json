@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "malId": 61999,
   "anilistId": 195571,
-  "status": "RELEASING",
+  "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-12-12T11:21:31.281Z",
-  "updatedAt": "2026-12-12T11:21:31.281Z",
+  "updatedAt": "2026-12-26T12:58:19.337Z",
   "completeness": {
     "episodeCount": 12,
-    "episodeStillsCount": 10,
-    "episodeOverviewsCount": 9,
+    "episodeStillsCount": 12,
+    "episodeOverviewsCount": 12,
     "providersCount": 1,
     "hasTitleLogo": true,
     "hasBackdrop": true,
@@ -28,22 +28,22 @@
     "nativeTitle": "朱色の仮面",
     "titleLogo": "https://image.tmdb.org/t/p/w500/mzzv48m0o3nvgMyNpbi8J4Ri6IC.png",
     "format": "TV",
-    "status": "RELEASING",
+    "status": "FINISHED",
     "description": "The mask brings calamity. The mask revels in slaughter. The mask has a will of its own... Peru, a traveling mask merchant, possesses the ability to craft mysterious masks that give its wearers unique powers. In a city shrouded in an eerie atmosphere, he encounters Sonah, a mysterious young girl. As revelations unfold and inner conflicts arise, a young boy takes his first steps forward! Immerse yourself in a thrilling mask battle fantasy!\n\n(Source: Orange Inc.)",
     "season": "FALL",
     "seasonYear": 2026,
-    "episodes": null,
+    "episodes": 12,
     "duration": 24,
-    "averageScore": 68,
+    "averageScore": 69,
     "meanScore": 68,
-    "malScore": 6.82,
-    "malRank": 6021,
-    "malPopularityRank": 4735,
-    "malMembers": 31304,
-    "malScoringUsers": 3602,
-    "popularity": 31304,
-    "favourites": 3602,
-    "trending": 0,
+    "malScore": 6.88,
+    "malRank": 5664,
+    "malPopularityRank": 4621,
+    "malMembers": 33101,
+    "malScoringUsers": 4443,
+    "popularity": 33101,
+    "favourites": 290,
+    "trending": 96,
     "genres": [
       "Action",
       "Fantasy",
@@ -58,20 +58,16 @@
     "studios": [
       "100studio"
     ],
-    "nextAiringEpisode": {
-      "airingAt": 1797669000,
-      "episode": 11,
-      "timeUntilAiring": 594516
-    },
+    "nextAiringEpisode": null,
     "siteUrl": "https://myanimelist.net/anime/61999",
     "tags": [
       {
         "name": "Seinen",
-        "rank": 66
+        "rank": 75
       },
       {
         "name": "Curses",
-        "rank": 50
+        "rank": 66
       },
       {
         "name": "Magic",
@@ -289,66 +285,6 @@
         "voiceActorName": "Aoi Koga",
         "voiceActorNative": "古賀葵",
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n123268-zIZLjZ5Xfbk4.png"
-      },
-      {
-        "characterId": 409017,
-        "characterName": "Clown",
-        "characterNative": "クラウン",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b409017-d59vqyO8FvWM.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Yuuki Shin",
-        "voiceActorNative": "新祐樹",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n153049-K0czk9NRoLWz.png"
-      },
-      {
-        "characterId": 409018,
-        "characterName": "Master",
-        "characterNative": "マスター",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b409018-49qHtG3q9RpS.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Yui Horie",
-        "voiceActorNative": "堀江由衣",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95028-MHT1m3E5wGZx.png"
-      },
-      {
-        "characterId": 414078,
-        "characterName": "Suzume",
-        "characterNative": "スズメ",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Yuu Hayashi",
-        "voiceActorNative": "林勇",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n116157-MAPYgEeptEUh.png"
-      },
-      {
-        "characterId": 414079,
-        "characterName": "Kaku",
-        "characterNative": "カク",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Kazuyuki Okitsu",
-        "voiceActorNative": "興津和幸",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n102288-xqcBKreDyZYN.png"
-      },
-      {
-        "characterId": 414080,
-        "characterName": "Vilan",
-        "characterNative": "ビラン",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Katsuyuki Konishi",
-        "voiceActorNative": "小西克幸",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95020-uOJO2IlwpcX0.png"
-      },
-      {
-        "characterId": 414081,
-        "characterName": "Liberal",
-        "characterNative": "リベラル",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Yukana",
-        "voiceActorNative": "ゆかな",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95140-sFp0uedEmZ9f.png"
       }
     ],
     "relations": [
@@ -364,7 +300,7 @@
     "streamingEpisodes": [
       {
         "title": "Episode 1 - Peru the Mask Maker",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/aGBkGxXW3v0HgSLJZmTJfTO9W3w.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/aGBkGxXW3v0HgSLJZmTJfTO9W3w.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384015",
         "site": "Crunchyroll",
         "overview": "Despite the banners and balloons celebrating the masked ball, a gloom hangs over the people of Lisblanc.",
@@ -376,7 +312,7 @@
       },
       {
         "title": "Episode 2 - The Mask of the War God",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/2BxMEDURktftKxxpoCpHZrzg67P.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/2BxMEDURktftKxxpoCpHZrzg67P.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384015",
         "site": "Crunchyroll",
         "overview": "Peru desperately defends himself against the terrifying might of the Mask of the War God.",
@@ -388,7 +324,7 @@
       },
       {
         "title": "Episode 3 - The Mask of Smoke",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/eXuwoHKc5idHAsGtUQOotpLAdve.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/eXuwoHKc5idHAsGtUQOotpLAdve.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384015",
         "site": "Crunchyroll",
         "overview": "Peru and Sona meet a strange chain smoking man in the town of Cornwall.",
@@ -400,7 +336,7 @@
       },
       {
         "title": "Episode 4 - Truth and Lies",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/oKvn2tpV1KWwbAeXOwjKD9Dsd3u.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/oKvn2tpV1KWwbAeXOwjKD9Dsd3u.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384015",
         "site": "Crunchyroll",
         "overview": "Peru and his companions visit the Strega Museum, where several people are rumored to have gone missing.",
@@ -412,7 +348,7 @@
       },
       {
         "title": "Episode 5 - The Mask of Telepathy",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/xnArGy1LR68mPPLqTCcfdDoeNSK.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/xnArGy1LR68mPPLqTCcfdDoeNSK.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384015",
         "site": "Crunchyroll",
         "overview": "Peru and his companions devise a plan to free Tina.",
@@ -424,7 +360,7 @@
       },
       {
         "title": "Episode 6 - Shadows of Snowdrop",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/ofOy02z4YGwU7xQnPKzwSuS5iv.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/ofOy02z4YGwU7xQnPKzwSuS5iv.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384015",
         "site": "Crunchyroll",
         "overview": "Peru returns to his hometown just in time for the festival celebrating Gaston's birthday.",
@@ -436,7 +372,7 @@
       },
       {
         "title": "Episode 7 - The Mask of Necromancy",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/gFVYtaEKdPEtLecffEkQKQmBvrV.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/gFVYtaEKdPEtLecffEkQKQmBvrV.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384015",
         "site": "Crunchyroll",
         "overview": "Peru meets a strange man dressed in black in his dreams.",
@@ -448,7 +384,7 @@
       },
       {
         "title": "Episode 8 - The Space Between Life and Death",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/kdR3mOmf8cintqILJWwBvpYQ5YT.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/kdR3mOmf8cintqILJWwBvpYQ5YT.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384015",
         "site": "Crunchyroll",
         "overview": "Peru and his friends learn about the sad event that led her to join the black-robed cultists.",
@@ -460,7 +396,7 @@
       },
       {
         "title": "Episode 9 - The Forbidden Choice",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/v1VTLPTd8D1GxN1ewq21eGe4JGs.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/jJbSjI93BFHhC32VHbjXJD4GJtK.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384015",
         "site": "Crunchyroll",
         "overview": "Peru and Sona sneak into the cult's hideout, and Peru is enraged when he sees Mok injured and unconscious.",
@@ -472,10 +408,10 @@
       },
       {
         "title": "Episode 10 - Most Powerful and Evil",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/6n1zBTMwKIiM35tJKxpCh5T5vFj.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/6n1zBTMwKIiM35tJKxpCh5T5vFj.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384015",
         "site": "Crunchyroll",
-        "overview": null,
+        "overview": "Gaston's masterpieces face off against one another in an intense battle.",
         "runtime": 24,
         "airingAt": 1797033600,
         "isUpcoming": false,
@@ -483,26 +419,26 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 11 - Episode 11",
-        "thumbnail": null,
+        "title": "Episode 11 - Reconciliation",
+        "thumbnail": "https://image.tmdb.org/t/p/original/1d8QfJpGs8wDrdCy3UVJwfImdux.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384015",
         "site": "Crunchyroll",
-        "overview": null,
+        "overview": "After an exhausting battle, Peru falls into a deep sleep and meets the Master, who wears the Mask of Dreams.",
         "runtime": 24,
         "airingAt": 1797638400,
-        "isUpcoming": true,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       },
       {
-        "title": "Episode 12 - Episode 12",
-        "thumbnail": null,
+        "title": "Episode 12 - Libra Task Force",
+        "thumbnail": "https://image.tmdb.org/t/p/original/5MvuIq2HvJLeG1UiZuIRBNqMpLD.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384015",
         "site": "Crunchyroll",
-        "overview": null,
+        "overview": "The masks made Peru kill his master and friends. He won’t rest until every last one is destroyed.",
         "runtime": 24,
         "airingAt": 1798243200,
-        "isUpcoming": true,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       }
@@ -1048,6 +984,7 @@
       "chapters": null,
       "malId": 158881
     },
+    "awards": [],
     "ageRating": null,
     "externalLinks": [
       {
@@ -1065,20 +1002,7 @@
         "url": "https://myanimelist.net/anime/61999",
         "category": "info"
       }
-    ],
-    "awards": [],
-    "editorialSynopsis": {
-      "summary": "Blending choreographed combat sequences and supernatural world-building, The Vermilion Mask stands out within Fall 2026 as a compelling television anime series. Centered around Peru D'Arrest and Sonarue Maywood, the narrative explores key motifs such as seinen, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by 100studio with direction by Tetsuaki Watanabe and series composition from Daisuke Oohigashi, the production spans an ongoing serialized format averaging 24 minutes per installment. It holds steady genre following with a 68% average rating across 31,304 tracked viewers and 3,602 community favorites.",
-      "watchOrderGuide": "Watch Order Note: The Vermilion Mask serves as the primary starting point for this storyline, leading directly into \"The Vermilion Mask\" next.",
-      "highlights": [
-        "Primary Profile: Action · Fantasy · Seinen",
-        "Animation Studio: 100studio",
-        "Key Focus Cast: Peru D'Arrest, Sonarue Maywood",
-        "Series Continuity: Entry point (1 sequel link)"
-      ],
-      "generatedBy": "EnterXEra Editorial Engine"
-    }
+    ]
   },
   "watchOrder": {
     "animeId": 61999,
@@ -1151,5 +1075,5 @@
     "companions": []
   },
   "seasonEpisodes": {},
-  "contentHash": "b1a2102dc74bb89c"
+  "contentHash": "97aba972695b55b2"
 }
