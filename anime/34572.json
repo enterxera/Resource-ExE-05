@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-12-11T08:37:21.070Z",
-  "updatedAt": "2026-12-25T13:01:38.757Z",
+  "updatedAt": "2026-12-26T01:13:46.877Z",
   "completeness": {
     "episodeCount": 170,
     "episodeStillsCount": 170,
@@ -39,11 +39,11 @@
     "malScore": 8.15,
     "malRank": 532,
     "malPopularityRank": 52,
-    "malMembers": 1973180,
-    "malScoringUsers": 1022928,
-    "popularity": 1973180,
-    "favourites": 32767,
-    "trending": 60,
+    "malMembers": 1973343,
+    "malScoringUsers": 1023016,
+    "popularity": 1973343,
+    "favourites": 32728,
+    "trending": 87,
     "genres": [
       "Action",
       "Fantasy",
@@ -92,6 +92,106 @@
       {
         "name": "Orphan",
         "rank": 82
+      },
+      {
+        "name": "Love Triangle",
+        "rank": 82
+      },
+      {
+        "name": "Demons",
+        "rank": 80
+      },
+      {
+        "name": "Estranged Family",
+        "rank": 79
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 71
+      },
+      {
+        "name": "Class Struggle",
+        "rank": 70
+      },
+      {
+        "name": "Episodic",
+        "rank": 70
+      },
+      {
+        "name": "Bullying",
+        "rank": 70
+      },
+      {
+        "name": "Politics",
+        "rank": 70
+      },
+      {
+        "name": "Swordplay",
+        "rank": 70
+      },
+      {
+        "name": "Cultivation",
+        "rank": 63
+      },
+      {
+        "name": "Kuudere",
+        "rank": 62
+      },
+      {
+        "name": "Disability",
+        "rank": 61
+      },
+      {
+        "name": "Curses",
+        "rank": 60
+      },
+      {
+        "name": "Coming of Age",
+        "rank": 60
+      },
+      {
+        "name": "Henshin",
+        "rank": 60
+      },
+      {
+        "name": "Tsundere",
+        "rank": 59
+      },
+      {
+        "name": "Food",
+        "rank": 58
+      },
+      {
+        "name": "Nun",
+        "rank": 57
+      },
+      {
+        "name": "Travel",
+        "rank": 56
+      },
+      {
+        "name": "Espionage",
+        "rank": 55
+      },
+      {
+        "name": "War",
+        "rank": 53
+      },
+      {
+        "name": "Suicide",
+        "rank": 48
+      },
+      {
+        "name": "Tomboy",
+        "rank": 48
+      },
+      {
+        "name": "Dungeon",
+        "rank": 45
+      },
+      {
+        "name": "Nudity",
+        "rank": 34
       }
     ],
     "trailer": {
@@ -3447,5 +3547,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "a84e5d2061aad351"
+  "contentHash": "20e56a2f2ee20da6"
 }
