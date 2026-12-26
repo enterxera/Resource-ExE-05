@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "malId": 59088,
   "anilistId": 178083,
-  "status": "RELEASING",
+  "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-12-12T06:45:52.089Z",
-  "updatedAt": "2026-12-24T06:42:45.065Z",
+  "updatedAt": "2026-12-26T01:12:37.132Z",
   "completeness": {
     "episodeCount": 13,
     "episodeStillsCount": 13,
-    "episodeOverviewsCount": 12,
+    "episodeOverviewsCount": 13,
     "providersCount": 2,
     "hasTitleLogo": true,
     "hasBackdrop": true,
@@ -28,22 +28,22 @@
     "nativeTitle": "東京リベンジャーズ 三天戦争編",
     "titleLogo": "/api/img?url=https%3A%2F%2Fartworks.thetvdb.com%2Fbanners%2Fv4%2Fseries%2F393478%2Fclearlogo%2F6b09b3248bbb3.png",
     "format": "TV",
-    "status": "RELEASING",
+    "status": "FINISHED",
     "description": "Sequel to Tokyo Revengers: Tenjiku-hen.",
     "season": "FALL",
     "seasonYear": 2026,
     "episodes": 13,
     "duration": 24,
-    "averageScore": 78,
+    "averageScore": 77,
     "meanScore": 78,
-    "malScore": 7.79,
-    "malRank": 1233,
-    "malPopularityRank": 2579,
-    "malMembers": 94709,
-    "malScoringUsers": 9772,
-    "popularity": 94709,
-    "favourites": 9772,
-    "trending": 0,
+    "malScore": 7.73,
+    "malRank": 1387,
+    "malPopularityRank": 2570,
+    "malMembers": 95316,
+    "malScoringUsers": 11798,
+    "popularity": 95316,
+    "favourites": 840,
+    "trending": 205,
     "genres": [
       "Action",
       "Delinquents",
@@ -60,11 +60,7 @@
     "studios": [
       "LIDENFILMS"
     ],
-    "nextAiringEpisode": {
-      "airingAt": 1798215780,
-      "episode": 13,
-      "timeUntilAiring": 121221
-    },
+    "nextAiringEpisode": null,
     "siteUrl": "https://myanimelist.net/anime/59088",
     "tags": [
       {
@@ -92,12 +88,44 @@
         "rank": 50
       },
       {
-        "name": "Time Manipulation",
-        "rank": 50
+        "name": "Heterosexual",
+        "rank": 35
       },
       {
-        "name": "Tragedy",
-        "rank": 40
+        "name": "Crime",
+        "rank": 20
+      },
+      {
+        "name": "Twins",
+        "rank": 20
+      },
+      {
+        "name": "Age Regression",
+        "rank": 20
+      },
+      {
+        "name": "Urban Fantasy",
+        "rank": 20
+      },
+      {
+        "name": "Revenge",
+        "rank": 20
+      },
+      {
+        "name": "Motorcycles",
+        "rank": 20
+      },
+      {
+        "name": "Guns",
+        "rank": 20
+      },
+      {
+        "name": "Mafia",
+        "rank": 20
+      },
+      {
+        "name": "Primarily Male Cast",
+        "rank": 20
       }
     ],
     "trailer": {
@@ -299,66 +327,6 @@
         "voiceActorName": "Junya Enoki",
         "voiceActorNative": "榎木淳弥",
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119319-yIrrUOUaJuSm.png"
-      },
-      {
-        "characterId": 170480,
-        "characterName": "Hajime Kokonoi",
-        "characterNative": "九井一",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b170480-5b9VNCGfLzTK.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Natsuki Hanae",
-        "voiceActorNative": "花江夏樹",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n111635-L385UcjTKCBq.png"
-      },
-      {
-        "characterId": 170481,
-        "characterName": "Kanji Mochizuki",
-        "characterNative": "望月莞爾",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b170481-lIYIcFuSACtu.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Tetsu Inada",
-        "voiceActorNative": "稲田徹",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95395-HpxLuh4ysrzJ.png"
-      },
-      {
-        "characterId": 170482,
-        "characterName": "Yuzuha Shiba",
-        "characterNative": "柴柚葉",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b170482-cyH9rjtSKOZx.png",
-        "role": "SUPPORTING",
-        "voiceActorName": null,
-        "voiceActorNative": null,
-        "voiceActorImage": null
-      },
-      {
-        "characterId": 171920,
-        "characterName": "Atsushi Sendou",
-        "characterNative": "千堂敦",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b171920-wHxBvF8giJC4.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Takuma Terashima",
-        "voiceActorNative": "寺島拓篤",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95494-HetCpJKbDy1B.png"
-      },
-      {
-        "characterId": 171922,
-        "characterName": "Takuya Yamamoto",
-        "characterNative": "山本タクヤ",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b171922-GROQGd6RnCUv.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Yuuya Hirose",
-        "voiceActorNative": "広瀬裕也",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n120129-V8zB2m0la0IW.png"
-      },
-      {
-        "characterId": 171925,
-        "characterName": "Haruki Hayashida",
-        "characterNative": "林田春樹",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b171925-l21FnUg2rgPa.png",
-        "role": "SUPPORTING",
-        "voiceActorName": null,
-        "voiceActorNative": null,
-        "voiceActorImage": null
       }
     ],
     "relations": [
@@ -382,7 +350,7 @@
     "streamingEpisodes": [
       {
         "title": "Episode 1 - Break Up",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/zUzy0KAhMQB7kHbX1CTfy6tlLCc.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/zUzy0KAhMQB7kHbX1CTfy6tlLCc.jpg",
         "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4",
         "site": "Hulu",
         "overview": "The war with Tenjiku reaches a deadly conclusion. Takemichi takes this chance to tell Mikey he is a Time Leaper, and explains everything he has been through. After hearing the truth, Mikey announces that the Tokyo Manji Gang is disbanding. The legendary organization that once stood at the top of Japan has come to an end.",
@@ -394,7 +362,7 @@
       },
       {
         "title": "Episode 2 - Be Left Behind the Times",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/aXNeBJT7y5iFFV6VdiIy7MM20tw.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/aXNeBJT7y5iFFV6VdiIy7MM20tw.jpg",
         "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4",
         "site": "Hulu",
         "overview": "Following Tokyo Manji Gang's disbandment, Takemichi is about to return to his original timeline, but a forgotten Valentine's gift for Hina leads to an unexpected proposal. After burying a time capsule with his comrades and promising to meet again in 12 years, Takemichi makes a Time Leap. He arrives in a world where all his friends are living happily, but Mikey is nowhere to be found.",
@@ -406,7 +374,7 @@
       },
       {
         "title": "Episode 3 - Crack a Smile",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/wZjUQZKvDU5298FYMinRuMVZCdg.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/wZjUQZKvDU5298FYMinRuMVZCdg.jpg",
         "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4",
         "site": "Hulu",
         "overview": "Twelve years later, the criminal underworld is ruled by Bonten, an organization far more vicious than the old Tokyo Manji Gang. Takemichi is stunned to learn that Bonten is led by someone from his former life. He wants to go back in time, but the power he once relied on is now out of reach. With no way back, Takemichi meets his friends to open the time capsule they buried 12 years ago.",
@@ -418,7 +386,7 @@
       },
       {
         "title": "Episode 4 - Give Me a Hand",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/cbn990l4IEFdMquTTjfSe2U3cQ7.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/cbn990l4IEFdMquTTjfSe2U3cQ7.jpg",
         "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4",
         "site": "Hulu",
         "overview": "Takemichi plays the videotape Mikey slipped into the time capsule, which includes a message meant just for him. Mikey from twelve years ago reveals a darkness inside him that Shinichiro, Emma, and Baji had kept at bay. Having lost everyone who could stop him, Mikey has cut ties with Tokyo Manji Gang, distancing himself from his friends. After learning of Mikey's anguish, Takemichi ignores the danger and tries to make contact.",
@@ -430,7 +398,7 @@
       },
       {
         "title": "Episode 5 - Turbulent Period",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/roazN4ITalFcWJvVgjgK5Gof4Xr.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/roazN4ITalFcWJvVgjgK5Gof4Xr.jpg",
         "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4",
         "site": "Hulu",
         "overview": "Takemichi desperately reaches out to grab Mikey as he leaps from the rooftop. Thrown ten years into the past, Takemichi lands in a world two years after Tokyo Manji Gang disbanded, where a war for supremacy rages between Rokuhara Tandai, Brahman, and Kanto Manji.",
@@ -442,7 +410,7 @@
       },
       {
         "title": "Episode 6 - Shows Her Color",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/pMYG3LEgyWJ0tyfFhCIJjRA1eF8.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/pMYG3LEgyWJ0tyfFhCIJjRA1eF8.jpg",
         "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4",
         "site": "Hulu",
         "overview": "Takemichi lands in a brutal clash between Rokuhara Tandai and Brahman. Both gangs are desperate to recruit him, but Takemichi has his own agenda. He shocks everyone by declaring that he wants to take down Mikey, leader of Kanto Manji. After the police intervene and Rokuhara Tandai retreats, Takemichi comes face to face with Brahman's leader.",
@@ -454,7 +422,7 @@
       },
       {
         "title": "Episode 7 - A Sense of Foreboding",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/9iidUHdanCaVBUwqXq9DRKJ4dP1.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/9iidUHdanCaVBUwqXq9DRKJ4dP1.jpg",
         "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4",
         "site": "Hulu",
         "overview": "After Takemichi awakens a new power, he is haunted by a vision of death. He pushes the dark premonition aside to attend a Brahman meeting, where Senju announces her plan to ignite the War of the Three Titans. With war looming, Takemichi and Senju deepen their bond at an amusement park.",
@@ -466,7 +434,7 @@
       },
       {
         "title": "Episode 8 - Give Back",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/qYhAC0KOXLXPpbRE0k0K5UwTb8d.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/qYhAC0KOXLXPpbRE0k0K5UwTb8d.jpg",
         "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4",
         "site": "Hulu",
         "overview": "Draken gets wind of Rokuhara Tandai's attack and rushes to the amusement park. Takemichi is relieved, thinking Draken has changed the future and averted tragedy. But his relief is short-lived when a bullet mercilessly finds its mark. The incident shatters the balance between the gangs. Faced with South's onslaught, Senju stubbornly refuses to fight back.",
@@ -478,7 +446,7 @@
       },
       {
         "title": "Episode 9 - Gangster",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/5CQd3mC32XTpFRZ5PTiCzN9rYxo.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/5CQd3mC32XTpFRZ5PTiCzN9rYxo.jpg",
         "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4",
         "site": "Hulu",
         "overview": "After hitting rock bottom, Senju finds her resolve and gets back on her feet, leading to a showdown between Rokuhara Tandai and Brahman at the amusement park. Takemichi jumps between the two gangs, pleading for a truce. But a surprise attack, heralded by the roar of a familiar engine, ignites the War of the Three Titans.",
@@ -490,7 +458,7 @@
       },
       {
         "title": "Episode 10 - Blood-Chilling",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/7nXSMgQ653vhjeJJVzCsmDuROIN.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/7nXSMgQ653vhjeJJVzCsmDuROIN.jpg",
         "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4",
         "site": "Hulu",
         "overview": "Kakucho steps up to confront Mikey, who has yet to make a major move. Meanwhile, South ruthlessly overpowers Brahman's legendary duo, Waka and Benkei, only to face the full wrath of Senju. Takeomi is crushed when he realizes the painful truth about Senju. He breaks down, weeping with regret.",
@@ -502,7 +470,7 @@
       },
       {
         "title": "Episode 11 - Make Allies",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/8M9KkBHTOT7bicbi995WgZewQxD.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/8M9KkBHTOT7bicbi995WgZewQxD.jpg",
         "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4",
         "site": "Hulu",
         "overview": "After giving in to his dark impulses and defeating South, Mikey turns on Takemichi. Not even the arrival of his former Tokyo Manji Gang comrades can stop his rampage. Senju declares that Brahman is disbanding, and Kanto Manji seizes control, bringing the War of the Three Titans to a close. Though crushed by Mikey's overwhelming power, Hina and Chifuyu remind Takemichi of who he used to be. He resolves to find a way to start over with his friends.",
@@ -514,7 +482,7 @@
       },
       {
         "title": "Episode 12 - Inherit the Crown",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/4blI1JDrUhsuzBfVsTRXuzG2Opx.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/4blI1JDrUhsuzBfVsTRXuzG2Opx.jpg",
         "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4",
         "site": "Hulu",
         "overview": "Takemichi launches a new team with Chifuyu, Hakkai, and Inupi. The Kawata brothers show up uninvited, but Takemichi welcomes them in, along with Pah-chin and Peh-yan. However, he holds off on recruiting Mitsuya, who is focused on his dream of becoming a designer. When Takemichi goes to invite Senju, she tells him about a past incident that changed both Mikey and Sanzu.",
@@ -526,13 +494,13 @@
       },
       {
         "title": "Episode 13 - The Picaresque / Let You Down / One Foot in the Grave",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/70IIlWnzPjItSUE5FnKbGGbdvgC.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/70IIlWnzPjItSUE5FnKbGGbdvgC.jpg",
         "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4",
         "site": "Hulu",
-        "overview": null,
+        "overview": "Bored with his colorless life, 16-year-old Hanma meets Kisaki at a batting center. Sanzu joins Tokyo Manji Gang's Fifth Division, where Mucho teaches him to play shogi. And after surviving the Kanto Incident, Kakucho crosses paths with South.",
         "runtime": 24,
-        "airingAt": 1798215780,
-        "isUpcoming": true,
+        "airingAt": 1798156800,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       }
@@ -918,6 +886,7 @@
       "chapters": 279,
       "malId": 104565
     },
+    "awards": [],
     "ageRating": null,
     "externalLinks": [
       {
@@ -940,20 +909,7 @@
         "url": "https://myanimelist.net/anime/59088",
         "category": "info"
       }
-    ],
-    "awards": [],
-    "editorialSynopsis": {
-      "summary": "Tokyo Revengers: War of the Three Titans Arc is a Fall 2026 television anime series that weaves together high-stakes kinetic battles and intimate interpersonal tension. Centered around Takemichi Hanagaki, the narrative explores key motifs such as shounen, delinquents, and gangs, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by LIDENFILMS with direction by Maki Kodaira and series composition from Yasuyuki Mutou, the production spans a single-cour structure spanning 13 episodes at roughly 24 minutes each. It holds strong audience approval with a 78% average rating across 94,709 tracked viewers and 9,772 community favorites.",
-      "watchOrderGuide": "Watch Order Note: Catch up with \"Tokyo Revengers: Tenjiku Arc\" prior to starting Tokyo Revengers: War of the Three Titans Arc so returning character arcs and world events carry full weight.",
-      "highlights": [
-        "Primary Profile: Action · Delinquents · Drama",
-        "Animation Studio: LIDENFILMS",
-        "Key Focus Cast: Takemichi Hanagaki",
-        "Series Continuity: Direct sequel / continuation of Tokyo Revengers: Tenjiku Arc"
-      ],
-      "generatedBy": "EnterXEra Editorial Engine"
-    }
+    ]
   },
   "watchOrder": {
     "animeId": 59088,
@@ -1372,5 +1328,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "15d62a6489b56a84"
+  "contentHash": "8d6e0a7d82d6bed6"
 }
