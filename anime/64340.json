@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-24T13:10:11.172Z",
-  "updatedAt": "2026-12-25T13:01:23.949Z",
+  "updatedAt": "2026-12-26T01:13:31.451Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -37,13 +37,13 @@
     "averageScore": 78,
     "meanScore": 80,
     "malScore": 7.83,
-    "malRank": 1127,
-    "malPopularityRank": 2061,
-    "malMembers": 129161,
-    "malScoringUsers": 55053,
-    "popularity": 129161,
-    "favourites": 2614,
-    "trending": 65,
+    "malRank": 1128,
+    "malPopularityRank": 2052,
+    "malMembers": 129869,
+    "malScoringUsers": 55736,
+    "popularity": 129869,
+    "favourites": 2637,
+    "trending": 106,
     "genres": [
       "Action",
       "Fantasy",
@@ -92,6 +92,10 @@
       {
         "name": "Shounen",
         "rank": 60
+      },
+      {
+        "name": "Marriage",
+        "rank": 51
       }
     ],
     "trailer": {
@@ -475,5 +479,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "ac107dc1d526667f"
+  "contentHash": "2f975ff48cefc9ba"
 }
