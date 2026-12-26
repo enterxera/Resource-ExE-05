@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": true,
   "createdAt": "2026-11-28T15:28:16.397Z",
-  "updatedAt": "2026-12-25T13:00:39.223Z",
+  "updatedAt": "2026-12-26T01:12:53.432Z",
   "completeness": {
     "episodeCount": 1181,
     "episodeStillsCount": 1178,
@@ -39,11 +39,11 @@
     "malScore": 8.72,
     "malRank": 61,
     "malPopularityRank": 17,
-    "malMembers": 2757193,
-    "malScoringUsers": 1574522,
-    "popularity": 2757193,
-    "favourites": 112792,
-    "trending": 112,
+    "malMembers": 2757364,
+    "malScoringUsers": 1574628,
+    "popularity": 2757364,
+    "favourites": 112802,
+    "trending": 145,
     "genres": [
       "Action",
       "Adventure",
@@ -51,7 +51,7 @@
       "Shounen"
     ],
     "source": "MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1244/138851l.webp",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1244/138851l.jpg",
     "heroPoster": "https://image.tmdb.org/t/p/w500/uiIB9ctqZFbfRXXimtpmZb5dusi.jpg",
     "coverColor": "#e49335",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/4Mt7WHox67uJ1yErwTBFcV8KWgG.jpg",
@@ -60,9 +60,9 @@
       "Toei Animation"
     ],
     "nextAiringEpisode": {
-      "airingAt": 1798985760,
+      "airingAt": 1806840000,
       "episode": 1181,
-      "timeUntilAiring": 782125
+      "timeUntilAiring": 8592432
     },
     "siteUrl": "https://myanimelist.net/anime/21",
     "tags": [
@@ -97,6 +97,194 @@
       {
         "name": "Conspiracy",
         "rank": 82
+      },
+      {
+        "name": "Ships",
+        "rank": 81
+      },
+      {
+        "name": "Slapstick",
+        "rank": 80
+      },
+      {
+        "name": "Politics",
+        "rank": 79
+      },
+      {
+        "name": "War",
+        "rank": 77
+      },
+      {
+        "name": "Fugitive",
+        "rank": 76
+      },
+      {
+        "name": "Dystopian",
+        "rank": 76
+      },
+      {
+        "name": "Crime",
+        "rank": 74
+      },
+      {
+        "name": "Prophecy",
+        "rank": 71
+      },
+      {
+        "name": "Lost Civilization",
+        "rank": 70
+      },
+      {
+        "name": "Swordplay",
+        "rank": 70
+      },
+      {
+        "name": "Primarily Adult Cast",
+        "rank": 66
+      },
+      {
+        "name": "Cyborg",
+        "rank": 65
+      },
+      {
+        "name": "Shapeshifting",
+        "rank": 65
+      },
+      {
+        "name": "Food",
+        "rank": 65
+      },
+      {
+        "name": "Animals",
+        "rank": 64
+      },
+      {
+        "name": "Monster Boy",
+        "rank": 63
+      },
+      {
+        "name": "Skeleton",
+        "rank": 63
+      },
+      {
+        "name": "Anachronism",
+        "rank": 62
+      },
+      {
+        "name": "Robots",
+        "rank": 62
+      },
+      {
+        "name": "Medicine",
+        "rank": 61
+      },
+      {
+        "name": "Royal Affairs",
+        "rank": 60
+      },
+      {
+        "name": "Anthropomorphism",
+        "rank": 60
+      },
+      {
+        "name": "Samurai",
+        "rank": 60
+      },
+      {
+        "name": "Guns",
+        "rank": 60
+      },
+      {
+        "name": "Desert",
+        "rank": 58
+      },
+      {
+        "name": "Drugs",
+        "rank": 58
+      },
+      {
+        "name": "Post-Apocalyptic",
+        "rank": 58
+      },
+      {
+        "name": "Kuudere",
+        "rank": 57
+      },
+      {
+        "name": "Assassins",
+        "rank": 56
+      },
+      {
+        "name": "Battle Royale",
+        "rank": 55
+      },
+      {
+        "name": "Indigenous Cultures",
+        "rank": 54
+      },
+      {
+        "name": "Fairy",
+        "rank": 54
+      },
+      {
+        "name": "Monster Girl",
+        "rank": 54
+      },
+      {
+        "name": "Ninja",
+        "rank": 51
+      },
+      {
+        "name": "Mermaid",
+        "rank": 50
+      },
+      {
+        "name": "Adoption",
+        "rank": 49
+      },
+      {
+        "name": "Clone",
+        "rank": 48
+      },
+      {
+        "name": "Angels",
+        "rank": 48
+      },
+      {
+        "name": "Blackmail",
+        "rank": 48
+      },
+      {
+        "name": "Zombie",
+        "rank": 47
+      },
+      {
+        "name": "Demons",
+        "rank": 47
+      },
+      {
+        "name": "Aromantic",
+        "rank": 46
+      },
+      {
+        "name": "Gender Bending",
+        "rank": 46
+      },
+      {
+        "name": "Transgender",
+        "rank": 40
+      },
+      {
+        "name": "Trains",
+        "rank": 38
+      },
+      {
+        "name": "Kabuki",
+        "rank": 33
+      },
+      {
+        "name": "Kaiju",
+        "rank": 33
       }
     ],
     "trailer": null,
@@ -14562,7 +14750,7 @@
         "site": "Hoopla",
         "overview": null,
         "runtime": 24,
-        "airingAt": 1798985760,
+        "airingAt": 1806840000,
         "isUpcoming": true,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
@@ -19775,5 +19963,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "39dbfb16a0e277cd"
+  "contentHash": "c277dba1a72bb02f"
 }
