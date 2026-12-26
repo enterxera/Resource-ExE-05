@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-12-12T06:45:52.089Z",
-  "updatedAt": "2026-12-26T01:12:37.132Z",
+  "updatedAt": "2026-12-26T12:58:11.817Z",
   "completeness": {
     "episodeCount": 13,
     "episodeStillsCount": 13,
@@ -35,15 +35,15 @@
     "episodes": 13,
     "duration": 24,
     "averageScore": 77,
-    "meanScore": 78,
-    "malScore": 7.73,
-    "malRank": 1387,
-    "malPopularityRank": 2570,
-    "malMembers": 95316,
-    "malScoringUsers": 11798,
-    "popularity": 95316,
+    "meanScore": 77,
+    "malScore": 7.67,
+    "malRank": 1584,
+    "malPopularityRank": 2564,
+    "malMembers": 95611,
+    "malScoringUsers": 13127,
+    "popularity": 95611,
     "favourites": 840,
-    "trending": 205,
+    "trending": 118,
     "genres": [
       "Action",
       "Delinquents",
@@ -1328,5 +1328,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "8d6e0a7d82d6bed6"
+  "contentHash": "e3a6c5d203b8fa91"
 }
