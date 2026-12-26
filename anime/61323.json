@@ -5,11 +5,11 @@
   "status": "RELEASING",
   "isComplete": true,
   "createdAt": "2026-11-29T04:50:15.564Z",
-  "updatedAt": "2026-11-29T04:50:15.564Z",
+  "updatedAt": "2026-12-26T12:59:26.097Z",
   "completeness": {
     "episodeCount": 12,
-    "episodeStillsCount": 8,
-    "episodeOverviewsCount": 7,
+    "episodeStillsCount": 12,
+    "episodeOverviewsCount": 11,
     "providersCount": 1,
     "hasTitleLogo": true,
     "hasBackdrop": true,
@@ -34,18 +34,17 @@
     "seasonYear": 2026,
     "episodes": 12,
     "duration": 24,
-    "averageScore": 82,
-    "meanScore": 82,
-    "malScore": 8.16,
-    "malRank": 517,
-    "malPopularityRank": 2293,
-    "malMembers": 110931,
-    "malScoringUsers": 10374,
-    "popularity": 110931,
-    "favourites": 10374,
-    "trending": 0,
+    "averageScore": 83,
+    "meanScore": 83,
+    "malScore": 8.29,
+    "malRank": 337,
+    "malPopularityRank": 2207,
+    "malMembers": 118937,
+    "malScoringUsers": 15133,
+    "popularity": 118937,
+    "favourites": 1277,
+    "trending": 54,
     "genres": [
-      "Love Polygon",
       "Romance",
       "School",
       "Shounen",
@@ -62,19 +61,23 @@
       "Electric Circus"
     ],
     "nextAiringEpisode": {
-      "airingAt": 1795937400,
-      "episode": 8,
-      "timeUntilAiring": 9590
+      "airingAt": 1798356600,
+      "episode": 12,
+      "timeUntilAiring": 66638
     },
     "siteUrl": "https://myanimelist.net/anime/61323",
     "tags": [
       {
         "name": "Primarily Teen Cast",
-        "rank": 96
+        "rank": 94
       },
       {
         "name": "Heterosexual",
         "rank": 94
+      },
+      {
+        "name": "Athletics",
+        "rank": 90
       },
       {
         "name": "Male Protagonist",
@@ -82,23 +85,47 @@
       },
       {
         "name": "Coming of Age",
+        "rank": 82
+      },
+      {
+        "name": "School",
         "rank": 80
       },
       {
-        "name": "Athletics",
-        "rank": 79
+        "name": "Badminton",
+        "rank": 78
       },
       {
         "name": "Iyashikei",
         "rank": 77
       },
       {
-        "name": "School",
-        "rank": 77
+        "name": "Basketball",
+        "rank": 71
       },
       {
-        "name": "Badminton",
-        "rank": 76
+        "name": "Female Protagonist",
+        "rank": 62
+      },
+      {
+        "name": "Shounen",
+        "rank": 53
+      },
+      {
+        "name": "School Club",
+        "rank": 50
+      },
+      {
+        "name": "Snowscape",
+        "rank": 40
+      },
+      {
+        "name": "Acrobatics",
+        "rank": 40
+      },
+      {
+        "name": "Unrequited Love",
+        "rank": 33
       }
     ],
     "trailer": {
@@ -315,7 +342,7 @@
     "streamingEpisodes": [
       {
         "title": "Episode 1 - Déjà Vu",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/f5Do1KBLiKSvnHf1lgkMnYDVJyQ.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/f5Do1KBLiKSvnHf1lgkMnYDVJyQ.jpg",
         "url": "https://www.netflix.com/title/81663323",
         "site": "Netflix",
         "overview": "Taiki and Chinatsu's outing kicks off at a sports shop. But when an uninvited guest crashes their cafe plans, Taiki hears a name he won't soon forget.",
@@ -327,7 +354,7 @@
       },
       {
         "title": "Episode 2 - Admiration",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/wUj3loUPXJildFYOeF1jdRZ6mxf.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/wUj3loUPXJildFYOeF1jdRZ6mxf.jpg",
         "url": "https://www.netflix.com/title/81663323",
         "site": "Netflix",
         "overview": "After a tense run-in with Yumeka, Chinatsu opens up about their past on the train ride home. Taiki sets out to learn what tore apart their friendship.",
@@ -339,7 +366,7 @@
       },
       {
         "title": "Episode 3 - They're One and the Same",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/y7awaFrsTC419Yp5bSOQVaOTK8z.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/y7awaFrsTC419Yp5bSOQVaOTK8z.jpg",
         "url": "https://www.netflix.com/title/81663323",
         "site": "Netflix",
         "overview": "Yumeka snaps at Taiki for overstepping while a teammate's harsh words stir up old memories for Chinatsu. Later, a chance encounter catches her off guard.",
@@ -351,7 +378,7 @@
       },
       {
         "title": "Episode 4 - Love Is the Most Powerful Feeling",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/7CjZYtAnNIRfarJhDdnlJB1JJIX.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/7CjZYtAnNIRfarJhDdnlJB1JJIX.jpg",
         "url": "https://www.netflix.com/title/81663323",
         "site": "Netflix",
         "overview": "Chinatsu walks away, leaving Yumeka to confront her true feelings. Middle school memories come flooding back, revealing how her love for basketball faded.",
@@ -363,7 +390,7 @@
       },
       {
         "title": "Episode 5 - It's Back",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/c83QAXrIQ7C3Qs2CoBupoXMGDwM.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/c83QAXrIQ7C3Qs2CoBupoXMGDwM.jpg",
         "url": "https://www.netflix.com/title/81663323",
         "site": "Netflix",
         "overview": "It's Christmas Eve and Yumeka watches from the stands as Chinatsu takes the court at the Winter Cup. Can Taiki's plan help mend their broken relationship?",
@@ -375,7 +402,7 @@
       },
       {
         "title": "Episode 6 - Christmas Eve",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/qNIVIR40JchFf6hSL1igIDIFkm9.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/qNIVIR40JchFf6hSL1igIDIFkm9.jpg",
         "url": "https://www.netflix.com/title/81663323",
         "site": "Netflix",
         "overview": "Chinatsu returns to school after the match to thank Taiki for everything. A quiet moment between them in the gym sends his heart racing like never before.",
@@ -387,7 +414,7 @@
       },
       {
         "title": "Episode 7 - I Need to Tell You Something",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/S2QfFGwXoN27RhIzuawhSuDH4K.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/S2QfFGwXoN27RhIzuawhSuDH4K.jpg",
         "url": "https://www.netflix.com/title/81663323",
         "site": "Netflix",
         "overview": "Taiki rings in the new year with friends, but his mind keeps drifting to Chinatsu. A fortune at the shrine tells him exactly what he needs to hear.",
@@ -398,61 +425,61 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 8 - Episode 8",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/AgaxKG750hsNdwgxAzCAOkU24c3.jpg",
+        "title": "Episode 8 - January 4",
+        "thumbnail": "https://image.tmdb.org/t/p/original/nsTJapIUtxkt9ES0AHplluW4YFi.jpg",
         "url": "https://www.netflix.com/title/81663323",
         "site": "Netflix",
-        "overview": null,
+        "overview": "Taiki arrives in Nagano for a ski trip, knowing Chinatsu is somewhere nearby. He tries to hold back, until a message from her changes his plans entirely.",
         "runtime": 24,
         "airingAt": 1795910400,
-        "isUpcoming": true,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       },
       {
-        "title": "Episode 9 - Episode 9",
-        "thumbnail": null,
+        "title": "Episode 9 - Let's Keep It a Secret",
+        "thumbnail": "https://image.tmdb.org/t/p/original/qY1c8P5VQu4HGPlOhwVV5wCkhdc.jpg",
         "url": "https://www.netflix.com/title/81663323",
         "site": "Netflix",
-        "overview": null,
+        "overview": "After his impromptu visit to Lake Konami, Taiki shares his big news with Kyo. Back home, he and Chinatsu make a pact to keep things secret for now.",
         "runtime": 24,
         "airingAt": 1796515200,
-        "isUpcoming": true,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       },
       {
-        "title": "Episode 10 - Episode 10",
-        "thumbnail": null,
+        "title": "Episode 10 - Just the Two of Us",
+        "thumbnail": "https://image.tmdb.org/t/p/original/6PG68NFlMh0Aar65ZhnLWAKLAlF.jpg",
         "url": "https://www.netflix.com/title/81663323",
         "site": "Netflix",
-        "overview": null,
+        "overview": "Friends and classmates shower Taiki with birthday wishes, but it's Chinatsu's surprise that he can't stop thinking about. What does she have planned?",
         "runtime": 24,
         "airingAt": 1797120000,
-        "isUpcoming": true,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       },
       {
-        "title": "Episode 11 - Episode 11",
-        "thumbnail": null,
+        "title": "Episode 11 - As Time Goes By",
+        "thumbnail": "https://image.tmdb.org/t/p/original/rPACJVBhjh1B39ytzi7qXCqszpk.jpg",
         "url": "https://www.netflix.com/title/81663323",
         "site": "Netflix",
-        "overview": null,
+        "overview": "Hina puts on a brave face, but Taiki's latest news cuts deep. Kyo offers some wisdom from experience, while Taiki gears up for a tournament.",
         "runtime": 24,
         "airingAt": 1797724800,
-        "isUpcoming": true,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       },
       {
         "title": "Episode 12 - Episode 12",
-        "thumbnail": null,
+        "thumbnail": "https://image.tmdb.org/t/p/original/vOpsL7lREhvnrpp9QYmT30t6Gfb.jpg",
         "url": "https://www.netflix.com/title/81663323",
         "site": "Netflix",
         "overview": null,
         "runtime": 24,
-        "airingAt": 1798329600,
+        "airingAt": 1798356600,
         "isUpcoming": true,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
@@ -1000,19 +1027,7 @@
       "chapters": 250,
       "malId": 135545
     },
-    "awards": [],
-    "editorialSynopsis": {
-      "summary": "Blue Box Season 2 is a Fall 2026 television anime series that weaves together slow-burn emotional chemistry. Centered around Chinatsu Kano and Taiki Inomata, the narrative explores key motifs such as primarily teen cast, heterosexual, and male protagonist, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by Electric Circus with direction by Daisuke  Sakou, series composition from Yuuko Kakihara, and an original score composed by Takashi Oomama, the production spans a single-cour structure spanning 12 episodes at roughly 24 minutes each. It holds strong audience approval with an 82% average rating across 110,931 tracked viewers and 10,374 community favorites.",
-      "watchOrderGuide": "Watch Order Note: Catch up with \"Blue Box\" prior to starting Blue Box Season 2 so returning character arcs and world events carry full weight.",
-      "highlights": [
-        "Primary Profile: Love Polygon · Romance · School",
-        "Animation Studio: Electric Circus",
-        "Key Focus Cast: Chinatsu Kano, Taiki Inomata",
-        "Series Continuity: Direct sequel / continuation of Blue Box"
-      ],
-      "generatedBy": "EnterXEra Editorial Engine"
-    }
+    "awards": []
   },
   "watchOrder": {
     "animeId": 61323,
@@ -1152,5 +1167,5 @@
     "companions": []
   },
   "seasonEpisodes": {},
-  "contentHash": "c864e2484270239f"
+  "contentHash": "e92be28756324359"
 }
