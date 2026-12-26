@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-12-12T06:54:12.388Z",
-  "updatedAt": "2026-12-25T13:00:31.451Z",
+  "updatedAt": "2026-12-26T01:12:44.732Z",
   "completeness": {
     "episodeCount": 26,
     "episodeStillsCount": 26,
@@ -36,14 +36,14 @@
     "duration": 24,
     "averageScore": 70,
     "meanScore": 68,
-    "malScore": 6.98,
-    "malRank": 5095,
-    "malPopularityRank": 2160,
-    "malMembers": 121752,
-    "malScoringUsers": 32024,
-    "popularity": 121752,
-    "favourites": 1678,
-    "trending": 193,
+    "malScore": 6.99,
+    "malRank": 5050,
+    "malPopularityRank": 2148,
+    "malMembers": 122620,
+    "malScoringUsers": 33793,
+    "popularity": 122620,
+    "favourites": 1704,
+    "trending": 192,
     "genres": [
       "Action",
       "Adventure",
@@ -76,10 +76,6 @@
         "rank": 88
       },
       {
-        "name": "Reincarnation",
-        "rank": 87
-      },
-      {
         "name": "CGI",
         "rank": 87
       },
@@ -94,6 +90,46 @@
       {
         "name": "Class Struggle",
         "rank": 76
+      },
+      {
+        "name": "Estranged Family",
+        "rank": 75
+      },
+      {
+        "name": "Fishing",
+        "rank": 73
+      },
+      {
+        "name": "Magic",
+        "rank": 72
+      },
+      {
+        "name": "Gore",
+        "rank": 66
+      },
+      {
+        "name": "Medieval",
+        "rank": 53
+      },
+      {
+        "name": "Survival",
+        "rank": 50
+      },
+      {
+        "name": "Royal Affairs",
+        "rank": 46
+      },
+      {
+        "name": "Travel",
+        "rank": 40
+      },
+      {
+        "name": "Meta",
+        "rank": 40
+      },
+      {
+        "name": "Female Harem",
+        "rank": 20
       }
     ],
     "trailer": {
@@ -303,187 +339,187 @@
         "title": "Episode 1 - I'm Elymas the Heavy Knight",
         "thumbnail": "https://image.tmdb.org/t/p/original/t3UzqD6baWwEkcDw7rz8HML4k1W.jpg",
         "url": "https://www.youtube.com/watch?v=ogO3mM9wULs&list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia",
         "overview": "Elymas Edvaughn is disowned by his father for becoming a Heavy Knight.",
         "runtime": 24,
         "airingAt": 1783036800,
         "isUpcoming": false,
         "inSiteEmbedUrl": "https://www.youtube.com/embed/ogO3mM9wULs?autoplay=1&rel=0",
-        "inSiteProvider": "YouTube Official"
+        "inSiteProvider": "Muse Asia"
       },
       {
         "title": "Episode 2 - Menacing Foul Eight-Legged Beast",
         "thumbnail": "https://image.tmdb.org/t/p/original/mibYdWH4QAmdGn17hOChtOE7GsI.jpg",
         "url": "https://www.youtube.com/watch?v=SsUJxNIL1Ps&list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia",
         "overview": "Elymas uses his wits and game knowledge to defeat a much more powerful monster.",
         "runtime": 24,
         "airingAt": 1783641600,
         "isUpcoming": false,
         "inSiteEmbedUrl": "https://www.youtube.com/embed/SsUJxNIL1Ps?autoplay=1&rel=0",
-        "inSiteProvider": "YouTube Official"
+        "inSiteProvider": "Muse Asia"
       },
       {
         "title": "Episode 3 - The Raid Quest",
         "thumbnail": "https://image.tmdb.org/t/p/original/2y0dlWJPTGXWAb3lazoiRqeflku.jpg",
         "url": "https://www.youtube.com/watch?v=_k_d8xiuIZA&list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia",
         "overview": "Elymas finds himself surrounded by fearful newbies and an arrogant veteran on his first Raid Quest.",
         "runtime": 24,
         "airingAt": 1784246400,
         "isUpcoming": false,
         "inSiteEmbedUrl": "https://www.youtube.com/embed/_k_d8xiuIZA?autoplay=1&rel=0",
-        "inSiteProvider": "YouTube Official"
+        "inSiteProvider": "Muse Asia"
       },
       {
         "title": "Episode 4 - Existence Evolution",
         "thumbnail": "https://image.tmdb.org/t/p/original/2BupnkZATb4FeEIDpSK5AFWUaMR.jpg",
         "url": "https://www.youtube.com/watch?v=UmRr5GgHBVE&list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia",
         "overview": "With Gowtan paralyzed, Elymas must survive against the Mad Headder until he can get back in the fight.",
         "runtime": 24,
         "airingAt": 1784851200,
         "isUpcoming": false,
         "inSiteEmbedUrl": "https://www.youtube.com/embed/UmRr5GgHBVE?autoplay=1&rel=0",
-        "inSiteProvider": "YouTube Official"
+        "inSiteProvider": "Muse Asia"
       },
       {
         "title": "Episode 5 - Fang of Smoldering Insanity",
         "thumbnail": "https://image.tmdb.org/t/p/original/zwqiGXuZZEMpEtJNYJKQIyw0tAw.jpg",
         "url": "https://www.youtube.com/watch?v=ee0Zs44-u4I&list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia",
         "overview": "Elymas goes shopping for a skillbook only to discover they're prohibitively expensive.",
         "runtime": 24,
         "airingAt": 1785456000,
         "isUpcoming": false,
         "inSiteEmbedUrl": "https://www.youtube.com/embed/ee0Zs44-u4I?autoplay=1&rel=0",
-        "inSiteProvider": "YouTube Official"
+        "inSiteProvider": "Muse Asia"
       },
       {
         "title": "Episode 6 - Ruche the Pierrot",
         "thumbnail": "https://image.tmdb.org/t/p/original/95NZXAYb2pDKrZmWMTsyVBeOXXK.jpg",
         "url": "https://www.youtube.com/watch?v=7IS_gjnPLec&list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia",
         "overview": "Elymas begs Ruche to join his party so he can use her skills to find the item he needs.",
         "runtime": 24,
         "airingAt": 1786060800,
         "isUpcoming": false,
         "inSiteEmbedUrl": "https://www.youtube.com/embed/7IS_gjnPLec?autoplay=1&rel=0",
-        "inSiteProvider": "YouTube Official"
+        "inSiteProvider": "Muse Asia"
       },
       {
         "title": "Episode 7 - Golden Raana Farming",
         "thumbnail": "https://image.tmdb.org/t/p/original/9kviyiXte0KkL7WNFaGqRY7GjLX.jpg",
         "url": "https://www.youtube.com/watch?v=BLdQOThyJOo&list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia",
         "overview": "Elymas uses his game knowledge to exploit the weaknesses of the elusive Golden Raana.",
         "runtime": 24,
         "airingAt": 1786665600,
         "isUpcoming": false,
         "inSiteEmbedUrl": "https://www.youtube.com/embed/BLdQOThyJOo?autoplay=1&rel=0",
-        "inSiteProvider": "YouTube Official"
+        "inSiteProvider": "Muse Asia"
       },
       {
         "title": "Episode 8 - Wandering",
         "thumbnail": "https://image.tmdb.org/t/p/original/gKqQE0ww8K1Y9lmSefjKRgCpGDX.jpg",
         "url": "https://www.youtube.com/watch?v=VvIg4VfDJwM&list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia",
         "overview": "Elymas and Ruche's celebration is interrupted by a wandering dungeon boss.",
         "runtime": 24,
         "airingAt": 1787270400,
         "isUpcoming": false,
         "inSiteEmbedUrl": "https://www.youtube.com/embed/VvIg4VfDJwM?autoplay=1&rel=0",
-        "inSiteProvider": "YouTube Official"
+        "inSiteProvider": "Muse Asia"
       },
       {
         "title": "Episode 9 - Dreamlord",
         "thumbnail": "https://image.tmdb.org/t/p/original/qq2cc5cOhWBMGdUcbJgE8D2BX0o.jpg",
         "url": "https://www.youtube.com/watch?v=XYnqFeBYBt4&list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia",
         "overview": "Ruche returns to save Elymas from a desperate situation, and they make one last gamble to beat the Dreamlord.",
         "runtime": 24,
         "airingAt": 1787875200,
         "isUpcoming": false,
         "inSiteEmbedUrl": "https://www.youtube.com/embed/XYnqFeBYBt4?autoplay=1&rel=0",
-        "inSiteProvider": "YouTube Official"
+        "inSiteProvider": "Muse Asia"
       },
       {
         "title": "Episode 10 - Negotiation",
         "thumbnail": "https://image.tmdb.org/t/p/original/eMDDVMpIb5MhNG2bbfqoxOZkMgG.jpg",
         "url": "https://www.youtube.com/watch?v=yUW8ZJ43h-s&list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia",
         "overview": "Elymas and Ruche celebrate their payout and promotion and return to the shady shop for a Skill Book.",
         "runtime": 24,
         "airingAt": 1788480000,
         "isUpcoming": false,
         "inSiteEmbedUrl": "https://www.youtube.com/embed/yUW8ZJ43h-s?autoplay=1&rel=0",
-        "inSiteProvider": "YouTube Official"
+        "inSiteProvider": "Muse Asia"
       },
       {
         "title": "Episode 11 - Inescapable Past",
         "thumbnail": "https://image.tmdb.org/t/p/original/8SApfPGTBto5Isiaxv2bEbHqLOZ.jpg",
         "url": "https://www.youtube.com/watch?v=RalmiMpgGKc&list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia",
         "overview": "Elymas' father hears about his success and visits the guild with Malice, who has a twisted attachment to him.",
         "runtime": 24,
         "airingAt": 1789084800,
         "isUpcoming": false,
         "inSiteEmbedUrl": "https://www.youtube.com/embed/RalmiMpgGKc?autoplay=1&rel=0",
-        "inSiteProvider": "YouTube Official"
+        "inSiteProvider": "Muse Asia"
       },
       {
         "title": "Episode 12 - Malice the Master Swordsman",
         "thumbnail": "https://image.tmdb.org/t/p/original/r7wrLFD3GMtc3UYYGbaPyrNGNLG.jpg",
         "url": "https://www.youtube.com/watch?v=AsxoksFmhdU&list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia",
         "overview": "Elymas activates the true power of the Heavy Knight to make a comeback against Malice.",
         "runtime": 24,
         "airingAt": 1789689600,
         "isUpcoming": false,
         "inSiteEmbedUrl": "https://www.youtube.com/embed/AsxoksFmhdU?autoplay=1&rel=0",
-        "inSiteProvider": "YouTube Official"
+        "inSiteProvider": "Muse Asia"
       },
       {
         "title": "Episode 13 - Lacoryna, City of Adventurers",
         "thumbnail": "https://image.tmdb.org/t/p/original/7JMkQTaoAD0Z5vRRxQp6cFvJ0J9.jpg",
         "url": "https://www.youtube.com/watch?v=DGoJzrk8bzQ&list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia",
         "overview": "After defeating Malice and saying goodbye to his father, Elymas visits Lacoryna, the holy land of adventurers.",
         "runtime": 24,
         "airingAt": 1790294400,
         "isUpcoming": false,
         "inSiteEmbedUrl": "https://www.youtube.com/embed/DGoJzrk8bzQ?autoplay=1&rel=0",
-        "inSiteProvider": "YouTube Official"
+        "inSiteProvider": "Muse Asia"
       },
       {
         "title": "Episode 14 - Mythril Giant",
         "thumbnail": "https://image.tmdb.org/t/p/original/kbFu6Nn7j7e5L3dCRYt0PxQErGv.jpg",
         "url": "https://www.youtube.com/watch?v=6intxKgWJdI&list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia",
         "overview": "Elymas and Ruche take on an overpowering foe in hopes of acquiring powerful materials.",
         "runtime": 24,
         "airingAt": 1790899200,
         "isUpcoming": false,
         "inSiteEmbedUrl": "https://www.youtube.com/embed/6intxKgWJdI?autoplay=1&rel=0",
-        "inSiteProvider": "YouTube Official"
+        "inSiteProvider": "Muse Asia"
       },
       {
         "title": "Episode 15 - Dreamlord of the Dreamhole",
         "thumbnail": "https://image.tmdb.org/t/p/original/qUn01Nh4lhi3Ew7dvGXq7B3qwVj.jpg",
         "url": "https://www.youtube.com/watch?v=4Z8_9XVsJaU&list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia",
         "overview": "With their new skills gained on level up, Elymas and Ruche decide to take on the Rock Centipede.",
         "runtime": 24,
         "airingAt": 1791504000,
         "isUpcoming": false,
         "inSiteEmbedUrl": "https://www.youtube.com/embed/4Z8_9XVsJaU?autoplay=1&rel=0",
-        "inSiteProvider": "YouTube Official"
+        "inSiteProvider": "Muse Asia"
       },
       {
         "title": "Episode 16 - No Defense Spared",
         "thumbnail": "https://image.tmdb.org/t/p/original/lvgZ0gOjXItvE4I0UUIw77PWiBi.jpg",
         "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia · YouTube",
         "overview": "The Rock Centipede Existence Evolves into a Death Amude, trapping Elymas and Ruche in a desperate situation.",
         "runtime": 24,
         "airingAt": 1792108800,
@@ -495,7 +531,7 @@
         "title": "Episode 17 - Guildmaster Hailenn",
         "thumbnail": "https://image.tmdb.org/t/p/original/4ZRJ4vzEM84QF4BY6p0tHFeQLmp.jpg",
         "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia · YouTube",
         "overview": "Elymas is unsettled by the Dreamlord’s Existence Evolution, so he asks to meet with the guildmaster.",
         "runtime": 24,
         "airingAt": 1792713600,
@@ -507,7 +543,7 @@
         "title": "Episode 18 - Blacksmith Veruga",
         "thumbnail": "https://image.tmdb.org/t/p/original/4u58kUcxeT4mDWNryWBwcKYKNKw.jpg",
         "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia · YouTube",
         "overview": "In order to process the mythril they acquired, Elymas and Ruche visit a skilled blacksmith.",
         "runtime": 24,
         "airingAt": 1793318400,
@@ -519,7 +555,7 @@
         "title": "Episode 19 - Empress of the Angler Clan",
         "thumbnail": "https://image.tmdb.org/t/p/original/laeTCgKUSR2UYC2S1eGjuStmYA0.jpg",
         "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia · YouTube",
         "overview": "Elymas is challenged to a fishing contest by the leader of the Sea Dragon’s Fang angler clan.",
         "runtime": 24,
         "airingAt": 1793923200,
@@ -531,7 +567,7 @@
         "title": "Episode 20 - Magic Swordsman Hilde",
         "thumbnail": "https://image.tmdb.org/t/p/original/cEHg0Nsw0168AN0QxVTUBG3Zzvw.jpg",
         "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia · YouTube",
         "overview": "Elymas and Ruche return to pick up their sword and discover that someone else is trying to buy it.",
         "runtime": 24,
         "airingAt": 1794528000,
@@ -543,7 +579,7 @@
         "title": "Episode 21 - Blackened Flameblade",
         "thumbnail": "https://image.tmdb.org/t/p/original/c1YweJZcvXqRLoBPVPiBCit2vf4.jpg",
         "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia · YouTube",
         "overview": "Carlos, who is investigating the monster disasters in the area, invites Elymas and Ruche on a Raid Quest.",
         "runtime": 24,
         "airingAt": 1795132800,
@@ -555,7 +591,7 @@
         "title": "Episode 22 - Hunter Kelt and Priest Maebel",
         "thumbnail": "https://image.tmdb.org/t/p/original/hlCHzQ2HI42tm6wn4hxXS2QEUlw.jpg",
         "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia · YouTube",
         "overview": "Elymas and Ruche team up with new members, but a minor conflict leads to tension within the party.",
         "runtime": 24,
         "airingAt": 1795737600,
@@ -567,7 +603,7 @@
         "title": "Episode 23 - Three-Armed God of Death",
         "thumbnail": "https://image.tmdb.org/t/p/original/c6MOP5gwJRo16CP5EG2QTmNHWYt.jpg",
         "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia · YouTube",
         "overview": "The party misreads a map and wanders into a dead end, where they’re attacked by a powerful monster.",
         "runtime": 24,
         "airingAt": 1796342400,
@@ -579,7 +615,7 @@
         "title": "Episode 24 - Crystal of Evil Purpose",
         "thumbnail": "https://image.tmdb.org/t/p/original/4cOnoJdJJXSf1SvYOHKenkcJr0h.jpg",
         "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia · YouTube",
         "overview": "Elymas uses Dragonrage Deathgaze to destroy a Patchworque, and Kelt risks himself to save Ruche.",
         "runtime": 24,
         "airingAt": 1796947200,
@@ -591,7 +627,7 @@
         "title": "Episode 25 - Nightmare",
         "thumbnail": "https://image.tmdb.org/t/p/original/zqoZh7vj3vvn95pS0Ddsp8Blhib.jpg",
         "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia · YouTube",
         "overview": "As the Dreamlord closes in, the party members share their stats with each other to maximize their strength.",
         "runtime": 24,
         "airingAt": 1797552000,
@@ -603,7 +639,7 @@
         "title": "Episode 26 - Elymas the Reincarnated Heavy Knight",
         "thumbnail": "https://image.tmdb.org/t/p/original/6KQ9rBi4dJpFUu1E5shU1KtuPCt.jpg",
         "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "site": "YouTube Official",
+        "site": "Muse Asia · YouTube",
         "overview": "The party uses everything they have to suppress the Skull Lord’s attack, but it's not enough to defeat it.",
         "runtime": 24,
         "airingAt": 1798156800,
@@ -616,7 +652,7 @@
       {
         "id": "162222-YouTube",
         "site": "YouTube",
-        "displayName": "YouTube Official",
+        "displayName": "Muse Asia · YouTube",
         "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
         "accessTier": "free",
         "tierLabel": "Free · Official YouTube",
@@ -624,8 +660,8 @@
         "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/13-ZwR1Xwgtyrwa.png",
         "language": null,
         "youtubePlaylistId": "PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-        "youtubeChannelName": null,
-        "youtubePlaylistTitle": null,
+        "youtubeChannelName": "Muse Asia",
+        "youtubePlaylistTitle": "The Exiled Heavy Knight Knows How to Game the System [English Sub]",
         "embedUrl": "https://www.youtube.com/embed/ogO3mM9wULs?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ&autoplay=1&rel=0",
         "isTrailerOnly": false,
         "playlistVideos": [
@@ -1451,5 +1487,5 @@
     "companions": []
   },
   "seasonEpisodes": {},
-  "contentHash": "e645960b4c74ff4b"
+  "contentHash": "366b1f39545740a6"
 }
