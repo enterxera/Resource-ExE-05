@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-24T13:10:34.412Z",
-  "updatedAt": "2026-12-25T13:02:01.082Z",
+  "updatedAt": "2026-12-26T01:14:09.648Z",
   "completeness": {
     "episodeCount": 366,
     "episodeStillsCount": 366,
@@ -39,11 +39,11 @@
     "malScore": 8.01,
     "malRank": 755,
     "malPopularityRank": 32,
-    "malMembers": 2276712,
-    "malScoringUsers": 1298405,
-    "popularity": 2276712,
-    "favourites": 34685,
-    "trending": 48,
+    "malMembers": 2276859,
+    "malScoringUsers": 1298482,
+    "popularity": 2276859,
+    "favourites": 34678,
+    "trending": 68,
     "genres": [
       "Action",
       "Adventure",
@@ -51,7 +51,7 @@
       "Supernatural"
     ],
     "source": "MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1541/147774l.jpg",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1541/147774l.webp",
     "heroPoster": "https://image.tmdb.org/t/p/w500/2EewmxXe72ogD0EaWM8gqa0ccIw.jpg",
     "coverColor": "#f1a150",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg",
@@ -75,10 +75,6 @@
         "rank": 94
       },
       {
-        "name": "Afterlife",
-        "rank": 90
-      },
-      {
         "name": "Ghost",
         "rank": 88
       },
@@ -93,6 +89,78 @@
       {
         "name": "Demons",
         "rank": 81
+      },
+      {
+        "name": "Urban Fantasy",
+        "rank": 80
+      },
+      {
+        "name": "Philosophy",
+        "rank": 79
+      },
+      {
+        "name": "Ensemble Cast",
+        "rank": 73
+      },
+      {
+        "name": "Achronological Order",
+        "rank": 65
+      },
+      {
+        "name": "Reverse Isekai",
+        "rank": 60
+      },
+      {
+        "name": "Disability",
+        "rank": 60
+      },
+      {
+        "name": "Kuudere",
+        "rank": 60
+      },
+      {
+        "name": "Body Horror",
+        "rank": 60
+      },
+      {
+        "name": "Isekai",
+        "rank": 60
+      },
+      {
+        "name": "School",
+        "rank": 60
+      },
+      {
+        "name": "Language Barrier",
+        "rank": 51
+      },
+      {
+        "name": "Ninja",
+        "rank": 50
+      },
+      {
+        "name": "Tanned Skin",
+        "rank": 48
+      },
+      {
+        "name": "Tomboy",
+        "rank": 45
+      },
+      {
+        "name": "Tsundere",
+        "rank": 45
+      },
+      {
+        "name": "Centaur",
+        "rank": 42
+      },
+      {
+        "name": "Guns",
+        "rank": 40
+      },
+      {
+        "name": "Spearplay",
+        "rank": 33
       }
     ],
     "trailer": {
@@ -5140,5 +5208,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "eef3577f73f09b22"
+  "contentHash": "8fbac80e460e2c7e"
 }
