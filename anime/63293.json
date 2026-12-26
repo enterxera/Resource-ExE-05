@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-26T01:12:21.869Z",
-  "updatedAt": "2026-12-26T01:12:21.869Z",
+  "updatedAt": "2026-12-26T12:57:40.679Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -34,16 +34,16 @@
     "seasonYear": 2026,
     "episodes": 12,
     "duration": 23,
-    "averageScore": 78,
+    "averageScore": 77,
     "meanScore": 77,
-    "malScore": 7.76,
-    "malRank": 1278,
-    "malPopularityRank": 2133,
-    "malMembers": 123763,
-    "malScoringUsers": 21584,
-    "popularity": 123763,
+    "malScore": 7.74,
+    "malRank": 1363,
+    "malPopularityRank": 2125,
+    "malMembers": 124568,
+    "malScoringUsers": 23639,
+    "popularity": 124568,
     "favourites": 1839,
-    "trending": 294,
+    "trending": 176,
     "genres": [
       "Historical",
       "Romance"
@@ -66,51 +66,51 @@
       },
       {
         "name": "Assassins",
-        "rank": 90
-      },
-      {
-        "name": "Heterosexual",
-        "rank": 82
-      },
-      {
-        "name": "Josei",
-        "rank": 82
+        "rank": 84
       },
       {
         "name": "Marriage",
+        "rank": 82
+      },
+      {
+        "name": "Heterosexual",
         "rank": 80
       },
       {
-        "name": "Historical",
+        "name": "Josei",
         "rank": 80
+      },
+      {
+        "name": "Oiran",
+        "rank": 76
       },
       {
         "name": "Survival",
         "rank": 76
       },
       {
-        "name": "Oiran",
-        "rank": 72
+        "name": "Historical",
+        "rank": 75
       },
       {
         "name": "Ojou-sama",
-        "rank": 70
+        "rank": 72
       },
       {
         "name": "Female Protagonist",
-        "rank": 70
+        "rank": 66
       },
       {
         "name": "Primarily Adult Cast",
-        "rank": 68
-      },
-      {
-        "name": "Disability",
         "rank": 60
       },
       {
+        "name": "Disability",
+        "rank": 56
+      },
+      {
         "name": "Male Protagonist",
-        "rank": 40
+        "rank": 45
       }
     ],
     "trailer": {
@@ -494,5 +494,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "9850650e1fc31d34"
+  "contentHash": "e14678512f7b3767"
 }
