@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-24T13:10:26.496Z",
-  "updatedAt": "2026-12-25T13:01:16.594Z",
+  "updatedAt": "2026-12-26T01:13:39.155Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -38,12 +38,12 @@
     "meanScore": 82,
     "malScore": 8.26,
     "malRank": 376,
-    "malPopularityRank": 2326,
-    "malMembers": 109821,
-    "malScoringUsers": 36152,
-    "popularity": 109821,
-    "favourites": 1515,
-    "trending": 67,
+    "malPopularityRank": 2314,
+    "malMembers": 110486,
+    "malScoringUsers": 36656,
+    "popularity": 110486,
+    "favourites": 1535,
+    "trending": 98,
     "genres": [
       "Adult Cast",
       "Drama",
@@ -94,6 +94,42 @@
       {
         "name": "Primarily Adult Cast",
         "rank": 82
+      },
+      {
+        "name": "Philosophy",
+        "rank": 79
+      },
+      {
+        "name": "Crime",
+        "rank": 78
+      },
+      {
+        "name": "Urban Fantasy",
+        "rank": 74
+      },
+      {
+        "name": "Urban",
+        "rank": 72
+      },
+      {
+        "name": "Work",
+        "rank": 72
+      },
+      {
+        "name": "Cyberpunk",
+        "rank": 65
+      },
+      {
+        "name": "Suicide",
+        "rank": 63
+      },
+      {
+        "name": "Anti-Hero",
+        "rank": 60
+      },
+      {
+        "name": "CGI",
+        "rank": 43
       }
     ],
     "trailer": {
@@ -477,5 +513,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "1a0fc93826a2ba06"
+  "contentHash": "fd40b383a6a48cd9"
 }
