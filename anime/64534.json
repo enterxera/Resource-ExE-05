@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-25T01:15:45.958Z",
-  "updatedAt": "2026-12-25T13:00:23.918Z",
+  "updatedAt": "2026-12-26T01:12:29.565Z",
   "completeness": {
     "episodeCount": 13,
     "episodeStillsCount": 13,
@@ -36,22 +36,22 @@
     "duration": 24,
     "averageScore": 86,
     "meanScore": 85,
-    "malScore": 8.57,
-    "malRank": 131,
-    "malPopularityRank": 2601,
-    "malMembers": 93559,
-    "malScoringUsers": 25880,
-    "popularity": 93559,
-    "favourites": 1434,
-    "trending": 223,
+    "malScore": 8.58,
+    "malRank": 124,
+    "malPopularityRank": 2584,
+    "malMembers": 94564,
+    "malScoringUsers": 28718,
+    "popularity": 94564,
+    "favourites": 1613,
+    "trending": 230,
     "genres": [
       "Drama",
       "Romance",
       "School"
     ],
     "source": "WEB_MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1963/159754l.jpg",
-    "heroPoster": "https://cdn.myanimelist.net/images/anime/1963/159754l.jpg",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1963/159754l.webp",
+    "heroPoster": "https://cdn.myanimelist.net/images/anime/1963/159754l.webp",
     "coverColor": "#e4a143",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
     "bannerSrcSet": "https://image.tmdb.org/t/p/w780/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg 780w, https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg 1280w",
@@ -63,35 +63,47 @@
     "tags": [
       {
         "name": "School",
-        "rank": 96
+        "rank": 97
       },
       {
         "name": "Shoujo",
-        "rank": 95
-      },
-      {
-        "name": "Coming of Age",
-        "rank": 90
+        "rank": 96
       },
       {
         "name": "Heterosexual",
-        "rank": 82
+        "rank": 84
       },
       {
         "name": "Primarily Teen Cast",
-        "rank": 80
+        "rank": 82
       },
       {
         "name": "Love Triangle",
-        "rank": 74
+        "rank": 77
       },
       {
         "name": "Female Protagonist",
-        "rank": 73
+        "rank": 77
+      },
+      {
+        "name": "Coming of Age",
+        "rank": 76
       },
       {
         "name": "Male Protagonist",
-        "rank": 72
+        "rank": 76
+      },
+      {
+        "name": "Ensemble Cast",
+        "rank": 70
+      },
+      {
+        "name": "Kuudere",
+        "rank": 60
+      },
+      {
+        "name": "Chibi",
+        "rank": 46
       }
     ],
     "trailer": {
@@ -447,7 +459,7 @@
         "url": "https://www.netflix.com/title/82031882",
         "site": "Netflix",
         "overview": "A long-overdue conversation with her mom cracks something open in Koyuki. As the seasons change and time passes, the last of her walls finally thaws.",
-        "runtime": 26,
+        "runtime": 24,
         "airingAt": 1798070400,
         "isUpcoming": false,
         "inSiteEmbedUrl": null,
@@ -487,5 +499,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "415556b8c0fc4aba"
+  "contentHash": "1ad57bcc629bccb4"
 }
