@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-28T15:57:39.774Z",
-  "updatedAt": "2026-12-25T13:00:54.620Z",
+  "updatedAt": "2026-12-26T01:13:01.413Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -41,11 +41,11 @@
     "malScore": 8.41,
     "malRank": 231,
     "malPopularityRank": 1110,
-    "malMembers": 263773,
-    "malScoringUsers": 61963,
-    "popularity": 263773,
-    "favourites": 3919,
-    "trending": 76,
+    "malMembers": 264484,
+    "malScoringUsers": 63302,
+    "popularity": 264484,
+    "favourites": 3939,
+    "trending": 130,
     "genres": [
       "Drama",
       "Historical",
@@ -53,8 +53,8 @@
       "Mystery"
     ],
     "source": "LIGHT_NOVEL",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1028/160277l.jpg",
-    "heroPoster": "https://cdn.myanimelist.net/images/anime/1028/160277l.jpg",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1028/160277l.webp",
+    "heroPoster": "https://cdn.myanimelist.net/images/anime/1028/160277l.webp",
     "coverColor": "#e4a128",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
     "bannerSrcSet": "https://image.tmdb.org/t/p/w780/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg 780w, https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg 1280w",
@@ -95,6 +95,42 @@
       {
         "name": "Work",
         "rank": 83
+      },
+      {
+        "name": "Royal Affairs",
+        "rank": 79
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 72
+      },
+      {
+        "name": "Survival",
+        "rank": 70
+      },
+      {
+        "name": "Class Struggle",
+        "rank": 68
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 65
+      },
+      {
+        "name": "Foreign",
+        "rank": 64
+      },
+      {
+        "name": "Seinen",
+        "rank": 63
+      },
+      {
+        "name": "Drugs",
+        "rank": 60
+      },
+      {
+        "name": "Maids",
+        "rank": 55
       }
     ],
     "trailer": {
@@ -1891,5 +1927,5 @@
       ]
     }
   },
-  "contentHash": "e025f063c6af3c3f"
+  "contentHash": "fd5bfdfb3b6608c1"
 }
