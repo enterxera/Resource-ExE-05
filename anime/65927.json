@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "malId": 65927,
+  "anilistId": 221606,
+  "status": "NOT_YET_RELEASED",
+  "isComplete": false,
+  "createdAt": "2026-12-26T01:13:08.845Z",
+  "updatedAt": "2026-12-26T01:13:08.845Z",
+  "completeness": {
+    "episodeCount": 2,
+    "episodeStillsCount": 2,
+    "episodeOverviewsCount": 2,
+    "providersCount": 0,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 65927,
+    "idMal": 65927,
+    "anilistId": 221606,
+    "title": "Firefly Wedding Season 2",
+    "romajiTitle": "Hotaru no Yomeiri 2nd Season",
+    "nativeTitle": "ホタルの嫁入り 第2期",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/jF0Y73x1pWq6noava9Cp900i8Tm.png",
+    "format": "TV",
+    "status": "NOT_YET_RELEASED",
+    "description": "Second season of Hotaru no Yomeiri.",
+    "season": null,
+    "seasonYear": 2027,
+    "episodes": null,
+    "duration": null,
+    "averageScore": null,
+    "meanScore": null,
+    "malScore": null,
+    "malRank": null,
+    "malPopularityRank": 11010,
+    "malMembers": 3557,
+    "malScoringUsers": 18,
+    "popularity": 3557,
+    "favourites": 21,
+    "trending": 124,
+    "genres": [
+      "Historical",
+      "Romance"
+    ],
+    "source": "WEB_MANGA",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1572/162417l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/d12ZcO1w3SRJrI57VFowHPO5Jo2.jpg",
+    "coverColor": "#50aee4",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg 780w, https://image.tmdb.org/t/p/w1280/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg 1280w",
+    "studios": [
+      "David Production"
+    ],
+    "nextAiringEpisode": null,
+    "siteUrl": "https://myanimelist.net/anime/65927",
+    "tags": [],
+    "trailer": {
+      "id": "9VWwlGPIj2U",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/9VWwlGPIj2U/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 144270,
+        "role": "Original Creator",
+        "name": "Oreco Tachibana",
+        "nativeName": "橘オレコ"
+      },
+      {
+        "id": 154204,
+        "role": "Director",
+        "name": "Takahiro Kamei",
+        "nativeName": "亀井隆広"
+      },
+      {
+        "id": 110655,
+        "role": "Series Composition",
+        "name": "Yuuko Kakihara",
+        "nativeName": "柿原優子"
+      },
+      {
+        "id": 110945,
+        "role": "Character Design",
+        "name": "Yukiko Aikei",
+        "nativeName": "愛敬由紀子"
+      },
+      {
+        "id": 110655,
+        "role": "Script",
+        "name": "Yuuko Kakihara",
+        "nativeName": "柿原優子"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 298761,
+        "characterName": "Satoko Kirigaya",
+        "characterNative": "桐ケ谷紗都子",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b298761-EU6Qgcu9AMQc.png",
+        "role": "MAIN",
+        "voiceActorName": "Lynn",
+        "voiceActorNative": null,
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n118806-2aFjOHv08Iwm.jpg"
+      },
+      {
+        "characterId": 298762,
+        "characterName": "Shinpei Gotou",
+        "characterNative": "後藤進平",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b298762-GJdjyPmhS8Ln.png",
+        "role": "MAIN",
+        "voiceActorName": "Kouki Uchiyama",
+        "voiceActorNative": "内山昂輝",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n96764-yJWGrhjanDJQ.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - Dear Mr. Shinpei",
+        "thumbnail": "https://image.tmdb.org/t/p/original/pyb5bsT3eIRowGRMl7FIe2ruxl3.jpg",
+        "url": "https://myanimelist.net/anime/65927",
+        "site": "TMDB Episode Guide",
+        "overview": "Satoko worries that she hasn't made her feelings clear to Shinpei and settles on writing him a letter.",
+        "runtime": 23,
+        "airingAt": 1797552000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - Someone I Want to Make Happy",
+        "thumbnail": "https://image.tmdb.org/t/p/original/iYioIG3FFlyPzrFCdnGaetUiFz6.jpg",
+        "url": "https://myanimelist.net/anime/65927",
+        "site": "TMDB Episode Guide",
+        "overview": "Kotaro tears Satoko away from Shinpei, but is she any safer with her bodyguard than with the assassin?",
+        "runtime": 23,
+        "airingAt": 1798156800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "WEB_MANGA",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "c6e125570c4d734a"
+}
