@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-12-12T06:54:12.388Z",
-  "updatedAt": "2026-12-26T01:12:44.732Z",
+  "updatedAt": "2026-12-26T12:57:56.906Z",
   "completeness": {
     "episodeCount": 26,
     "episodeStillsCount": 26,
@@ -35,15 +35,15 @@
     "episodes": 26,
     "duration": 24,
     "averageScore": 70,
-    "meanScore": 68,
+    "meanScore": 69,
     "malScore": 6.99,
-    "malRank": 5050,
-    "malPopularityRank": 2148,
-    "malMembers": 122620,
-    "malScoringUsers": 33793,
-    "popularity": 122620,
+    "malRank": 5051,
+    "malPopularityRank": 2140,
+    "malMembers": 123073,
+    "malScoringUsers": 34732,
+    "popularity": 123073,
     "favourites": 1704,
-    "trending": 192,
+    "trending": 131,
     "genres": [
       "Action",
       "Adventure",
@@ -96,16 +96,16 @@
         "rank": 75
       },
       {
-        "name": "Fishing",
-        "rank": 73
-      },
-      {
         "name": "Magic",
         "rank": 72
       },
       {
         "name": "Gore",
         "rank": 66
+      },
+      {
+        "name": "Fishing",
+        "rank": 60
       },
       {
         "name": "Medieval",
@@ -1487,5 +1487,5 @@
     "companions": []
   },
   "seasonEpisodes": {},
-  "contentHash": "366b1f39545740a6"
+  "contentHash": "50d2685814c879d9"
 }
