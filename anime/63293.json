@@ -1,0 +1,498 @@
+{
+  "schemaVersion": 1,
+  "malId": 63293,
+  "anilistId": 205909,
+  "status": "FINISHED",
+  "isComplete": false,
+  "createdAt": "2026-12-26T01:12:21.869Z",
+  "updatedAt": "2026-12-26T01:12:21.869Z",
+  "completeness": {
+    "episodeCount": 12,
+    "episodeStillsCount": 12,
+    "episodeOverviewsCount": 12,
+    "providersCount": 1,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 63293,
+    "idMal": 63293,
+    "anilistId": 205909,
+    "title": "Firefly Wedding",
+    "romajiTitle": "Hotaru no Yomeiri",
+    "nativeTitle": "ホタルの嫁入り",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/jF0Y73x1pWq6noava9Cp900i8Tm.png",
+    "format": "TV",
+    "status": "FINISHED",
+    "description": "Raised in an affluent family, Satoko Kirigaya leads a peaceful and happy life despite her heart condition. Though she wants to fulfil her loving father's wish for her to get married, Satoko fears that any marriage proposals she receives will eventually be withdrawn once the prospective grooms' families find out about her illness. However, these concerns quickly become irrelevant when Satoko is abducted and taken to an island known for its lawlessness.\n\nImprisoned and awaiting execution, Satoko finds solace in Shinpei Gotou, the man who was supposed to take her life. Against all odds, Shinpei accepts Satoko's marriage proposal and saves her from hordes of assassins. While Satoko only proposed to Shinpei to save her own life, as she starts to discover his true character, she may realize that he is exactly the man she has been waiting for.\n\n[Written by MAL Rewrite]",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 12,
+    "duration": 23,
+    "averageScore": 78,
+    "meanScore": 77,
+    "malScore": 7.76,
+    "malRank": 1278,
+    "malPopularityRank": 2133,
+    "malMembers": 123763,
+    "malScoringUsers": 21584,
+    "popularity": 123763,
+    "favourites": 1839,
+    "trending": 294,
+    "genres": [
+      "Historical",
+      "Romance"
+    ],
+    "source": "WEB_MANGA",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1172/159893l.webp",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/954dt0dTqoUhIW0EvMFZ0KvVQmk.jpg",
+    "coverColor": "#aebb35",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg 780w, https://image.tmdb.org/t/p/w1280/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg 1280w",
+    "studios": [
+      "David Production"
+    ],
+    "nextAiringEpisode": null,
+    "siteUrl": "https://myanimelist.net/anime/63293",
+    "tags": [
+      {
+        "name": "Yandere",
+        "rank": 95
+      },
+      {
+        "name": "Assassins",
+        "rank": 90
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 82
+      },
+      {
+        "name": "Josei",
+        "rank": 82
+      },
+      {
+        "name": "Marriage",
+        "rank": 80
+      },
+      {
+        "name": "Historical",
+        "rank": 80
+      },
+      {
+        "name": "Survival",
+        "rank": 76
+      },
+      {
+        "name": "Oiran",
+        "rank": 72
+      },
+      {
+        "name": "Ojou-sama",
+        "rank": 70
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 70
+      },
+      {
+        "name": "Primarily Adult Cast",
+        "rank": 68
+      },
+      {
+        "name": "Disability",
+        "rank": 60
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 40
+      }
+    ],
+    "trailer": {
+      "id": "Ex9LrBK-7hk",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Ex9LrBK-7hk/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 144270,
+        "role": "Original Creator",
+        "name": "Oreco Tachibana",
+        "nativeName": "橘オレコ"
+      },
+      {
+        "id": 154204,
+        "role": "Director",
+        "name": "Takahiro Kamei",
+        "nativeName": "亀井隆広"
+      },
+      {
+        "id": 110655,
+        "role": "Series Composition",
+        "name": "Yuuko Kakihara",
+        "nativeName": "柿原優子"
+      },
+      {
+        "id": 110945,
+        "role": "Character Design",
+        "name": "Yukiko Aikei",
+        "nativeName": "愛敬由紀子"
+      },
+      {
+        "id": 269677,
+        "role": "Sub Character Design",
+        "name": "Mikio",
+        "nativeName": "みき尾"
+      },
+      {
+        "id": 110711,
+        "role": "Prop Design",
+        "name": "Naohiro Washio",
+        "nativeName": "鷲尾直広"
+      },
+      {
+        "id": 142285,
+        "role": "Prop Design",
+        "name": "Ryou Hirata",
+        "nativeName": "ヒラタリョウ"
+      },
+      {
+        "id": 183349,
+        "role": "Prop Design",
+        "name": "Yutaka Araki",
+        "nativeName": "荒木裕"
+      },
+      {
+        "id": 409188,
+        "role": "Prop Design",
+        "name": "Kyouhiko Tsuzumiyama",
+        "nativeName": "鼓山キョウヒコ"
+      },
+      {
+        "id": 128739,
+        "role": "Art Director",
+        "name": "Kouhei Honda",
+        "nativeName": "本田光平"
+      },
+      {
+        "id": 104374,
+        "role": "Art Design",
+        "name": "Shin Watanabe",
+        "nativeName": "渡辺紳"
+      },
+      {
+        "id": 121855,
+        "role": "Art Design",
+        "name": "Nobuhito Sue",
+        "nativeName": "須江信人"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 298761,
+        "characterName": "Satoko Kirigaya",
+        "characterNative": "桐ケ谷紗都子",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b298761-EU6Qgcu9AMQc.png",
+        "role": "MAIN",
+        "voiceActorName": "Lynn",
+        "voiceActorNative": null,
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n118806-2aFjOHv08Iwm.jpg"
+      },
+      {
+        "characterId": 298762,
+        "characterName": "Shinpei Gotou",
+        "characterNative": "後藤進平",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b298762-GJdjyPmhS8Ln.png",
+        "role": "MAIN",
+        "voiceActorName": "Kouki Uchiyama",
+        "voiceActorNative": "内山昂輝",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n96764-yJWGrhjanDJQ.png"
+      },
+      {
+        "characterId": 405457,
+        "characterName": "Mitsueda",
+        "characterNative": "三枝",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b405457-YnPjHMlo6ztR.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kenjirou Tsuda",
+        "voiceActorNative": "津田健次郎",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95591-WQGdD3ubbeoq.jpg"
+      },
+      {
+        "characterId": 405458,
+        "characterName": "Koutarou Ogawa",
+        "characterNative": "小川康太郎",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b405458-QA46EE44Ens6.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kento Itou",
+        "voiceActorNative": "伊東健人",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n122874-Ay8XWEJ7ljUf.jpg"
+      },
+      {
+        "characterId": 410854,
+        "characterName": "Yukari",
+        "characterNative": "紫",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b410854-jqjUZN0RGEJK.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kanon Amane",
+        "voiceActorNative": "天希かのん",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n161090-ZbTGSo6kZHEo.jpg"
+      },
+      {
+        "characterId": 411350,
+        "characterName": "Eishin Nitobe",
+        "characterNative": "新渡戸栄進",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b411350-OgvfOBjGnMBL.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kazuyuki Okitsu",
+        "voiceActorNative": "興津和幸",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n102288-xqcBKreDyZYN.png"
+      },
+      {
+        "characterId": 411392,
+        "characterName": "Juubei Kirigaya",
+        "characterNative": "桐ヶ谷十兵衛",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b411392-qYC9Euo5JLCR.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kazuhiro Yamaji",
+        "voiceActorNative": "山路和弘",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n101755-LsVbHCwg6Pel.png"
+      },
+      {
+        "characterId": 411393,
+        "characterName": "Miwako Kirigaya",
+        "characterNative": "桐ヶ谷美和子",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b411393-qYuniIzbJRVu.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Hika Tsukishiro",
+        "voiceActorNative": "月城日花",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n280420-OQvfhdEqx5pW.png"
+      },
+      {
+        "characterId": 411794,
+        "characterName": "Aoi",
+        "characterNative": "葵",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b411794-ygVdpy0Z06sE.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Natsuko Abe",
+        "voiceActorNative": "阿部菜摘子",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n273563-zaf0wqG0KTCL.jpg"
+      },
+      {
+        "characterId": 411931,
+        "characterName": "Sawarabi",
+        "characterNative": "早蕨",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b411931-dEhVzNXFMMw6.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Natsumi Kawaida",
+        "voiceActorNative": "川井田夏海",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n151445-TDuyJIifzLcG.png"
+      },
+      {
+        "characterId": 411933,
+        "characterName": "Hatsune",
+        "characterNative": "初音",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b411933-DY4B1QBJRqz6.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Sena Koizumi",
+        "voiceActorNative": "小泉瀬奈",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n391210-WHtc3Bc66lv1.png"
+      },
+      {
+        "characterId": 411934,
+        "characterName": "Yamamoto",
+        "characterNative": "山本",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b411934-nkFDAyK5S28N.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Soushirou Hori",
+        "voiceActorNative": "堀総士郎",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n131554-gpNdBDdDPzYI.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - An Unwanted Repayment",
+        "thumbnail": "https://image.tmdb.org/t/p/original/5eeSPZOaK7tBHzIyHqFITdLEaEN.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383999",
+        "site": "Crunchyroll",
+        "overview": "A frail young lady finds herself kidnapped. Her only hope is to win over a man hired to kill her.",
+        "runtime": 23,
+        "airingAt": 1791504000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - Tennyo Island",
+        "thumbnail": "https://image.tmdb.org/t/p/original/dSzYsg5GXnGUXgeV5t71v6cb604.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383999",
+        "site": "Crunchyroll",
+        "overview": "Satoko struggles to keep on her dangerous rescuer's good side while learning about her predicament.",
+        "runtime": 23,
+        "airingAt": 1792108800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - A Watchful Rat",
+        "thumbnail": "https://image.tmdb.org/t/p/original/13xA5hCspwLAkCGsTLNXshkKNV5.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383999",
+        "site": "Crunchyroll",
+        "overview": "Satoko agrees to Shinpei's plan: Become a courtesan and convince a wealthy man to buy her out.",
+        "runtime": 23,
+        "airingAt": 1792713600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - I'll Set You Free",
+        "thumbnail": "https://image.tmdb.org/t/p/original/6mDlNnCZzuSxhq62qwmealRtZT6.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383999",
+        "site": "Crunchyroll",
+        "overview": "Satoko grapples with Shinpei's violent tendencies and her own feelings.",
+        "runtime": 23,
+        "airingAt": 1793318400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 5 - Hurt",
+        "thumbnail": "https://image.tmdb.org/t/p/original/5I3KjomprSiiTJ6eY2qpvS0JMGX.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383999",
+        "site": "Crunchyroll",
+        "overview": "Shinpei's attentions to Satoko earn her the courtesans' ire.",
+        "runtime": 23,
+        "airingAt": 1793923200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 6 - Honest Feelings",
+        "thumbnail": "https://image.tmdb.org/t/p/original/pKVuDuWMn7bv3WKonSs6YjGcpJF.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383999",
+        "site": "Crunchyroll",
+        "overview": "Yukari's jealousy tests Satoko's resolve to protect herself, and a friendship masks darker motives.",
+        "runtime": 23,
+        "airingAt": 1794528000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 7 - A Devil and His Heart",
+        "thumbnail": "https://image.tmdb.org/t/p/original/k7i2PvzsNEnG60wzxobghra6O1m.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383999",
+        "site": "Crunchyroll",
+        "overview": "Satoko and Shinpei set sail for the mainland, but the island's gangsters won't let them go without a fight.",
+        "runtime": 23,
+        "airingAt": 1795132800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 8 - The Bodyguard",
+        "thumbnail": "https://image.tmdb.org/t/p/original/h3Fvw0ebCKwvznLHowgYUuU61W.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383999",
+        "site": "Crunchyroll",
+        "overview": "When a bodyguard comes to reclaim her, Satoko finds herself torn between her family and Shinpei.",
+        "runtime": 23,
+        "airingAt": 1795737600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 9 - How to Kill a Third Wheel",
+        "thumbnail": "https://image.tmdb.org/t/p/original/kpa6mSrfARoDk8xTbTYw1PrZkFH.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383999",
+        "site": "Crunchyroll",
+        "overview": "Shinpei tries to assassinate Kotaro in a jealous rage, and Satoko attempts to mediate.",
+        "runtime": 23,
+        "airingAt": 1796342400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 10 - Certainty",
+        "thumbnail": "https://image.tmdb.org/t/p/original/usdTAOqu9nnjvVV4z1x3JSHG7aI.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383999",
+        "site": "Crunchyroll",
+        "overview": "An unexpected visitor reveals the truth behind Satoko's kidnapping.",
+        "runtime": 23,
+        "airingAt": 1796947200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 11 - Dear Mr. Shinpei",
+        "thumbnail": "https://image.tmdb.org/t/p/original/pyb5bsT3eIRowGRMl7FIe2ruxl3.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383999",
+        "site": "Crunchyroll",
+        "overview": "Satoko worries that she hasn't made her feelings clear to Shinpei and settles on writing him a letter.",
+        "runtime": 23,
+        "airingAt": 1797552000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 12 - Someone I Want to Make Happy",
+        "thumbnail": "https://image.tmdb.org/t/p/original/iYioIG3FFlyPzrFCdnGaetUiFz6.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383999",
+        "site": "Crunchyroll",
+        "overview": "Kotaro tears Satoko away from Shinpei, but is she any safer with her bodyguard than with the assassin?",
+        "runtime": 23,
+        "airingAt": 1798156800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "159910-Crunchyroll",
+        "site": "Crunchyroll",
+        "displayName": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00383999",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#F88B24",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "WEB_MANGA",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "9850650e1fc31d34"
+}
