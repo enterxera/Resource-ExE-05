@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-24T13:09:31.602Z",
-  "updatedAt": "2026-12-25T13:00:47.224Z",
+  "updatedAt": "2026-12-26T01:13:23.868Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -37,13 +37,13 @@
     "averageScore": 74,
     "meanScore": 74,
     "malScore": 7.36,
-    "malRank": 2909,
-    "malPopularityRank": 2624,
-    "malMembers": 91968,
-    "malScoringUsers": 27918,
-    "popularity": 91968,
-    "favourites": 1167,
-    "trending": 97,
+    "malRank": 2861,
+    "malPopularityRank": 2613,
+    "malMembers": 92694,
+    "malScoringUsers": 28885,
+    "popularity": 92694,
+    "favourites": 1185,
+    "trending": 110,
     "genres": [
       "Action",
       "Comedy",
@@ -92,6 +92,42 @@
       {
         "name": "Urban Fantasy",
         "rank": 70
+      },
+      {
+        "name": "Parody",
+        "rank": 68
+      },
+      {
+        "name": "Delinquents",
+        "rank": 60
+      },
+      {
+        "name": "Shounen",
+        "rank": 60
+      },
+      {
+        "name": "Swordplay",
+        "rank": 60
+      },
+      {
+        "name": "Gore",
+        "rank": 53
+      },
+      {
+        "name": "Assassins",
+        "rank": 40
+      },
+      {
+        "name": "Female Harem",
+        "rank": 40
+      },
+      {
+        "name": "Dragons",
+        "rank": 33
+      },
+      {
+        "name": "Gangs",
+        "rank": 20
       }
     ],
     "trailer": {
@@ -629,5 +665,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "17f433ea261df412"
+  "contentHash": "365cd70aa6d57caf"
 }
