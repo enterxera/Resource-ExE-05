@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 1,
+  "malId": 61014,
+  "anilistId": 186742,
+  "status": "FINISHED",
+  "isComplete": false,
+  "createdAt": "2026-12-26T01:13:16.221Z",
+  "updatedAt": "2026-12-26T01:13:16.221Z",
+  "completeness": {
+    "episodeCount": 11,
+    "episodeStillsCount": 11,
+    "episodeOverviewsCount": 11,
+    "providersCount": 1,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 61014,
+    "idMal": 61014,
+    "anilistId": 186742,
+    "title": "A Certain Dark Item",
+    "romajiTitle": "Toaru Anbu no Item",
+    "nativeTitle": "とある暗部の少女共棲",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/xp8ia0NMcKgc5fnV3rDRgSLOrbk.png",
+    "format": "TV",
+    "status": "FINISHED",
+    "description": "In Academy City, where supernatural abilities are part of everyday science, the city's peace is upheld by an unseen force—the dark side. Among the covert operatives is ITEM, a four-member elite unit. With Rikou Takitsubo's tracking abilities, Frenda Seivelun's explosive expertise, Saiai Kinuhata's impenetrable defense, and Shizuri Mugino's overwhelming power as one of Academy City's seven Level 5 espers, they navigate the city's underbelly, taking on secret missions that never make the headlines.\n\nAs their latest assignment unfolds, the team moves with precision, unaware that their actions are setting the stage for a tragedy that will test their bonds of trust, friendship, and survival in the unforgiving darkness of Academy City.\n\n(Source: MAL News)",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 11,
+    "duration": 24,
+    "averageScore": 75,
+    "meanScore": 67,
+    "malScore": 7.48,
+    "malRank": 2342,
+    "malPopularityRank": 4303,
+    "malMembers": 38854,
+    "malScoringUsers": 5649,
+    "popularity": 38854,
+    "favourites": 233,
+    "trending": 115,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Sci-Fi",
+      "Super Power",
+      "Urban Fantasy"
+    ],
+    "source": "LIGHT_NOVEL",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1531/159988l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/zMaqNvoaeTD6XYszBkz6Oz6ngWK.jpg",
+    "coverColor": "#35f1a1",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/dANKBnapgjG7QmXeRZ6xQg8czX0.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/dANKBnapgjG7QmXeRZ6xQg8czX0.jpg 780w, https://image.tmdb.org/t/p/w1280/dANKBnapgjG7QmXeRZ6xQg8czX0.jpg 1280w",
+    "studios": [
+      "J.C.Staff"
+    ],
+    "nextAiringEpisode": null,
+    "siteUrl": "https://myanimelist.net/anime/61014",
+    "tags": [
+      {
+        "name": "Primarily Female Cast",
+        "rank": 86
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 79
+      },
+      {
+        "name": "Super Power",
+        "rank": 75
+      },
+      {
+        "name": "Human Experimentation",
+        "rank": 73
+      },
+      {
+        "name": "Ojou-sama",
+        "rank": 60
+      },
+      {
+        "name": "Anti-Hero",
+        "rank": 60
+      },
+      {
+        "name": "Urban Fantasy",
+        "rank": 55
+      },
+      {
+        "name": "Urban",
+        "rank": 50
+      },
+      {
+        "name": "Criminal Organization",
+        "rank": 40
+      },
+      {
+        "name": "Crime",
+        "rank": 40
+      },
+      {
+        "name": "Dystopian",
+        "rank": 40
+      },
+      {
+        "name": "Gore",
+        "rank": 40
+      }
+    ],
+    "trailer": {
+      "id": "NNHxQJgZdbQ",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/NNHxQJgZdbQ/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 100389,
+        "role": "Original Story",
+        "name": "Kazuma Kamachi",
+        "nativeName": "鎌池和馬"
+      },
+      {
+        "id": 101795,
+        "role": "Original Character Design",
+        "name": "Kiyotaka Haimura",
+        "nativeName": "灰村キヨタカ"
+      },
+      {
+        "id": 122198,
+        "role": "Original Character Design",
+        "name": "Nilitsu",
+        "nativeName": "ニリツ"
+      },
+      {
+        "id": 103539,
+        "role": "Director",
+        "name": "Tatsuyuki Nagai",
+        "nativeName": "長井龍雪"
+      },
+      {
+        "id": 121294,
+        "role": "Character Design",
+        "name": "Shigeki Kimoto",
+        "nativeName": "木本茂樹"
+      },
+      {
+        "id": 222832,
+        "role": "Art Director",
+        "name": "Teruhiko Niita",
+        "nativeName": "丹伊田輝彦"
+      },
+      {
+        "id": 132886,
+        "role": "Color Design",
+        "name": "Tomomi Andou",
+        "nativeName": "安藤智美"
+      },
+      {
+        "id": 132889,
+        "role": "Director of Photography",
+        "name": "Shingo Fukuyo",
+        "nativeName": "福世晋吾"
+      },
+      {
+        "id": 132779,
+        "role": "Editing",
+        "name": "Shigeru Nishiyama",
+        "nativeName": "西山茂"
+      },
+      {
+        "id": 103074,
+        "role": "Sound Director",
+        "name": "Jin Aketagawa",
+        "nativeName": "明田川仁"
+      },
+      {
+        "id": 103542,
+        "role": "Music",
+        "name": "Maiko Iuchi",
+        "nativeName": "井内舞子"
+      },
+      {
+        "id": 112181,
+        "role": "Theme Song Performance (ED)",
+        "name": "KISIDA KYOUDAN & THE AKEBOSI ROCKETS",
+        "nativeName": "岸田教団＆THE明星ロケッツ"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 30040,
+        "characterName": "Frenda Seivelun",
+        "characterNative": "フレンダ・セイヴェルン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b30040-vDEc1im86iOl.png",
+        "role": "MAIN",
+        "voiceActorName": "Maaya Uchida",
+        "voiceActorNative": "内田真礼",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n108639-LLrR4WptCh5s.png"
+      },
+      {
+        "characterId": 30041,
+        "characterName": "Shizuri Mugino",
+        "characterNative": "麦野沈利",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b30041-erSirxXReYgr.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Ami Koshimizu",
+        "voiceActorNative": "小清水亜美",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95070-klkIfKz1VItS.png"
+      },
+      {
+        "characterId": 30042,
+        "characterName": "Rikou Takitsubo",
+        "characterNative": "滝壺理后",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/30042.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Aya Suzaki",
+        "voiceActorNative": "洲崎綾",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n114834-WWHMBVvu2Lzu.png"
+      },
+      {
+        "characterId": 40140,
+        "characterName": "Saiai Kinuhata",
+        "characterNative": "絹旗最愛",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/40140.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Chinatsu Akasaki",
+        "voiceActorNative": "赤﨑千夏",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n107652-wHdkKzhetbiH.jpg"
+      },
+      {
+        "characterId": 13701,
+        "characterName": "Mikoto Misaka",
+        "characterNative": "御坂美琴",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b13701-aFJLRPGAWAae.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Rina Satou",
+        "voiceActorNative": "佐藤利奈",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95241-RJzWi8jGM7rq.jpg"
+      },
+      {
+        "characterId": 26941,
+        "characterName": "Mii Konori",
+        "characterNative": "固法美偉",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b26941-UiiSbaYLfTqO.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kana Ueda",
+        "voiceActorNative": "植田佳奈",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95116-NvhEn6vNMiAq.png"
+      },
+      {
+        "characterId": 29083,
+        "characterName": "Aiho Yomikawa",
+        "characterNative": "黄泉川愛穂",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/n29083-Vz6a756sENoV.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yuuko Kaida",
+        "voiceActorNative": "甲斐田裕子",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95428-1e4kSvr5fkmQ.png"
+      },
+      {
+        "characterId": 29827,
+        "characterName": "Wataru Kurozuma",
+        "characterNative": "黒妻綿流",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/29827.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Katsuyuki Konishi",
+        "voiceActorNative": "小西克幸",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95020-uOJO2IlwpcX0.png"
+      },
+      {
+        "characterId": 40136,
+        "characterName": "Misaki Shokuhou",
+        "characterNative": "食蜂操祈",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b40136-m9mT3WAabqXa.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Azumi Asakura",
+        "voiceActorNative": "浅倉杏美",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n96722-FChWIHk6JgOX.jpg"
+      },
+      {
+        "characterId": 41373,
+        "characterName": "Fremea Seivelun",
+        "characterNative": "フレメア＝セイヴェルン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/41373.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yui Ogura",
+        "voiceActorNative": "小倉唯",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n105981-CDMPx1Q79Aum.png"
+      },
+      {
+        "characterId": 153162,
+        "characterName": "Mitori Kouzaku",
+        "characterNative": "警策看取",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b153162-p3znq4ddufCj.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Miyu Tomita",
+        "voiceActorNative": "富田美憂",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119518-vZN7TPy12iuu.png"
+      },
+      {
+        "characterId": 324015,
+        "characterName": "Choubi Hanano",
+        "characterNative": "華野超美",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b324015-eTp6gGMkf6sg.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Hana Hishikawa",
+        "voiceActorNative": "菱川花菜",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n260902-ohids5dn665e.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - ITEM",
+        "thumbnail": "https://image.tmdb.org/t/p/original/ezBiIiZfg3AG6SW3TAzif1J7XaV.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383991/a-certain-dark-item",
+        "site": "Crunchyroll",
+        "overview": "ITEM goes after a doctor performing unethical experiments on children.",
+        "runtime": 24,
+        "airingAt": 1791504000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - Saiai Kinuhata - Newcomer",
+        "thumbnail": "https://image.tmdb.org/t/p/original/pqfJrdUNEZTDgkcXqmecnbN0f2Y.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383991/a-certain-dark-item",
+        "site": "Crunchyroll",
+        "overview": "ITEM rescues a girl from the Dark May Project.",
+        "runtime": 24,
+        "airingAt": 1792108800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - Choubi Hanano - The Fifth",
+        "thumbnail": "https://image.tmdb.org/t/p/original/oDil7X0Gw3CNOkyXPdfx2mHbTUN.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383991/a-certain-dark-item",
+        "site": "Crunchyroll",
+        "overview": "Choubi Hanano joins ITEM as they investigate an underground fighting ring.",
+        "runtime": 24,
+        "airingAt": 1792713600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - Mitori Kouzaku - Liquid Shadow",
+        "thumbnail": "https://image.tmdb.org/t/p/original/gu4J43ANsDSaQxn5eDXmRi7etdy.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383991/a-certain-dark-item",
+        "site": "Crunchyroll",
+        "overview": "ITEM battles a girl who can make dolls and weapons from liquid metal.",
+        "runtime": 24,
+        "airingAt": 1793318400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 5 - Infiltration",
+        "thumbnail": "https://image.tmdb.org/t/p/original/w8z00Chw5cPcDbkYPSVEMvqZL5D.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383991/a-certain-dark-item",
+        "site": "Crunchyroll",
+        "overview": "Hanano infiltrates a secure building to get the information ITEM needs.",
+        "runtime": 24,
+        "airingAt": 1793923200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 6 - Colosseum",
+        "thumbnail": "https://image.tmdb.org/t/p/original/u3Ea03yieZvhQSCQ7HeC9QKbjDJ.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383991/a-certain-dark-item",
+        "site": "Crunchyroll",
+        "overview": "ITEM tracks down their quarry to an empty library where a fighting tournament is held.",
+        "runtime": 24,
+        "airingAt": 1794528000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 7 - ITEM vs. ITEM",
+        "thumbnail": "https://image.tmdb.org/t/p/original/2R7OndyDF6IJ0rcUQKEwV1fWYZ4.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383991/a-certain-dark-item",
+        "site": "Crunchyroll",
+        "overview": "ITEM faces off with their counterparts in the underground colosseum.",
+        "runtime": 24,
+        "airingAt": 1795132800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 8 - Plan",
+        "thumbnail": "https://image.tmdb.org/t/p/original/x1IcXsVxlYvf0xOggX93av1a6Bu.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383991/a-certain-dark-item",
+        "site": "Crunchyroll",
+        "overview": "ITEM comes up with a plan to get Hanano back and defeat the fakes.",
+        "runtime": 24,
+        "airingAt": 1795737600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 9 - Rescue",
+        "thumbnail": "https://image.tmdb.org/t/p/original/xfhfXmEAlLYNk4atM1Wr3VAZtPS.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383991/a-certain-dark-item",
+        "site": "Crunchyroll",
+        "overview": "The team goes to rescue Hanano from the fake ITEM.",
+        "runtime": 24,
+        "airingAt": 1796342400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 10 - Kaede Ibotanokikouji",
+        "thumbnail": "https://image.tmdb.org/t/p/original/2mu1OOlIsK0DXWPNHUNrX4pRH2s.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383991/a-certain-dark-item",
+        "site": "Crunchyroll",
+        "overview": "A furious ITEM corners Kaede in a bus stop.",
+        "runtime": 24,
+        "airingAt": 1797552000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 11 - Shizuri Mugino - Meltdowner",
+        "thumbnail": "https://image.tmdb.org/t/p/original/eNqcPGHCgchUVu22ASPqZGLMUnN.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383991/a-certain-dark-item",
+        "site": "Crunchyroll",
+        "overview": "Mugino faces Kaede in a final confrontation.",
+        "runtime": 24,
+        "airingAt": 1798156800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "169863-Crunchyroll",
+        "site": "Crunchyroll",
+        "displayName": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00383991/a-certain-dark-item",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#F88B24",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "LIGHT_NOVEL",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "cc86ae7950a30393"
+}
