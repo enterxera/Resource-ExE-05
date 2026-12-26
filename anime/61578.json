@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": false,
   "createdAt": "2026-12-25T13:01:46.023Z",
-  "updatedAt": "2026-12-26T01:14:02.049Z",
+  "updatedAt": "2026-12-26T12:59:18.750Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -38,12 +38,12 @@
     "meanScore": 76,
     "malScore": 7.85,
     "malRank": 1071,
-    "malPopularityRank": 2312,
-    "malMembers": 110662,
-    "malScoringUsers": 17198,
-    "popularity": 110662,
+    "malPopularityRank": 2309,
+    "malMembers": 110933,
+    "malScoringUsers": 17310,
+    "popularity": 110933,
     "favourites": 1377,
-    "trending": 73,
+    "trending": 57,
     "genres": [
       "Comedy",
       "Ecchi",
@@ -62,7 +62,7 @@
     "nextAiringEpisode": {
       "airingAt": 1798299000,
       "episode": 12,
-      "timeUntilAiring": 51362
+      "timeUntilAiring": 9045
     },
     "siteUrl": "https://myanimelist.net/anime/61578",
     "tags": [
@@ -464,7 +464,7 @@
       },
       {
         "title": "Episode 12 - Welcome Back!",
-        "thumbnail": "https://artworks.thetvdb.com/banners/v4/episode/11975559/screencap/6b2e8b1b1315c.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/4AbHDOoFI3RPoo7yoXNnbecypQq.jpg",
         "url": "https://www.bilibili.tv/en/media/2433041",
         "site": "Bilibili",
         "overview": null,
@@ -540,5 +540,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "2b8175b3c637c681"
+  "contentHash": "ac6293e79ecc9946"
 }
