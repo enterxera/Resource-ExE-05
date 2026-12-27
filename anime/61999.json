@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-12-12T11:21:31.281Z",
-  "updatedAt": "2026-12-26T12:58:19.337Z",
+  "updatedAt": "2026-12-27T05:46:57.408Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -36,14 +36,14 @@
     "duration": 24,
     "averageScore": 69,
     "meanScore": 68,
-    "malScore": 6.88,
-    "malRank": 5664,
-    "malPopularityRank": 4621,
-    "malMembers": 33101,
-    "malScoringUsers": 4443,
-    "popularity": 33101,
-    "favourites": 290,
-    "trending": 96,
+    "malScore": 6.86,
+    "malRank": 5789,
+    "malPopularityRank": 4591,
+    "malMembers": 33653,
+    "malScoringUsers": 5776,
+    "popularity": 33653,
+    "favourites": 296,
+    "trending": 67,
     "genres": [
       "Action",
       "Fantasy",
@@ -435,7 +435,7 @@
         "thumbnail": "https://image.tmdb.org/t/p/original/5MvuIq2HvJLeG1UiZuIRBNqMpLD.jpg",
         "url": "https://www.crunchyroll.com/series/GT00384015",
         "site": "Crunchyroll",
-        "overview": "The masks made Peru kill his master and friends. He won’t rest until every last one is destroyed.",
+        "overview": "Two powerful strangers appear with the intention of taking Peru away.",
         "runtime": 24,
         "airingAt": 1798243200,
         "isUpcoming": false,
@@ -1075,5 +1075,5 @@
     "companions": []
   },
   "seasonEpisodes": {},
-  "contentHash": "97aba972695b55b2"
+  "contentHash": "3f5f7195765f005d"
 }
