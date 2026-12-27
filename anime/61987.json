@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-28T15:57:39.774Z",
-  "updatedAt": "2026-12-26T12:58:26.909Z",
+  "updatedAt": "2026-12-27T05:46:12.234Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -39,13 +39,13 @@
     "averageScore": 84,
     "meanScore": 84,
     "malScore": 8.4,
-    "malRank": 231,
-    "malPopularityRank": 1110,
-    "malMembers": 264990,
-    "malScoringUsers": 64228,
-    "popularity": 264990,
-    "favourites": 3939,
-    "trending": 93,
+    "malRank": 239,
+    "malPopularityRank": 1108,
+    "malMembers": 265953,
+    "malScoringUsers": 66073,
+    "popularity": 265953,
+    "favourites": 3965,
+    "trending": 98,
     "genres": [
       "Drama",
       "Historical",
@@ -53,8 +53,8 @@
       "Mystery"
     ],
     "source": "LIGHT_NOVEL",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1028/160277l.webp",
-    "heroPoster": "https://cdn.myanimelist.net/images/anime/1028/160277l.webp",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1028/160277l.jpg",
+    "heroPoster": "https://cdn.myanimelist.net/images/anime/1028/160277l.jpg",
     "coverColor": "#e4a128",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
     "bannerSrcSet": "https://image.tmdb.org/t/p/w780/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg 780w, https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg 1280w",
@@ -1927,5 +1927,5 @@
       ]
     }
   },
-  "contentHash": "ba78ba0c0dc5f4e1"
+  "contentHash": "628a66778c7aea3f"
 }
