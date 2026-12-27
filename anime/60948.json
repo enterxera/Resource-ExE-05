@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "malId": 60948,
+  "anilistId": 186541,
+  "status": "FINISHED",
+  "isComplete": false,
+  "createdAt": "2026-12-27T18:05:44.795Z",
+  "updatedAt": "2026-12-27T18:05:44.795Z",
+  "completeness": {
+    "episodeCount": 13,
+    "episodeStillsCount": 13,
+    "episodeOverviewsCount": 13,
+    "providersCount": 1,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 60948,
+    "idMal": 60948,
+    "anilistId": 186541,
+    "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+    "romajiTitle": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
+    "nativeTitle": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/2n7hXr6wbzFwwJ0rWLiEkQHZByy.png",
+    "format": "TV",
+    "status": "FINISHED",
+    "description": "Sato Takahiro was an ordinary office worker and hobbyist gamer until the day he woke up on a spaceship–one that strangely resembled a craft from a favorite space-shooter game. With a decked-out ship, a crew full of babes, and a fantastic universe to explore, he's going to make the most of his good luck and create the life he's always dreamed of!\n\n(Source: Seven Seas Entertainment)",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 13,
+    "duration": 24,
+    "averageScore": 69,
+    "meanScore": 69,
+    "malScore": 6.86,
+    "malRank": 5832,
+    "malPopularityRank": 3707,
+    "malMembers": 50824,
+    "malScoringUsers": 10084,
+    "popularity": 50824,
+    "favourites": 536,
+    "trending": 475,
+    "genres": [
+      "Action",
+      "Isekai",
+      "Sci-Fi",
+      "Space"
+    ],
+    "source": "LIGHT_NOVEL",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1889/160053l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/u7ZpGNdkpqvCiMKjMiK3ghBiJxG.jpg",
+    "coverColor": "#d6bb78",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/k5G4ALskmO8GcSOO3fN8fePa9Ny.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/k5G4ALskmO8GcSOO3fN8fePa9Ny.jpg 780w, https://image.tmdb.org/t/p/w1280/k5G4ALskmO8GcSOO3fN8fePa9Ny.jpg 1280w",
+    "studios": [
+      "Studio A-CAT"
+    ],
+    "nextAiringEpisode": null,
+    "siteUrl": "https://myanimelist.net/anime/60948",
+    "tags": [
+      {
+        "name": "Space",
+        "rank": 100
+      },
+      {
+        "name": "Isekai",
+        "rank": 98
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 93
+      },
+      {
+        "name": "Female Harem",
+        "rank": 89
+      },
+      {
+        "name": "Elf",
+        "rank": 85
+      },
+      {
+        "name": "Space Opera",
+        "rank": 80
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 80
+      },
+      {
+        "name": "Maids",
+        "rank": 66
+      },
+      {
+        "name": "Guns",
+        "rank": 60
+      },
+      {
+        "name": "Robots",
+        "rank": 50
+      },
+      {
+        "name": "Seinen",
+        "rank": 50
+      },
+      {
+        "name": "Mahjong",
+        "rank": 20
+      }
+    ],
+    "trailer": {
+      "id": "Z9ofT53sz2U",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Z9ofT53sz2U/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 136293,
+        "role": "Original Story",
+        "name": "Ryuuto",
+        "nativeName": "リュート"
+      },
+      {
+        "id": 115773,
+        "role": "Original Character Design",
+        "name": "Tetsuhiro Nabeshima",
+        "nativeName": "鍋島テツヒロ"
+      },
+      {
+        "id": 106457,
+        "role": "Director",
+        "name": "Norihiko Nagahama",
+        "nativeName": "ながはまのりひこ"
+      },
+      {
+        "id": 106606,
+        "role": "Series Composition",
+        "name": "Takamitsu Kouno",
+        "nativeName": "鴻野貴光"
+      },
+      {
+        "id": 276584,
+        "role": "Character Design",
+        "name": "Masami Sueoka",
+        "nativeName": "末岡正美"
+      },
+      {
+        "id": 103074,
+        "role": "Sound Director",
+        "name": "Jin Aketagawa",
+        "nativeName": "明田川仁"
+      },
+      {
+        "id": 209641,
+        "role": "Music",
+        "name": "Kenta Higashiooji",
+        "nativeName": "東大路憲太"
+      },
+      {
+        "id": 100253,
+        "role": "Theme Song Performance (OP)",
+        "name": "FLOW",
+        "nativeName": "フロウ"
+      },
+      {
+        "id": 100253,
+        "role": "Theme Song Arrangement (OP)",
+        "name": "FLOW",
+        "nativeName": "フロウ"
+      },
+      {
+        "id": 160032,
+        "role": "Theme Song Lyrics (OP)",
+        "name": "Koushi Asakawa",
+        "nativeName": "浅川甲史"
+      },
+      {
+        "id": 160033,
+        "role": "Theme Song Composition (OP)",
+        "name": "Takeshi Asakawa",
+        "nativeName": "浅川岳史"
+      },
+      {
+        "id": 198591,
+        "role": "ADR Director (Brazilian Portuguese)",
+        "name": "Guilherme de Barros",
+        "nativeName": null
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 303042,
+        "characterName": "Takahiro Sato",
+        "characterNative": "佐藤孝弘",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b303042-4OAPc4EL9Fmh.png",
+        "role": "MAIN",
+        "voiceActorName": "Makoto Furukawa",
+        "voiceActorNative": "古川慎",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n112635-ORlGvRvgf5Nq.png"
+      },
+      {
+        "characterId": 394572,
+        "characterName": "Elma",
+        "characterNative": "エルマ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b394572-D2I4Lz304IL7.png",
+        "role": "MAIN",
+        "voiceActorName": "Anna Nagase",
+        "voiceActorNative": "永瀬アンナ",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n182100-drkeWjMKToYg.png"
+      },
+      {
+        "characterId": 394573,
+        "characterName": "Mimi",
+        "characterNative": "ミミ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b394573-c3YDndcbuat3.png",
+        "role": "MAIN",
+        "voiceActorName": "Konomi Inagaki",
+        "voiceActorNative": "稲垣好",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n271036-0ek5c2MkANNg.png"
+      },
+      {
+        "characterId": 394574,
+        "characterName": "Serena Halls",
+        "characterNative": "セレナ・ホールズ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b394574-nEMCFzT3nVFu.png",
+        "role": "MAIN",
+        "voiceActorName": "Haruka Shiraishi",
+        "voiceActorNative": "白石晴香",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n112629-U0y9a5Z9ogfk.png"
+      },
+      {
+        "characterId": 409271,
+        "characterName": "May",
+        "characterNative": "メイ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b409271-9d7b2LGMXmwv.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Saori Oonishi",
+        "voiceActorNative": "大西沙織",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n114884-UzAes6hUiiOJ.jpg"
+      },
+      {
+        "characterId": 409272,
+        "characterName": "Shoko",
+        "characterNative": "ショーコ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b409272-6BPqXDXKmG2m.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kana Ueda",
+        "voiceActorNative": "植田佳奈",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95116-NvhEn6vNMiAq.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - First Space Colony Visit",
+        "thumbnail": "https://image.tmdb.org/t/p/original/kkDx2SP47tzylSIadCemWp6vUX9.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+        "site": "Crunchyroll",
+        "overview": "Satou Takahiro awakens to find himself in a universe identical to his favorite sci-fi game.",
+        "runtime": 24,
+        "airingAt": 1791072000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - Mimi the Girl",
+        "thumbnail": "https://image.tmdb.org/t/p/original/y20tsuAVOiDEVtuSFSxhTh0PLMi.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+        "site": "Crunchyroll",
+        "overview": "After landing on the trade colony Tarmein Prime, Hiro rescues an orphan named Mimi.",
+        "runtime": 24,
+        "airingAt": 1791676800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - Elma",
+        "thumbnail": "https://image.tmdb.org/t/p/original/x3LHeh7rAqITJrtzH9FuxOB1OCD.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+        "site": "Crunchyroll",
+        "overview": "The space force demands that Elma pay for the damage she caused during the previous battle.",
+        "runtime": 24,
+        "airingAt": 1792281600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - A New Daily Life",
+        "thumbnail": "https://image.tmdb.org/t/p/original/wVqpyOVfxJBjJVfNXRmIChPBgON.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+        "site": "Crunchyroll",
+        "overview": "Hiro's crew take a break to go shopping and acquire some critical data after defeating some suspicious ships.",
+        "runtime": 24,
+        "airingAt": 1792886400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 5 - The Singing Crystal",
+        "thumbnail": "https://image.tmdb.org/t/p/original/hmOgMRjNXW5aqt6leKFKaMJV5qC.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+        "site": "Crunchyroll",
+        "overview": "Against a massive fleet, Hiro and his crew go on a reckless giant-killing mission.",
+        "runtime": 24,
+        "airingAt": 1793491200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 6 - The Arein System",
+        "thumbnail": "https://image.tmdb.org/t/p/original/atHoO2eImdLy0Z0O8TGiOVNW38M.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+        "site": "Crunchyroll",
+        "overview": "Hiro and his crew undergo a medical examination by Shouko, an inquisitive doctor.",
+        "runtime": 24,
+        "airingAt": 1794096000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 7 - The Pirate-Hunting Unit",
+        "thumbnail": "https://image.tmdb.org/t/p/original/gg7rqrcQ848y8ZYsLMCCypOYGco.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+        "site": "Crunchyroll",
+        "overview": "Just as Hiro's crew is about to leave on vacation, they receive a distress call from the local port authority.",
+        "runtime": 24,
+        "airingAt": 1794700800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 8 - Sleeping Beauty",
+        "thumbnail": "https://image.tmdb.org/t/p/original/pEvmDQ1VNK4edAHahIGfSkChsYa.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+        "site": "Crunchyroll",
+        "overview": "After a battle against space pirates, Hiro's crew recover a cold-sleep pod from the floating wreckage.",
+        "runtime": 24,
+        "airingAt": 1795305600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 9 - The Resort Planet Cierra III",
+        "thumbnail": "https://image.tmdb.org/t/p/original/1kKmDwjDUvHJFX47fwu1H0DJ1R8.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+        "site": "Crunchyroll",
+        "overview": "Hiro's crew land on the ocean planet of Cierra III and enjoy a luxurious vacation.",
+        "runtime": 24,
+        "airingAt": 1795910400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 10 - My Perfect Maidroid",
+        "thumbnail": "https://image.tmdb.org/t/p/original/qGgcj7K49PMBPyJPzCsgjYi8iTX.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+        "site": "Crunchyroll",
+        "overview": "Hiro's ideal maidroid is completed and joins the crew on their island vacation.",
+        "runtime": 24,
+        "airingAt": 1796515200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 11 - Attack",
+        "thumbnail": "https://image.tmdb.org/t/p/original/phG0KYjJwy1O6elYWPBLuoawR4x.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+        "site": "Crunchyroll",
+        "overview": "Hiro escorts a convoy to the Dexar system when a fleet suddenly blocks their path.",
+        "runtime": 24,
+        "airingAt": 1797120000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 12 - What Happens Twice Happens Thrice",
+        "thumbnail": "https://image.tmdb.org/t/p/original/cCYKFRZms3yNlyc7BX8TSNTvEI4.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+        "site": "Crunchyroll",
+        "overview": "Hiro escorts Count Dalenwald back to his territory, and they're ambushed by enemies as soon as they warp out.",
+        "runtime": 24,
+        "airingAt": 1797724800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 13 - Conclusion",
+        "thumbnail": "https://image.tmdb.org/t/p/original/iLGM8FNk7Shiadd2IdCF9Sva32d.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+        "site": "Crunchyroll",
+        "overview": "Hiro and his crew enter a dangerous asteroid belt to pursue Balthazar.",
+        "runtime": 24,
+        "airingAt": 1798329600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "156448-Crunchyroll",
+        "site": "Crunchyroll",
+        "displayName": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#F88B24",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "LIGHT_NOVEL",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "9644c75b2360010f"
+}
