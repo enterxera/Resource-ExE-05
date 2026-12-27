@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "malId": 61323,
   "anilistId": 189123,
-  "status": "RELEASING",
+  "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-29T04:50:15.564Z",
-  "updatedAt": "2026-12-26T12:59:26.097Z",
+  "updatedAt": "2026-12-27T18:05:36.850Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
-    "episodeOverviewsCount": 11,
+    "episodeOverviewsCount": 12,
     "providersCount": 1,
     "hasTitleLogo": true,
     "hasBackdrop": true,
@@ -28,7 +28,7 @@
     "nativeTitle": "アオのハコ Season2",
     "titleLogo": "/api/img?url=https%3A%2F%2Fartworks.thetvdb.com%2Fbanners%2Fv4%2Fseries%2F429934%2Fclearlogo%2F67b9257281182.png",
     "format": "TV",
-    "status": "RELEASING",
+    "status": "FINISHED",
     "description": "Second season of Ao no Hako.",
     "season": "FALL",
     "seasonYear": 2026,
@@ -36,14 +36,14 @@
     "duration": 24,
     "averageScore": 83,
     "meanScore": 83,
-    "malScore": 8.29,
-    "malRank": 337,
-    "malPopularityRank": 2207,
-    "malMembers": 118937,
-    "malScoringUsers": 15133,
-    "popularity": 118937,
-    "favourites": 1277,
-    "trending": 54,
+    "malScore": 8.34,
+    "malRank": 292,
+    "malPopularityRank": 2191,
+    "malMembers": 119960,
+    "malScoringUsers": 18653,
+    "popularity": 119960,
+    "favourites": 1284,
+    "trending": 484,
     "genres": [
       "Romance",
       "School",
@@ -60,11 +60,7 @@
     "studios": [
       "Electric Circus"
     ],
-    "nextAiringEpisode": {
-      "airingAt": 1798356600,
-      "episode": 12,
-      "timeUntilAiring": 66638
-    },
+    "nextAiringEpisode": null,
     "siteUrl": "https://myanimelist.net/anime/61323",
     "tags": [
       {
@@ -314,9 +310,9 @@
         "characterNative": "千夏の母",
         "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b314184-27vQ0voXftkD.png",
         "role": "SUPPORTING",
-        "voiceActorName": null,
-        "voiceActorNative": null,
-        "voiceActorImage": null
+        "voiceActorName": "Kaori Nazuka",
+        "voiceActorNative": "名塚佳織",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95078-tMm7zdlRNZ3P.jpg"
       },
       {
         "characterId": 314185,
@@ -473,14 +469,14 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 12 - Episode 12",
+        "title": "Episode 12 - My Boyfriend Is...",
         "thumbnail": "https://image.tmdb.org/t/p/original/vOpsL7lREhvnrpp9QYmT30t6Gfb.jpg",
         "url": "https://www.netflix.com/title/81663323",
         "site": "Netflix",
-        "overview": null,
+        "overview": "Mochizuki's attitude lights a fire in Taiki at the semifinals. Later, Ayame and Chinatsu make Valentine's chocolates, each with someone special in mind.",
         "runtime": 24,
-        "airingAt": 1798356600,
-        "isUpcoming": true,
+        "airingAt": 1798329600,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       }
@@ -1167,5 +1163,5 @@
     "companions": []
   },
   "seasonEpisodes": {},
-  "contentHash": "e92be28756324359"
+  "contentHash": "7aa6ce775c8c3eca"
 }
