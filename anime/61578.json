@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "malId": 61578,
   "anilistId": 191656,
-  "status": "RELEASING",
+  "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-25T13:01:46.023Z",
-  "updatedAt": "2026-12-26T12:59:18.750Z",
+  "updatedAt": "2026-12-27T05:45:25.894Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
-    "episodeOverviewsCount": 11,
+    "episodeOverviewsCount": 12,
     "providersCount": 3,
     "hasTitleLogo": true,
     "hasBackdrop": true,
@@ -28,22 +28,22 @@
     "nativeTitle": "生徒会にも穴はある！",
     "titleLogo": "https://image.tmdb.org/t/p/w500/bKvyj38ZrE7KWWh5iwQfc8jvm3k.png",
     "format": "TV",
-    "status": "RELEASING",
+    "status": "FINISHED",
     "description": "Ume Mizunoe is a literary prodigy: he consistently earns perfect scores and even wins awards in Japanese literature. Unfortunately for him, he is utterly incompetent when it comes to mathematics and science. To improve Ume's academic record and increase his chances of receiving a favorable recommendation in the future, his homeroom teacher, Satomi Hiratsuka, throws him into the student council as its new secretary.\n\nMuch to Ume's surprise, each and every member of the student council seems to have their screws loose! The president is a closet pervert, the treasurer is feared for her intimidating presence, the public relations officer is a troublemaker who loves getting under people's skin, and the general affairs officer is a tiny, catlike girl. Nevertheless, Ume gradually finds an odd sense of belonging among these questionable misfits, making every new shenanigan unforgettable.\n\n[Written by MAL Rewrite]",
     "season": "FALL",
     "seasonYear": 2026,
     "episodes": 12,
     "duration": 24,
-    "averageScore": 79,
+    "averageScore": 81,
     "meanScore": 76,
-    "malScore": 7.85,
-    "malRank": 1071,
-    "malPopularityRank": 2309,
-    "malMembers": 110933,
-    "malScoringUsers": 17310,
-    "popularity": 110933,
-    "favourites": 1377,
-    "trending": 57,
+    "malScore": 8.06,
+    "malRank": 679,
+    "malPopularityRank": 2284,
+    "malMembers": 112820,
+    "malScoringUsers": 22045,
+    "popularity": 112820,
+    "favourites": 1470,
+    "trending": 315,
     "genres": [
       "Comedy",
       "Ecchi",
@@ -59,11 +59,7 @@
     "studios": [
       "Passione"
     ],
-    "nextAiringEpisode": {
-      "airingAt": 1798299000,
-      "episode": 12,
-      "timeUntilAiring": 9045
-    },
+    "nextAiringEpisode": null,
     "siteUrl": "https://myanimelist.net/anime/61578",
     "tags": [
       {
@@ -72,11 +68,11 @@
       },
       {
         "name": "Slapstick",
-        "rank": 94
+        "rank": 93
       },
       {
         "name": "School",
-        "rank": 89
+        "rank": 88
       },
       {
         "name": "Primarily Teen Cast",
@@ -84,27 +80,23 @@
       },
       {
         "name": "Nudity",
-        "rank": 82
+        "rank": 81
       },
       {
         "name": "Male Protagonist",
-        "rank": 82
-      },
-      {
-        "name": "Mixed Gender Harem",
-        "rank": 76
-      },
-      {
-        "name": "Female Protagonist",
-        "rank": 76
-      },
-      {
-        "name": "Ensemble Cast",
-        "rank": 73
+        "rank": 80
       },
       {
         "name": "Femboy",
         "rank": 72
+      },
+      {
+        "name": "Ensemble Cast",
+        "rank": 72
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 71
       },
       {
         "name": "Shounen",
@@ -112,19 +104,19 @@
       },
       {
         "name": "Heterosexual",
-        "rank": 68
+        "rank": 66
       },
       {
         "name": "Episodic",
-        "rank": 64
-      },
-      {
-        "name": "Meta",
-        "rank": 56
+        "rank": 60
       },
       {
         "name": "LGBTQ+ Themes",
-        "rank": 53
+        "rank": 50
+      },
+      {
+        "name": "Meta",
+        "rank": 40
       }
     ],
     "trailer": {
@@ -467,10 +459,10 @@
         "thumbnail": "https://image.tmdb.org/t/p/original/4AbHDOoFI3RPoo7yoXNnbecypQq.jpg",
         "url": "https://www.bilibili.tv/en/media/2433041",
         "site": "Bilibili",
-        "overview": null,
+        "overview": "Everyone enjoys the sea and a lively BBQ party. Before anyone realizes it, Hisako is gone. Ume finds her alone, washing something.",
         "runtime": 24,
-        "airingAt": 1798299000,
-        "isUpcoming": true,
+        "airingAt": 1798329600,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       }
@@ -540,5 +532,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "ac6293e79ecc9946"
+  "contentHash": "f6e343ebe9b1de26"
 }
