@@ -1,0 +1,509 @@
+{
+  "schemaVersion": 1,
+  "malId": 62524,
+  "anilistId": 199007,
+  "status": "FINISHED",
+  "isComplete": false,
+  "createdAt": "2026-12-27T05:47:04.675Z",
+  "updatedAt": "2026-12-27T05:47:04.675Z",
+  "completeness": {
+    "episodeCount": 12,
+    "episodeStillsCount": 12,
+    "episodeOverviewsCount": 12,
+    "providersCount": 1,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 62524,
+    "idMal": 62524,
+    "anilistId": 199007,
+    "title": "#I'm Looking For a Zombie",
+    "romajiTitle": "#Zombie Sagashitemasu",
+    "nativeTitle": "#ゾンビさがしてます",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/1SMygZPB6m392uOgvixy0OyijUJ.png",
+    "format": "TV",
+    "status": "FINISHED",
+    "description": "Set in a world where 90% of humanity has contracted and died from a deadly, virulent disease, only to rise again as attacking zombies, thirteen years have passed since the \"Red Day\" of societal collapse. The surviving humans now live away from the big cities, still hoping to reclaim them one day. An entirely new generation, unaware of the pre-Red Day world, is coming into its own.\n\nThe story begins when Aki, who has no memories of the world before its fall, escapes her village with her close friends Haru and Natsuki to search for her missing father. As they venture into the outside world, they find themselves surrounded by zombies on all sides! Along the way, they rescue Yuu and Sakura and take refuge in a home improvement store. They regroup, and now the counterattack begins—!!\n\n(Source: Kadokawa, edited)",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 12,
+    "duration": 24,
+    "averageScore": 68,
+    "meanScore": 58,
+    "malScore": 6.83,
+    "malRank": 5924,
+    "malPopularityRank": 5311,
+    "malMembers": 23890,
+    "malScoringUsers": 4799,
+    "popularity": 23890,
+    "favourites": 136,
+    "trending": 58,
+    "genres": [
+      "Adventure",
+      "Shounen",
+      "Survival"
+    ],
+    "source": "MANGA",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1521/161430l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/c26lzZbNEJTX5zxhlLSYEZerS3V.jpg",
+    "coverColor": "#5078e4",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/yeRnq9N1HkZHXRxeyUec5lTLpfp.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/yeRnq9N1HkZHXRxeyUec5lTLpfp.jpg 780w, https://image.tmdb.org/t/p/w1280/yeRnq9N1HkZHXRxeyUec5lTLpfp.jpg 1280w",
+    "studios": [
+      "Studio Comet"
+    ],
+    "nextAiringEpisode": null,
+    "siteUrl": "https://myanimelist.net/anime/62524",
+    "tags": [
+      {
+        "name": "Zombie",
+        "rank": 90
+      },
+      {
+        "name": "Post-Apocalyptic",
+        "rank": 89
+      },
+      {
+        "name": "Travel",
+        "rank": 83
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 83
+      },
+      {
+        "name": "Urban",
+        "rank": 80
+      },
+      {
+        "name": "Survival",
+        "rank": 80
+      },
+      {
+        "name": "Cute Girls Doing Cute Things",
+        "rank": 74
+      },
+      {
+        "name": "Primarily Female Cast",
+        "rank": 70
+      },
+      {
+        "name": "Tomboy",
+        "rank": 65
+      },
+      {
+        "name": "Tanned Skin",
+        "rank": 60
+      },
+      {
+        "name": "CGI",
+        "rank": 56
+      },
+      {
+        "name": "Cars",
+        "rank": 53
+      },
+      {
+        "name": "Shounen",
+        "rank": 52
+      },
+      {
+        "name": "Gyaru",
+        "rank": 48
+      },
+      {
+        "name": "Fashion",
+        "rank": 40
+      },
+      {
+        "name": "Archery",
+        "rank": 40
+      },
+      {
+        "name": "Coming of Age",
+        "rank": 40
+      },
+      {
+        "name": "Gore",
+        "rank": 36
+      }
+    ],
+    "trailer": {
+      "id": "Q72YGjPWpRc",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Q72YGjPWpRc/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 116151,
+        "role": "Original Creator",
+        "name": "Katsuwo",
+        "nativeName": "カツヲ"
+      },
+      {
+        "id": 140612,
+        "role": "Director",
+        "name": "Shinya Une",
+        "nativeName": "宇根信也"
+      },
+      {
+        "id": 183602,
+        "role": "Assistant Director",
+        "name": "Kyouhei Suzuki",
+        "nativeName": "鈴木恭兵"
+      },
+      {
+        "id": 118495,
+        "role": "Series Composition",
+        "name": "Kenichi Yamashita",
+        "nativeName": "山下憲一"
+      },
+      {
+        "id": 118556,
+        "role": "Series Composition",
+        "name": "Aki Itami",
+        "nativeName": "伊丹あき"
+      },
+      {
+        "id": 205668,
+        "role": "Character Design",
+        "name": "Narumi Shimoji",
+        "nativeName": "下地なるみ"
+      },
+      {
+        "id": 209641,
+        "role": "Music",
+        "name": "Kenta Higashiooji",
+        "nativeName": "東大路憲太"
+      },
+      {
+        "id": 118495,
+        "role": "Script",
+        "name": "Kenichi Yamashita",
+        "nativeName": "山下憲一"
+      },
+      {
+        "id": 118556,
+        "role": "Script",
+        "name": "Aki Itami",
+        "nativeName": "伊丹あき"
+      },
+      {
+        "id": 120033,
+        "role": "Art Director",
+        "name": "Masatoshi Mutou",
+        "nativeName": "武藤正敏"
+      },
+      {
+        "id": 129149,
+        "role": "Editing",
+        "name": "Yumiko Nakaba",
+        "nativeName": "中葉由美子"
+      },
+      {
+        "id": 143676,
+        "role": "Color Design",
+        "name": "Ryouta Katsuta",
+        "nativeName": "勝田綾太"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 296831,
+        "characterName": "Aki",
+        "characterNative": "アキ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b296831-OysMQxCaV7wD.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Miyari Nemoto",
+        "voiceActorNative": "根本京里",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n238272-sip9nPDT2sJY.jpg"
+      },
+      {
+        "characterId": 296832,
+        "characterName": "Natsuki",
+        "characterNative": "ナツキ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b296832-r1gubYhUEHgl.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Lynn",
+        "voiceActorNative": null,
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n118806-2aFjOHv08Iwm.jpg"
+      },
+      {
+        "characterId": 296833,
+        "characterName": "Haru",
+        "characterNative": "ハル",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b296833-h0RJTHGXmXss.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Toshiya Miyata",
+        "voiceActorNative": "宮田俊哉",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n176607-tZI17rOOh6X1.png"
+      },
+      {
+        "characterId": 296834,
+        "characterName": "Yuu",
+        "characterNative": "ユウ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b296834-3r4qNolNBil4.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Hibiku Yamamura",
+        "voiceActorNative": "山村響",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n107750-ncaOycwTveFP.png"
+      },
+      {
+        "characterId": 296835,
+        "characterName": "Sakura",
+        "characterNative": "サクラ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b296835-ukzw2qr9WVSm.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yuka Nukui",
+        "voiceActorNative": "貫井柚佳",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n126865-dEIO6FLXLcFH.png"
+      },
+      {
+        "characterId": 408665,
+        "characterName": "Mikazuki",
+        "characterNative": "ミカヅキ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b408665-UiMXvk3un4qC.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Youko Hikasa",
+        "voiceActorNative": "日笠陽子",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n102263-aaPZtNXVUljW.jpg"
+      },
+      {
+        "characterId": 408666,
+        "characterName": "Saigo",
+        "characterNative": "サイゴ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b408666-osKFlKphFXsT.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Aino Shimada",
+        "voiceActorNative": "島田愛野",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n168957-wiIS8mtznggf.jpg"
+      },
+      {
+        "characterId": 408667,
+        "characterName": "Touka Matsuda",
+        "characterNative": "トウカ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b408667-i0Oizu5AWeeB.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Makoto Koichi",
+        "voiceActorNative": "小市眞琴",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n129325-RhR0e5aA6Yj5.png"
+      },
+      {
+        "characterId": 408668,
+        "characterName": "Takamo",
+        "characterNative": "タカモ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b408668-t7EJBx9ZeLgP.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Tomoyo Takayanagi",
+        "voiceActorNative": "高柳知葉",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n122320-tV8CERbhYcNV.png"
+      },
+      {
+        "characterId": 408669,
+        "characterName": "Aki no Chichi",
+        "characterNative": "アキの父",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b408669-NkL92ZxvY42Z.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kousuke Toriumi",
+        "voiceActorNative": "鳥海浩輔",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95097-BhSegy6KBLbE.png"
+      },
+      {
+        "characterId": 413666,
+        "characterName": "Zomko",
+        "characterNative": "ゾン子",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b413666-Z7saQkImvatx.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Natsune Inui",
+        "voiceActorNative": "乾夏寧",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n357904-0JnpepcIPwNB.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - I'm Looking for My Dad",
+        "thumbnail": "https://image.tmdb.org/t/p/original/9ViNpdwhuypw5SjR5Zq7L2IJLxY.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie",
+        "site": "Crunchyroll",
+        "overview": "13 years after the \"Red Day,\" Aki leaves the village with Natsuki and Haru to search for her father.",
+        "runtime": 24,
+        "airingAt": 1790985600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - I'm Looking for My Friends",
+        "thumbnail": "https://image.tmdb.org/t/p/original/xumCA4pVDIMC4qRrk94WoopGndN.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie",
+        "site": "Crunchyroll",
+        "overview": "Aki and her group meet Mikazuki, who is searching for her friends.",
+        "runtime": 24,
+        "airingAt": 1791590400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - I’m Looking for a Photo Shop",
+        "thumbnail": "https://image.tmdb.org/t/p/original/yNkz6obKiU4P3bblyKq5r0YInoe.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie",
+        "site": "Crunchyroll",
+        "overview": "Aki and her group go out to find a photo shop to develop the film left in her dad's camera.",
+        "runtime": 24,
+        "airingAt": 1792195200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - I'm Looking for a Hospital",
+        "thumbnail": "https://image.tmdb.org/t/p/original/gII2dKQsTOOqZ1BPQEW97eyvmpL.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie",
+        "site": "Crunchyroll",
+        "overview": "Aki and Yu set out to find a hospital to treat Natsuki's wound.",
+        "runtime": 24,
+        "airingAt": 1792800000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 5 - I'm Looking for a Mechanic",
+        "thumbnail": "https://image.tmdb.org/t/p/original/nRWiN9o84RZ1NvdAfa6kn2FeTB8.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie",
+        "site": "Crunchyroll",
+        "overview": "Yu and Haru meet Toka while looking for parts to fix the car.",
+        "runtime": 24,
+        "airingAt": 1793404800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 6 - I'm Visiting a Zoo",
+        "thumbnail": "https://image.tmdb.org/t/p/original/7QjzXxYsV288H5UjaZBcMh4n9z0.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie",
+        "site": "Crunchyroll",
+        "overview": "On their way to Tokyo Tower, the group takes a detour to explore the base built by Takamo and her people.",
+        "runtime": 24,
+        "airingAt": 1794614400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 7 - I'm Helping the Zoo",
+        "thumbnail": "https://image.tmdb.org/t/p/original/cjc502ZUuL81DELIz0DGem49yK3.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie",
+        "site": "Crunchyroll",
+        "overview": "As Aki and her friends fight zombies to save the zoo, Sakura and Saigo become friends.",
+        "runtime": 24,
+        "airingAt": 1795219200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 8 - I'm Looking for Zomko",
+        "thumbnail": "https://image.tmdb.org/t/p/original/jQUui8CWmDHrQn64zEx1zkrFpFV.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie",
+        "site": "Crunchyroll",
+        "overview": "Haru wasn't always as strong as he is today.",
+        "runtime": 24,
+        "airingAt": 1795824000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 9 - I Found Tokyo Tower",
+        "thumbnail": "https://image.tmdb.org/t/p/original/s6QSXn5rnOgvdyIEcjvURQvkLIT.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie",
+        "site": "Crunchyroll",
+        "overview": "Aki and her friends arrive at Tokyo Tower, where they make an unexpected discovery.",
+        "runtime": 24,
+        "airingAt": 1796428800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 10 - I'm Taking the Scenic Route",
+        "thumbnail": "https://image.tmdb.org/t/p/original/uHYj8ry2WMn2SBmapRtrvDnbBoj.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie",
+        "site": "Crunchyroll",
+        "overview": "As Aki and her friends head to the underground temple, they experience something new.",
+        "runtime": 24,
+        "airingAt": 1797033600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 11 - I'm Heading for the Underground Temple",
+        "thumbnail": "https://image.tmdb.org/t/p/original/5x4FrokyNcLyprnoQ858ak2HFyc.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie",
+        "site": "Crunchyroll",
+        "overview": "Aki and her friends head to the underground temple. What awaits them there is...",
+        "runtime": 24,
+        "airingAt": 1797638400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 12 - This World Is Beautiful!!",
+        "thumbnail": "https://image.tmdb.org/t/p/original/8sQulNox0nDmJTsmEQZr9p9z3IL.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie",
+        "site": "Crunchyroll",
+        "overview": "Aki and her friends decide to stay in their world and spread joy.",
+        "runtime": 24,
+        "airingAt": 1798243200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "168619-Crunchyroll",
+        "site": "Crunchyroll",
+        "displayName": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#F88B24",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "MANGA",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "88de00bf045a1f4d"
+}
