@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "malId": 65323,
+  "anilistId": 219548,
+  "status": "RELEASING",
+  "isComplete": false,
+  "createdAt": "2026-12-27T18:06:30.574Z",
+  "updatedAt": "2026-12-27T18:06:30.574Z",
+  "completeness": {
+    "episodeCount": 8,
+    "episodeStillsCount": 7,
+    "episodeOverviewsCount": 7,
+    "providersCount": 1,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 65323,
+    "idMal": 65323,
+    "anilistId": 219548,
+    "title": "Spirit Circle",
+    "romajiTitle": "Spirit Circle",
+    "nativeTitle": "スピリットサークル",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/bnkmSvod8ZvdeuXninIWRxOhfIf.png",
+    "format": "TV",
+    "status": "RELEASING",
+    "description": "Fuuta Okeya, a 14-year-old student, can see ghosts and wears a bandage on his left cheek to hide his striking birthmark. One day, a girl with a scar on her forehead named Kouko Ishigami, accompanied by a ghost of a tall and friendly man, transfers into his class.\n\nFuuta quickly takes a liking to Kouko, wondering if it might be love at first sight. After waking up crying from a strange dream involving her, he feels a nostalgic connection to Kouko and becomes determined to befriend her. However, a chain of events forces Fuuta to reveal his birthmark to Kouko, to which she declares him to be the enemy of her life. A furious Kouko explains that the two are bound by reincarnation, and that Fuuta's birthmark is a curse she engraved on him in one of their past lives to recognize and eventually defeat him.\n\nKouko brings out a circular object made of flames known as the \"spirit circle\" and attacks Fuuta, pushing him off a flight of stairs. As he falls, Fuuta is thrown back into the insight of one of his previous lives.\n\n[Written by MAL Rewrite]",
+    "season": "WINTER",
+    "seasonYear": 2027,
+    "episodes": 18,
+    "duration": null,
+    "averageScore": 73,
+    "meanScore": null,
+    "malScore": 7.27,
+    "malRank": 3974,
+    "malPopularityRank": 6285,
+    "malMembers": 15550,
+    "malScoringUsers": 228,
+    "popularity": 15550,
+    "favourites": 45,
+    "trending": 201,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Drama",
+      "Reincarnation",
+      "Romance",
+      "Seinen",
+      "Supernatural"
+    ],
+    "source": "MANGA",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1894/161604l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/yhMYCdKSYJb972v1e6k2LzVBwmy.jpg",
+    "coverColor": null,
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/m5ykdDgBrquQmK4QsR72D4yrI5I.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/m5ykdDgBrquQmK4QsR72D4yrI5I.jpg 780w, https://image.tmdb.org/t/p/w1280/m5ykdDgBrquQmK4QsR72D4yrI5I.jpg 1280w",
+    "studios": [
+      "EOTA",
+      "Nagomi"
+    ],
+    "nextAiringEpisode": {
+      "airingAt": 1799418600,
+      "episode": 8,
+      "timeUntilAiring": 1023814
+    },
+    "siteUrl": "https://myanimelist.net/anime/65323",
+    "tags": [
+      {
+        "name": "Female Protagonist",
+        "rank": 73
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 73
+      },
+      {
+        "name": "Revenge",
+        "rank": 20
+      }
+    ],
+    "trailer": {
+      "id": "gpmQFJ8Rvh8",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/gpmQFJ8Rvh8/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 101386,
+        "role": "Original Creator",
+        "name": "Satoshi Mizukami",
+        "nativeName": "水上悟志"
+      },
+      {
+        "id": 100391,
+        "role": "Director",
+        "name": "Tatsuo Satou",
+        "nativeName": "佐藤竜雄"
+      },
+      {
+        "id": 225924,
+        "role": "Assistant Director",
+        "name": "Kentarou Mizuno",
+        "nativeName": "水野健太郎"
+      },
+      {
+        "id": 100391,
+        "role": "Series Composition",
+        "name": "Tatsuo Satou",
+        "nativeName": "佐藤竜雄"
+      },
+      {
+        "id": 146000,
+        "role": "Character Design",
+        "name": "Satoru Fujimoto",
+        "nativeName": "藤本さとる"
+      },
+      {
+        "id": 120228,
+        "role": "Art Director",
+        "name": "Kenta Masuda",
+        "nativeName": "益田健太"
+      },
+      {
+        "id": 375546,
+        "role": "Color Design",
+        "name": "Natsumi Watabe",
+        "nativeName": "渡部夏美"
+      },
+      {
+        "id": 287126,
+        "role": "Director of Photography",
+        "name": "Mizuki Satou",
+        "nativeName": "佐藤瑞希"
+      },
+      {
+        "id": 145109,
+        "role": "Editing",
+        "name": "Kentarou Tsubone",
+        "nativeName": "坪根健太郎"
+      },
+      {
+        "id": 101549,
+        "role": "Sound Director",
+        "name": "Satoshi Motoyama",
+        "nativeName": "本山哲"
+      },
+      {
+        "id": 146147,
+        "role": "Sound Effects",
+        "name": "Toshiya Wada",
+        "nativeName": "和田俊也"
+      },
+      {
+        "id": 108115,
+        "role": "Music",
+        "name": "Tatsuya Katou",
+        "nativeName": "加藤達也"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 130324,
+        "characterName": "Fuuta Okeya",
+        "characterNative": "桶屋風太",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/n130324-HTt1x4BlFsNQ.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Kazuki Ura",
+        "voiceActorNative": "浦和希",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n220465-BUFqCWqdHyLo.png"
+      },
+      {
+        "characterId": 130325,
+        "characterName": "Kouko Ishigami",
+        "characterNative": "石神鉱子",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b130325-DNK1GwJjGzgf.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Anna Nagase",
+        "voiceActorNative": "永瀬アンナ",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n182100-drkeWjMKToYg.png"
+      },
+      {
+        "characterId": 130326,
+        "characterName": "East",
+        "characterNative": "イースト",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/n130326-DqWiA3ANsT69.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yuuichi Nakamura",
+        "voiceActorNative": "中村悠一",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95513-up9ZDuocHgRs.png"
+      },
+      {
+        "characterId": 130327,
+        "characterName": "Fortuna",
+        "characterNative": "フルトゥナ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/n130327-x6gs1rCNVo8Q.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kazuki Ura",
+        "voiceActorNative": "浦和希",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n220465-BUFqCWqdHyLo.png"
+      },
+      {
+        "characterId": 130328,
+        "characterName": "Vann Flantyr",
+        "characterNative": "ヴァン＝フランティア",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b130328-RdokQIlWqiUb.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kazuki Ura",
+        "voiceActorNative": "浦和希",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n220465-BUFqCWqdHyLo.png"
+      },
+      {
+        "characterId": 130329,
+        "characterName": "Kouko",
+        "characterNative": "コーコ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/n130329-y45Rb06Of8co.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Anna Nagase",
+        "voiceActorNative": "永瀬アンナ",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n182100-drkeWjMKToYg.png"
+      },
+      {
+        "characterId": 130437,
+        "characterName": "Rune",
+        "characterNative": "ルン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/n130437-QJN14O8khOlW.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Eri Yukimura",
+        "voiceActorNative": "幸村恵理",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n130279-GEfikpdWucji.png"
+      },
+      {
+        "characterId": 138588,
+        "characterName": "Lafalle",
+        "characterNative": "ラファル",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b138588-q34nbwGCurZp.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kazuki Ura",
+        "voiceActorNative": "浦和希",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n220465-BUFqCWqdHyLo.png"
+      },
+      {
+        "characterId": 150270,
+        "characterName": "Stona",
+        "characterNative": "ストナ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b150270-FGSBg78YQ8IJ.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Anna Nagase",
+        "voiceActorNative": "永瀬アンナ",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n182100-drkeWjMKToYg.png"
+      },
+      {
+        "characterId": 150271,
+        "characterName": "Fone",
+        "characterNative": "フォン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b150271-kmnH4LFG5HzE.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kazuki Ura",
+        "voiceActorNative": "浦和希",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n220465-BUFqCWqdHyLo.png"
+      },
+      {
+        "characterId": 150272,
+        "characterName": "Flors",
+        "characterNative": "フロウ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b150272-gbycbrAoaySt.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kazuki Ura",
+        "voiceActorNative": "浦和希",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n220465-BUFqCWqdHyLo.png"
+      },
+      {
+        "characterId": 150273,
+        "characterName": "Roca",
+        "characterNative": "ロカ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b150273-kNDSiXLT8StE.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Anna Nagase",
+        "voiceActorNative": "永瀬アンナ",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n182100-drkeWjMKToYg.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - Cycle One",
+        "thumbnail": "https://image.tmdb.org/t/p/original/uK9IPmXlAEuKd1uDuUBl25KdmHE.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384011",
+        "site": "Crunchyroll",
+        "overview": "The life of Fuuta, a middle school student who can see ghosts, takes a turn when he meets Kouko.",
+        "runtime": 24,
+        "airingAt": 1798329600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - Cycle Two",
+        "thumbnail": "https://image.tmdb.org/t/p/original/fXLPOM6mxjIhy3Uvpw2frJa1RGX.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384011",
+        "site": "Crunchyroll",
+        "overview": "Fuuta's consciousness is sent back in time to witness the life and bloody death of Fone the shoemaker.",
+        "runtime": 24,
+        "airingAt": 1798329600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - Cycle Three",
+        "thumbnail": "https://image.tmdb.org/t/p/original/wtsNEwPW7sW6jHBveT5hlrJ9wxm.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384011",
+        "site": "Crunchyroll",
+        "overview": "Fuuta witnesses another one of his past lives in the hopes of better understanding Kouko's hatred for him.",
+        "runtime": 24,
+        "airingAt": 1798329600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - Cycle Four",
+        "thumbnail": "https://image.tmdb.org/t/p/original/uMhrYmcJg7OaAvouKOp5x2EdfBA.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384011",
+        "site": "Crunchyroll",
+        "overview": "Vann struggles to find purpose after he's stripped of his knighthood and disowned due to the witch's curse.",
+        "runtime": 24,
+        "airingAt": 1798329600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 5 - Cycle Five",
+        "thumbnail": "https://image.tmdb.org/t/p/original/dAVzJZkOob5eRk0z6RiH2Mfx8qJ.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384011",
+        "site": "Crunchyroll",
+        "overview": "Fuuta and Kouko fill each other in on what happened after their past lives met their ends.",
+        "runtime": 24,
+        "airingAt": 1798329600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 6 - Cycle Six",
+        "thumbnail": "https://image.tmdb.org/t/p/original/rLBOte8s2ZhWq0wH4OJvcJyKz7E.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384011",
+        "site": "Crunchyroll",
+        "overview": "Fuuta witnesses the life of Flors, a craftsman sent to a foreign country to build a sphinx.",
+        "runtime": 24,
+        "airingAt": 1798329600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 7 - Cycle Seven",
+        "thumbnail": "https://image.tmdb.org/t/p/original/lzSz1IzQdIoiLUboV5vIhVxbfni.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00384011",
+        "site": "Crunchyroll",
+        "overview": "Despite the fame and respect Flors receives for his work, he still finds himself haunted by the sphinx.",
+        "runtime": 24,
+        "airingAt": 1798329600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 8 - Cycle Eight",
+        "thumbnail": null,
+        "url": "https://www.crunchyroll.com/series/GT00384011",
+        "site": "Crunchyroll",
+        "overview": null,
+        "runtime": null,
+        "airingAt": 1799418600,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "176854-Crunchyroll",
+        "site": "Crunchyroll",
+        "displayName": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00384011",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#F88B24",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "MANGA",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "e460b8d34a2b9189"
+}
