@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-26T01:12:21.869Z",
-  "updatedAt": "2026-12-27T05:45:49.684Z",
+  "updatedAt": "2026-12-27T18:06:37.994Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -36,20 +36,20 @@
     "duration": 23,
     "averageScore": 77,
     "meanScore": 77,
-    "malScore": 7.72,
-    "malRank": 1421,
-    "malPopularityRank": 2105,
-    "malMembers": 125876,
-    "malScoringUsers": 26307,
-    "popularity": 125876,
+    "malScore": 7.71,
+    "malRank": 1455,
+    "malPopularityRank": 2101,
+    "malMembers": 126620,
+    "malScoringUsers": 27550,
+    "popularity": 126620,
     "favourites": 1908,
-    "trending": 130,
+    "trending": 189,
     "genres": [
       "Historical",
       "Romance"
     ],
     "source": "WEB_MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1172/159893l.jpg",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1172/159893l.webp",
     "heroPoster": "https://image.tmdb.org/t/p/w500/954dt0dTqoUhIW0EvMFZ0KvVQmk.jpg",
     "coverColor": "#aebb35",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
@@ -69,12 +69,12 @@
         "rank": 85
       },
       {
-        "name": "Heterosexual",
-        "rank": 83
+        "name": "Marriage",
+        "rank": 84
       },
       {
-        "name": "Marriage",
-        "rank": 82
+        "name": "Heterosexual",
+        "rank": 83
       },
       {
         "name": "Josei",
@@ -90,7 +90,7 @@
       },
       {
         "name": "Female Protagonist",
-        "rank": 71
+        "rank": 72
       },
       {
         "name": "Oiran",
@@ -98,7 +98,7 @@
       },
       {
         "name": "Survival",
-        "rank": 66
+        "rank": 65
       },
       {
         "name": "Primarily Adult Cast",
@@ -110,7 +110,7 @@
       },
       {
         "name": "Male Protagonist",
-        "rank": 40
+        "rank": 46
       }
     ],
     "trailer": {
@@ -494,5 +494,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "e59e3c62f1027228"
+  "contentHash": "08b2f7ce319dc5ca"
 }
