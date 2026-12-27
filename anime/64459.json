@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-24T13:10:26.496Z",
-  "updatedAt": "2026-12-26T12:59:11.482Z",
+  "updatedAt": "2026-12-27T05:46:50.074Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -38,12 +38,12 @@
     "meanScore": 82,
     "malScore": 8.26,
     "malRank": 376,
-    "malPopularityRank": 2306,
-    "malMembers": 111005,
-    "malScoringUsers": 36966,
-    "popularity": 111005,
-    "favourites": 1535,
-    "trending": 61,
+    "malPopularityRank": 2292,
+    "malMembers": 112054,
+    "malScoringUsers": 37673,
+    "popularity": 112054,
+    "favourites": 1555,
+    "trending": 81,
     "genres": [
       "Adult Cast",
       "Drama",
@@ -51,7 +51,7 @@
       "Seinen"
     ],
     "source": "MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1565/160885l.webp",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1565/160885l.jpg",
     "heroPoster": "https://image.tmdb.org/t/p/w500/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
     "coverColor": "#93281a",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
@@ -513,5 +513,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "d0ecf41b9e878d23"
+  "contentHash": "0c932a345e335776"
 }
