@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-12-12T06:45:52.089Z",
-  "updatedAt": "2026-12-26T12:58:11.817Z",
+  "updatedAt": "2026-12-27T05:46:19.900Z",
   "completeness": {
     "episodeCount": 13,
     "episodeStillsCount": 13,
@@ -34,16 +34,16 @@
     "seasonYear": 2026,
     "episodes": 13,
     "duration": 24,
-    "averageScore": 77,
+    "averageScore": 76,
     "meanScore": 77,
-    "malScore": 7.67,
-    "malRank": 1584,
-    "malPopularityRank": 2564,
-    "malMembers": 95611,
-    "malScoringUsers": 13127,
-    "popularity": 95611,
-    "favourites": 840,
-    "trending": 118,
+    "malScore": 7.61,
+    "malRank": 1790,
+    "malPopularityRank": 2549,
+    "malMembers": 96105,
+    "malScoringUsers": 15026,
+    "popularity": 96105,
+    "favourites": 858,
+    "trending": 90,
     "genres": [
       "Action",
       "Delinquents",
@@ -65,11 +65,11 @@
     "tags": [
       {
         "name": "Shounen",
-        "rank": 90
+        "rank": 92
       },
       {
         "name": "Delinquents",
-        "rank": 88
+        "rank": 90
       },
       {
         "name": "Gangs",
@@ -77,34 +77,38 @@
       },
       {
         "name": "Male Protagonist",
-        "rank": 73
+        "rank": 80
       },
       {
         "name": "Urban",
-        "rank": 70
+        "rank": 76
       },
       {
         "name": "Ensemble Cast",
-        "rank": 50
-      },
-      {
-        "name": "Heterosexual",
-        "rank": 35
+        "rank": 66
       },
       {
         "name": "Crime",
-        "rank": 20
-      },
-      {
-        "name": "Twins",
-        "rank": 20
+        "rank": 60
       },
       {
         "name": "Age Regression",
-        "rank": 20
+        "rank": 60
       },
       {
         "name": "Urban Fantasy",
+        "rank": 60
+      },
+      {
+        "name": "Primarily Male Cast",
+        "rank": 60
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 32
+      },
+      {
+        "name": "Twins",
         "rank": 20
       },
       {
@@ -121,10 +125,6 @@
       },
       {
         "name": "Mafia",
-        "rank": 20
-      },
-      {
-        "name": "Primarily Male Cast",
         "rank": 20
       }
     ],
@@ -1328,5 +1328,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "e3a6c5d203b8fa91"
+  "contentHash": "b62270a4853ee327"
 }
