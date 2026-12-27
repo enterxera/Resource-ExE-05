@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": true,
   "createdAt": "2026-12-24T15:25:32.272Z",
-  "updatedAt": "2026-12-24T15:25:32.272Z",
+  "updatedAt": "2026-12-27T18:06:08.014Z",
   "completeness": {
     "episodeCount": 19,
     "episodeStillsCount": 11,
@@ -35,15 +35,15 @@
     "episodes": null,
     "duration": 23,
     "averageScore": 81,
-    "meanScore": 81,
-    "malScore": 8.06,
-    "malRank": 669,
-    "malPopularityRank": 3345,
-    "malMembers": 60659,
-    "malScoringUsers": 9932,
-    "popularity": 60659,
-    "favourites": 9932,
-    "trending": 0,
+    "meanScore": 80,
+    "malScore": 8.05,
+    "malRank": 685,
+    "malPopularityRank": 3339,
+    "malMembers": 61064,
+    "malScoringUsers": 10158,
+    "popularity": 61064,
+    "favourites": 943,
+    "trending": 336,
     "genres": [
       "Action",
       "Adventure",
@@ -60,11 +60,7 @@
     "studios": [
       "Toei Animation"
     ],
-    "nextAiringEpisode": {
-      "airingAt": 1798380900,
-      "episode": 12,
-      "timeUntilAiring": 254971
-    },
+    "nextAiringEpisode": null,
     "siteUrl": "https://myanimelist.net/anime/63367",
     "tags": [
       {
@@ -98,6 +94,38 @@
       {
         "name": "Angels",
         "rank": 56
+      },
+      {
+        "name": "Space",
+        "rank": 56
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 20
+      },
+      {
+        "name": "Cyborg",
+        "rank": 20
+      },
+      {
+        "name": "Cultivation",
+        "rank": 20
+      },
+      {
+        "name": "Dragons",
+        "rank": 20
+      },
+      {
+        "name": "Primarily Male Cast",
+        "rank": 20
+      },
+      {
+        "name": "Slapstick",
+        "rank": 20
+      },
+      {
+        "name": "Shounen",
+        "rank": 20
       }
     ],
     "trailer": {
@@ -299,66 +327,6 @@
         "voiceActorName": "Takeshi Kusao",
         "voiceActorNative": "草尾毅",
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95134-OZzRIDS8eAUd.png"
-      },
-      {
-        "characterId": 3694,
-        "characterName": "Freeza",
-        "characterNative": "フリーザ",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b3694-bDfOdSSdFfPv.png",
-        "role": "SUPPORTING",
-        "voiceActorName": null,
-        "voiceActorNative": null,
-        "voiceActorImage": null
-      },
-      {
-        "characterId": 4014,
-        "characterName": "Yamcha",
-        "characterNative": "ヤムチャ",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b4014-of2ONLvA7T8p.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Ryouta Suzuki",
-        "voiceActorNative": "鈴木崚汰",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n123450-Hmi5iu3KDHwc.png"
-      },
-      {
-        "characterId": 4318,
-        "characterName": "Jinzouningen 18-gou",
-        "characterNative": "人造人間18号",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b4318-HfIy9rOIOZXM.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Miki Itou",
-        "voiceActorNative": "伊藤美紀",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95121-FCp9NcoFgKZk.png"
-      },
-      {
-        "characterId": 4850,
-        "characterName": "Kita no Kaiou",
-        "characterNative": "北の界王",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/4850.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Jouji Yanami",
-        "voiceActorNative": "八奈見乗児",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95670-fTFcKuDyrOjc.png"
-      },
-      {
-        "characterId": 5499,
-        "characterName": "Tenshinhan",
-        "characterNative": "天津飯",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b5499-Cn9kTD2J9dU5.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Hikaru Midorikawa",
-        "voiceActorNative": "緑川光",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95112-c275OLptkSYO.png"
-      },
-      {
-        "characterId": 6133,
-        "characterName": "Higashi no Kaioushin",
-        "characterNative": "東の界王神",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b6133-yyWJ58Eo0iye.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Shinichirou Oota",
-        "voiceActorNative": "太田真一郎",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n96521-a6Ki3JTYmII0.jpg"
       }
     ],
     "relations": [
@@ -551,8 +519,8 @@
         "site": "Crunchyroll",
         "overview": null,
         "runtime": 23,
-        "airingAt": 1798380900,
-        "isUpcoming": true,
+        "airingAt": 1798329600,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       },
@@ -563,7 +531,7 @@
         "site": "Crunchyroll",
         "overview": null,
         "runtime": 23,
-        "airingAt": 1798985700,
+        "airingAt": 1798934400,
         "isUpcoming": true,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
@@ -575,7 +543,7 @@
         "site": "Crunchyroll",
         "overview": null,
         "runtime": 23,
-        "airingAt": 1799590500,
+        "airingAt": 1799539200,
         "isUpcoming": true,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
@@ -587,7 +555,7 @@
         "site": "Crunchyroll",
         "overview": null,
         "runtime": 23,
-        "airingAt": 1800195300,
+        "airingAt": 1800144000,
         "isUpcoming": true,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
@@ -599,7 +567,7 @@
         "site": "Crunchyroll",
         "overview": null,
         "runtime": 23,
-        "airingAt": 1800800100,
+        "airingAt": 1800748800,
         "isUpcoming": true,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
@@ -611,7 +579,7 @@
         "site": "Crunchyroll",
         "overview": null,
         "runtime": 23,
-        "airingAt": 1801404900,
+        "airingAt": 1801353600,
         "isUpcoming": true,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
@@ -623,7 +591,7 @@
         "site": "Crunchyroll",
         "overview": null,
         "runtime": 23,
-        "airingAt": 1802009700,
+        "airingAt": 1801958400,
         "isUpcoming": true,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
@@ -635,7 +603,7 @@
         "site": "Crunchyroll",
         "overview": null,
         "runtime": 23,
-        "airingAt": 1802614500,
+        "airingAt": 1802563200,
         "isUpcoming": true,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
@@ -1037,6 +1005,7 @@
       "chapters": null,
       "malId": null
     },
+    "awards": [],
     "ageRating": null,
     "externalLinks": [
       {
@@ -1059,20 +1028,7 @@
         "url": "https://myanimelist.net/anime/63367",
         "category": "info"
       }
-    ],
-    "awards": [],
-    "editorialSynopsis": {
-      "summary": "Blending choreographed combat sequences and grand-scale exploration, Dragon Ball Super: Beerus stands out within Fall 2026 as a compelling television anime series. Centered around Gokuu Son, Vegeta, and Whis, the narrative explores key motifs such as super power, martial arts, and male protagonist, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by Toei Animation with direction by Matsuto Seya and an original score composed by Norihito Sumitomo, the production spans an ongoing serialized format averaging 23 minutes per installment. It holds strong audience approval with an 81% average rating across 60,659 tracked viewers and 9,932 community favorites.",
-      "watchOrderGuide": "Watch Order Note: Catch up with \"Dragon Ball Z\" prior to starting Dragon Ball Super: Beerus so returning character arcs and world events carry full weight.",
-      "highlights": [
-        "Primary Profile: Action · Adventure · Fantasy",
-        "Animation Studio: Toei Animation",
-        "Key Focus Cast: Gokuu Son, Vegeta, Whis",
-        "Series Continuity: Direct sequel / continuation of Dragon Ball Z"
-      ],
-      "generatedBy": "EnterXEra Editorial Engine"
-    }
+    ]
   },
   "watchOrder": {
     "animeId": 63367,
@@ -3745,5 +3701,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "a95e2d87a75532f0"
+  "contentHash": "d0253f09509c923f"
 }
