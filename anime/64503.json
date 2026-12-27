@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 1,
+  "malId": 64503,
+  "anilistId": 213657,
+  "status": "FINISHED",
+  "isComplete": false,
+  "createdAt": "2026-12-27T18:07:23.247Z",
+  "updatedAt": "2026-12-27T18:07:23.247Z",
+  "completeness": {
+    "episodeCount": 12,
+    "episodeStillsCount": 12,
+    "episodeOverviewsCount": 12,
+    "providersCount": 2,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 64503,
+    "idMal": 64503,
+    "anilistId": 213657,
+    "title": "Mission: Yozakura Family Season 2 Part 2",
+    "romajiTitle": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+    "nativeTitle": "夜桜さんちの大作戦 第2期2クール",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/r8mTtuEErutYLiyj7Cj9arOdNGD.png",
+    "format": "TV",
+    "status": "FINISHED",
+    "description": "Part two of Yozakura-san Chi no Daisakusen 2nd Season.",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 12,
+    "duration": 24,
+    "averageScore": 75,
+    "meanScore": 75,
+    "malScore": 7.45,
+    "malRank": 2490,
+    "malPopularityRank": 5256,
+    "malMembers": 24430,
+    "malScoringUsers": 2859,
+    "popularity": 24430,
+    "favourites": 151,
+    "trending": 130,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Shounen"
+    ],
+    "source": "MANGA",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1807/160135l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/bwS6NlDr0CcKFERNiPR3tF9C1B4.jpg",
+    "coverColor": "#5dbbe4",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg 780w, https://image.tmdb.org/t/p/w1280/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg 1280w",
+    "studios": [
+      "SILVER LINK."
+    ],
+    "nextAiringEpisode": null,
+    "siteUrl": "https://myanimelist.net/anime/64503",
+    "tags": [
+      {
+        "name": "Espionage",
+        "rank": 80
+      },
+      {
+        "name": "Ensemble Cast",
+        "rank": 79
+      },
+      {
+        "name": "Super Power",
+        "rank": 79
+      },
+      {
+        "name": "Family Life",
+        "rank": 66
+      },
+      {
+        "name": "Guns",
+        "rank": 40
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 30
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 20
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 20
+      },
+      {
+        "name": "Shounen",
+        "rank": 20
+      }
+    ],
+    "trailer": {
+      "id": "059cJjeY19Y",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/059cJjeY19Y/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 122194,
+        "role": "Original Creator",
+        "name": "Hitsuji Gondaira",
+        "nativeName": "権平ひつじ"
+      },
+      {
+        "id": 120531,
+        "role": "Chief Director",
+        "name": "Mirai Minato",
+        "nativeName": "湊未來"
+      },
+      {
+        "id": 224175,
+        "role": "Director",
+        "name": "Takahiro Nakatsugawa",
+        "nativeName": "中津川孝広"
+      },
+      {
+        "id": 120531,
+        "role": "Series Composition",
+        "name": "Mirai Minato",
+        "nativeName": "湊未來"
+      },
+      {
+        "id": 144238,
+        "role": "Character Design",
+        "name": "Mizuki Takahashi",
+        "nativeName": "高橋瑞紀"
+      },
+      {
+        "id": 249499,
+        "role": "Theme Song Performance (OP)",
+        "name": "Humbreaders",
+        "nativeName": null
+      },
+      {
+        "id": 328681,
+        "role": "Theme Song Performance (ED)",
+        "name": "KID PHENOMENON from EXILE TRIBE",
+        "nativeName": null
+      },
+      {
+        "id": 181687,
+        "role": "Theme Song Arrangement (ED)",
+        "name": "Ryousuke Imai",
+        "nativeName": "今井了介"
+      },
+      {
+        "id": 181687,
+        "role": "Theme Song Composition (ED)",
+        "name": "Ryousuke Imai",
+        "nativeName": "今井了介"
+      },
+      {
+        "id": 249499,
+        "role": "Theme Song Composition (OP)",
+        "name": "Humbreaders",
+        "nativeName": null
+      },
+      {
+        "id": 249499,
+        "role": "Theme Song Arrangement (OP)",
+        "name": "Humbreaders",
+        "nativeName": null
+      },
+      {
+        "id": 411088,
+        "role": "Theme Song Lyrics (OP)",
+        "name": "Akira Mutsumuro",
+        "nativeName": "ムツムロアキラ"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 162723,
+        "characterName": "Taiyou Asano",
+        "characterNative": "朝野太陽",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b162723-2veq2yEY2trS.png",
+        "role": "MAIN",
+        "voiceActorName": "Reiji Kawashima",
+        "voiceActorNative": "川島零士",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n180532-mOjlNlbvm1N4.png"
+      },
+      {
+        "characterId": 162724,
+        "characterName": "Mutsumi Yozakura",
+        "characterNative": "夜桜六美",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b162724-MOaS8OsRvdyW.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Kaede Hondo",
+        "voiceActorNative": "本渡楓",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119416-7RC2mPKDKydB.jpg"
+      },
+      {
+        "characterId": 165308,
+        "characterName": "Kyouichirou Yozakura",
+        "characterNative": "夜桜凶一郎",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b165308-DtXZToMn5IjV.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Katsuyuki Konishi",
+        "voiceActorNative": "小西克幸",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95020-uOJO2IlwpcX0.png"
+      },
+      {
+        "characterId": 169988,
+        "characterName": "Nanao Yozakura",
+        "characterNative": "夜桜七悪",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b169988-66qoT76fuJrA.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yumi Uchiyama",
+        "voiceActorNative": "内山夕実",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n106784-reDoHBLWxi7J.jpg"
+      },
+      {
+        "characterId": 169989,
+        "characterName": "Shion Yozakura",
+        "characterNative": "夜桜四怨",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b169989-oaXnedVCznYd.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Aoi Yuuki",
+        "voiceActorNative": "悠木碧",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n101686-PTd0lQZMsmcv.png"
+      },
+      {
+        "characterId": 169990,
+        "characterName": "Futaba Yozakura",
+        "characterNative": "夜桜二刃",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b169990-7cPMIGNUYNoz.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Akari Kitou",
+        "voiceActorNative": "鬼頭明里",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119722-Ls7ORfBejJEP.jpg"
+      },
+      {
+        "characterId": 169991,
+        "characterName": "Kengo Yozakura",
+        "characterNative": "夜桜嫌五",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b169991-4YHk0PBwD6nG.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yoshitsugu Matsuoka",
+        "voiceActorNative": "松岡禎丞",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n106817-mioGQjbTWWQ6.png"
+      },
+      {
+        "characterId": 169993,
+        "characterName": "Goliath",
+        "characterNative": "ゴリアテ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b169993-GsDcnkGk3NB9.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yoshitsugu Matsuoka",
+        "voiceActorNative": "松岡禎丞",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n106817-mioGQjbTWWQ6.png"
+      },
+      {
+        "characterId": 170003,
+        "characterName": "Shinzo Yozakura",
+        "characterNative": "夜桜辛三",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b170003-dj5rOnoUaYmT.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kazuyuki Okitsu",
+        "voiceActorNative": "興津和幸",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n102288-xqcBKreDyZYN.png"
+      },
+      {
+        "characterId": 259533,
+        "characterName": "Momo Yozakura",
+        "characterNative": "夜桜百",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b259533-1SD6DhLFOFXF.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kouichi Yamadera",
+        "voiceActorNative": "山寺宏一",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95011-2RfLzncNyvbR.png"
+      },
+      {
+        "characterId": 285582,
+        "characterName": "Kai Izumo",
+        "characterNative": "出雲灰",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b285582-teRncUUvba29.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Hiroshi Kamiya",
+        "voiceActorNative": "神谷浩史",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95118-oOElrn1aSaiC.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - Family Restaurant Meeting With Dad",
+        "thumbnail": "https://image.tmdb.org/t/p/original/8P7d1fW6dhomV19zMWbOrMLR2hC.jpg",
+        "url": "https://www.hulu.com/series/ac689bea-f955-4d95-8693-7b87b5a309cb",
+        "site": "Hulu",
+        "overview": "Momo vanishes after revealing his plot. Kyoichiro returns home to face a punishing family day.",
+        "runtime": 24,
+        "airingAt": 1791676800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - The Gold Rank Spy Meeting",
+        "thumbnail": "https://image.tmdb.org/t/p/original/mFh8QfVC7lvMstNoNN6kBlwHyPh.jpg",
+        "url": "https://www.hulu.com/series/ac689bea-f955-4d95-8693-7b87b5a309cb",
+        "site": "Hulu",
+        "overview": "Momo escapes despite Taiyo and Kyoichiro's pursuit, and Kyoichiro is summoned by Kai Izumo.",
+        "runtime": 24,
+        "airingAt": 1792281600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - Objectives",
+        "thumbnail": "https://image.tmdb.org/t/p/original/uDp0HTJi4Gx7C4J2z6KZcqflma0.jpg",
+        "url": "https://www.hulu.com/series/ac689bea-f955-4d95-8693-7b87b5a309cb",
+        "site": "Hulu",
+        "overview": "Taiyo and the spies race against time to stop shapeshifters from bombing HQ.",
+        "runtime": 24,
+        "airingAt": 1792886400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - Making Soba Noodles",
+        "thumbnail": "https://image.tmdb.org/t/p/original/gQxFdhlqQYBrwkbl0R81s46p1ZO.jpg",
+        "url": "https://www.hulu.com/series/ac689bea-f955-4d95-8693-7b87b5a309cb",
+        "site": "Hulu",
+        "overview": "The Yozakuras track their missing siblings and face hostile spies at a local mall.",
+        "runtime": 24,
+        "airingAt": 1793491200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 5 - Mission: Sibling Retrieval",
+        "thumbnail": "https://image.tmdb.org/t/p/original/lqyKE8uEyjDNeXlrz7ZfNIZiBT8.jpg",
+        "url": "https://www.hulu.com/series/ac689bea-f955-4d95-8693-7b87b5a309cb",
+        "site": "Hulu",
+        "overview": "Shion has successfully booted the upgraded mass biometric analytical  system for locating Momo Yozakura, Old Man Hunter 2. While she searches, Taiyo attempts to take his skills to the next level so that he can hold his own against Momo. Thanks to Kyoichiro's spartan training and Kai's support, Taiyo discovers his own way of fighting while manifesting Profuse Blooming of 10,000 Flowers. Just then, Shion reports that she's pinpointed Momo's location! The Yozakuras and the Gold Rank spies mobilize to bring Futaba and Shinzo home!",
+        "runtime": 24,
+        "airingAt": 1794096000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 6 - Yozakura Family Feud",
+        "thumbnail": "https://image.tmdb.org/t/p/original/jAzAadwarHJ1fXPIqxtgtzS4LBS.jpg",
+        "url": "https://www.hulu.com/series/ac689bea-f955-4d95-8693-7b87b5a309cb",
+        "site": "Hulu",
+        "overview": "Kengo and Taiyo face off against the brainwashed Shinzo in a basement-level hallway of the Kaioumaru. As Shinzo's fighting seriously, now that he's activated his Blooming, they're purely on the defensive, but when they spot an opening, they try to contain him. Kengo uses his Blooming technique, Assimilation, to reverse the mind control by entering Shinzo's memories. There, he finds the walls plastered with fun-filled memories of Shinzo spending time with the family. As he advances further, he finds Shinzo's more recent memories, redacted by Momo, and Shinzo himself, staring at the monitor with lifeless eyes.",
+        "runtime": 24,
+        "airingAt": 1794700800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 7 - Dreams",
+        "thumbnail": "https://image.tmdb.org/t/p/original/tHFo4t8FT9gpY9GJmEd52X6486Y.jpg",
+        "url": "https://www.hulu.com/series/ac689bea-f955-4d95-8693-7b87b5a309cb",
+        "site": "Hulu",
+        "overview": "Waking up to an ordinary, blissful morning with the family that is no longer with him, Taiyo almost gives in to the deception, even while feeling that something's off. That's when sakura blossoms suddenly start blooming on his hands... When he comes to, Taiyo finds himself trapped by a tentacle growing out of an ominous, giant black sakura tree. Shinzo and Kengo have also been caught, and they're unconscious. And now he's lost contact with Mutsumi and the other siblings! Kai and the other Gold Rank spies can only stand by, unsure of what's going on. To rescue everyone, Taiyo rushes off to find Momo!",
+        "runtime": 24,
+        "airingAt": 1795305600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 8 - Momo and Rei",
+        "thumbnail": "https://image.tmdb.org/t/p/original/yGuxoICs8SreE0Qa0P98CtR8E5S.jpg",
+        "url": "https://www.hulu.com/series/ac689bea-f955-4d95-8693-7b87b5a309cb",
+        "site": "Hulu",
+        "overview": "Kyoichiro's threads have captured Momo! For his beloved family, Kyoichiro has unleashed his Blooming to neutralize his father. Momo is seemingly resigned to his fate, but when he suddenly looks up, he's the kind-hearted Momo. While shedding tears over his own impending neutralization, Momo thanks Kyoichiro with gentle eyes. As Kyoichiro and Taiyo grow more and more wary of the two personalities switching back and forth, Momo entrusts something to them. Inside it is the memory of the day when Mutsumi’s heart was nearly taken.",
+        "runtime": 24,
+        "airingAt": 1795910400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 9 - Shinzo the Bodybuilder",
+        "thumbnail": "https://image.tmdb.org/t/p/original/5Z2CiPe3f4Gtt2R7eMIR8J3L5KF.jpg",
+        "url": "https://www.hulu.com/series/ac689bea-f955-4d95-8693-7b87b5a309cb",
+        "site": "Hulu",
+        "overview": "Shion is hard at work fixing the outdated Yozakaru household system. But she needs an extremely rare alloy to rebuild it, which would require her to meet some seriously difficult conditions. Worried to see her irritably tapping away on her keyboard, Shinzo offers to help out, only to discover that what Shion needs him to do is to win the Spy Bodybuilding World Championship! Thrilled, Shion enters him right away, and Shinzo has no choice but to compete. On top of that, Hinagiku's coming to his aid?!",
+        "runtime": 24,
+        "airingAt": 1796515200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 10 - Wedding Anniversary Wars",
+        "thumbnail": "https://image.tmdb.org/t/p/original/9OQvfW6xKzv0AzlCTgRI5XZMaG4.jpg",
+        "url": "https://www.hulu.com/series/ac689bea-f955-4d95-8693-7b87b5a309cb",
+        "site": "Hulu",
+        "overview": "It's been a year since Taiyo married Mutsumi. With graduation looming in a year, when the marriage will become \"official,\" Kai asks Taiyo, \"As a spy, who do you want to become like?\" This \"career guidance\" leaves Taiyo perplexed. At Kai's suggestion, he consults his siblings, but Futaba and Shinzo's description of their front-line work doesn't click with him. He talks to Shion, Kengo and Nanao about back-line work, but seeing everyone exceling at their specialties makes the decision even harder for Taiyo. Then he gets a hint from Nanao's advice... ?!",
+        "runtime": 24,
+        "airingAt": 1797120000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 11 - Tsubomi's Visit",
+        "thumbnail": "https://image.tmdb.org/t/p/original/w61OdeCq8BGm9ZUljLu3BoatQMG.jpg",
+        "url": "https://www.hulu.com/series/ac689bea-f955-4d95-8693-7b87b5a309cb",
+        "site": "Hulu",
+        "overview": "The family receives a visit from the founder of the Yozakura bloodline, and the person at the center of the recent series of incidents - Tsubomi. She's found in a greatly weakened state, collapsed at the door, with cracks running all over her body, barely able to breathe. As Nanao monitors her condition, it's revealed that she's escaped from the lab where she'd been held along with Momo and Rei's heart. As Shion analyzes her further, she discovers that the preceding incidents involving Tsubomi all have a strong connection to the Yozakura siblings...",
+        "runtime": 24,
+        "airingAt": 1797724800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 12 - Mission: Yozakura Family",
+        "thumbnail": "https://image.tmdb.org/t/p/original/cIB9jioJI3HZSZqztjhdQRBeS7M.jpg",
+        "url": "https://www.hulu.com/series/ac689bea-f955-4d95-8693-7b87b5a309cb",
+        "site": "Hulu",
+        "overview": "Following Momo's instructions, the siblings screen the Yozakura Album. Though they play tons of videos depicting young Mutsumi's birthdays and young Futaba's Sports Day, all they see onscreen is their family's ordinary memories. While the others grow nostalgic, Kyoichiro notices that something's slightly off. For some reason, Momo, who should've been present at the time, has been deliberately erased from every single video! Based on this miniscule clue, Shion starts analyzing the footage. It's then that the message Momo left behind starts playing... ?!",
+        "runtime": 24,
+        "airingAt": 1798329600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "172500-Hulu",
+        "site": "Hulu",
+        "displayName": "Hulu",
+        "url": "https://www.hulu.com/series/ac689bea-f955-4d95-8693-7b87b5a309cb",
+        "accessTier": "subscription",
+        "tierLabel": "Subscription",
+        "color": "#1CE783",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/7-rM06PQyWONGC.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      },
+      {
+        "id": "172501-Disney Plus",
+        "site": "Disney Plus",
+        "displayName": "Disney Plus",
+        "url": "https://www.disneyplus.com/browse/entity-ac689bea-f955-4d95-8693-7b87b5a309cb",
+        "accessTier": "subscription",
+        "tierLabel": "Subscription",
+        "color": "#21037C",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/118-mphNAqNDTvhO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "MANGA",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "ea210e861588a3aa"
+}
