@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-25T13:01:46.023Z",
-  "updatedAt": "2026-12-27T05:45:25.894Z",
+  "updatedAt": "2026-12-27T18:06:15.939Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -35,15 +35,15 @@
     "episodes": 12,
     "duration": 24,
     "averageScore": 81,
-    "meanScore": 76,
-    "malScore": 8.06,
-    "malRank": 679,
-    "malPopularityRank": 2284,
-    "malMembers": 112820,
-    "malScoringUsers": 22045,
-    "popularity": 112820,
+    "meanScore": 78,
+    "malScore": 8.09,
+    "malRank": 630,
+    "malPopularityRank": 2271,
+    "malMembers": 113952,
+    "malScoringUsers": 24581,
+    "popularity": 113952,
     "favourites": 1470,
-    "trending": 315,
+    "trending": 312,
     "genres": [
       "Comedy",
       "Ecchi",
@@ -51,7 +51,7 @@
       "Shounen"
     ],
     "source": "4_KOMA_MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1877/160134l.jpg",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1877/160134l.webp",
     "heroPoster": "https://image.tmdb.org/t/p/w500/lpjQKu1KfceCLeO8ga71gwJMieg.jpg",
     "coverColor": "#5dbbe4",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
@@ -105,6 +105,10 @@
       {
         "name": "Heterosexual",
         "rank": 66
+      },
+      {
+        "name": "Found Family",
+        "rank": 60
       },
       {
         "name": "Episodic",
@@ -532,5 +536,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "f6e343ebe9b1de26"
+  "contentHash": "b2c632b76f3962a2"
 }
