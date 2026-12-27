@@ -5,7 +5,7 @@
   "status": "NOT_YET_RELEASED",
   "isComplete": false,
   "createdAt": "2026-12-27T05:45:33.372Z",
-  "updatedAt": "2026-12-27T05:45:33.372Z",
+  "updatedAt": "2026-12-27T18:07:15.991Z",
   "completeness": {
     "episodeCount": 170,
     "episodeStillsCount": 170,
@@ -38,12 +38,12 @@
     "meanScore": null,
     "malScore": null,
     "malRank": null,
-    "malPopularityRank": 7214,
-    "malMembers": 11041,
-    "malScoringUsers": 104,
-    "popularity": 11041,
+    "malPopularityRank": 6523,
+    "malMembers": 15489,
+    "malScoringUsers": 30,
+    "popularity": 15489,
     "favourites": 66,
-    "trending": 161,
+    "trending": 139,
     "genres": [
       "Action",
       "Fantasy",
@@ -76,15 +76,15 @@
         "rank": 90
       },
       {
+        "name": "Love Triangle",
+        "rank": 40
+      },
+      {
         "name": "Orphan",
         "rank": 20
       },
       {
         "name": "Nun",
-        "rank": 20
-      },
-      {
-        "name": "Love Triangle",
         "rank": 20
       }
     ],
@@ -2172,5 +2172,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "c7b9af9bb45d6767"
+  "contentHash": "49c97a1ec5fe5f6f"
 }
