@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-26T01:12:21.869Z",
-  "updatedAt": "2026-12-26T12:57:40.679Z",
+  "updatedAt": "2026-12-27T05:45:49.684Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -36,20 +36,20 @@
     "duration": 23,
     "averageScore": 77,
     "meanScore": 77,
-    "malScore": 7.74,
-    "malRank": 1363,
-    "malPopularityRank": 2125,
-    "malMembers": 124568,
-    "malScoringUsers": 23639,
-    "popularity": 124568,
-    "favourites": 1839,
-    "trending": 176,
+    "malScore": 7.72,
+    "malRank": 1421,
+    "malPopularityRank": 2105,
+    "malMembers": 125876,
+    "malScoringUsers": 26307,
+    "popularity": 125876,
+    "favourites": 1908,
+    "trending": 130,
     "genres": [
       "Historical",
       "Romance"
     ],
     "source": "WEB_MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1172/159893l.webp",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1172/159893l.jpg",
     "heroPoster": "https://image.tmdb.org/t/p/w500/954dt0dTqoUhIW0EvMFZ0KvVQmk.jpg",
     "coverColor": "#aebb35",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
@@ -66,51 +66,51 @@
       },
       {
         "name": "Assassins",
-        "rank": 84
+        "rank": 85
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 83
       },
       {
         "name": "Marriage",
         "rank": 82
       },
       {
-        "name": "Heterosexual",
-        "rank": 80
-      },
-      {
         "name": "Josei",
-        "rank": 80
-      },
-      {
-        "name": "Oiran",
-        "rank": 76
-      },
-      {
-        "name": "Survival",
-        "rank": 76
+        "rank": 82
       },
       {
         "name": "Historical",
-        "rank": 75
+        "rank": 77
       },
       {
         "name": "Ojou-sama",
-        "rank": 72
+        "rank": 76
       },
       {
         "name": "Female Protagonist",
+        "rank": 71
+      },
+      {
+        "name": "Oiran",
+        "rank": 66
+      },
+      {
+        "name": "Survival",
         "rank": 66
       },
       {
         "name": "Primarily Adult Cast",
-        "rank": 60
+        "rank": 65
       },
       {
         "name": "Disability",
-        "rank": 56
+        "rank": 60
       },
       {
         "name": "Male Protagonist",
-        "rank": 45
+        "rank": 40
       }
     ],
     "trailer": {
@@ -494,5 +494,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "e14678512f7b3767"
+  "contentHash": "e59e3c62f1027228"
 }
