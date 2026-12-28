@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": false,
   "createdAt": "2026-12-27T18:06:30.574Z",
-  "updatedAt": "2026-12-27T18:06:30.574Z",
+  "updatedAt": "2026-12-28T06:33:44.339Z",
   "completeness": {
     "episodeCount": 8,
     "episodeStillsCount": 7,
@@ -34,16 +34,16 @@
     "seasonYear": 2027,
     "episodes": 18,
     "duration": null,
-    "averageScore": 73,
+    "averageScore": 77,
     "meanScore": null,
-    "malScore": 7.27,
-    "malRank": 3974,
-    "malPopularityRank": 6285,
-    "malMembers": 15550,
-    "malScoringUsers": 228,
-    "popularity": 15550,
-    "favourites": 45,
-    "trending": 201,
+    "malScore": 7.67,
+    "malRank": 1556,
+    "malPopularityRank": 6110,
+    "malMembers": 16635,
+    "malScoringUsers": 599,
+    "popularity": 16635,
+    "favourites": 61,
+    "trending": 97,
     "genres": [
       "Action",
       "Adventure",
@@ -67,21 +67,41 @@
     "nextAiringEpisode": {
       "airingAt": 1799418600,
       "episode": 8,
-      "timeUntilAiring": 1023814
+      "timeUntilAiring": 978980
     },
     "siteUrl": "https://myanimelist.net/anime/65323",
     "tags": [
       {
         "name": "Female Protagonist",
-        "rank": 73
+        "rank": 80
       },
       {
         "name": "Male Protagonist",
-        "rank": 73
+        "rank": 80
       },
       {
         "name": "Revenge",
-        "rank": 20
+        "rank": 73
+      },
+      {
+        "name": "Seinen",
+        "rank": 66
+      },
+      {
+        "name": "Philosophy",
+        "rank": 60
+      },
+      {
+        "name": "Urban Fantasy",
+        "rank": 50
+      },
+      {
+        "name": "Tsundere",
+        "rank": 50
+      },
+      {
+        "name": "School",
+        "rank": 40
       }
     ],
     "trailer": {
@@ -417,5 +437,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "e460b8d34a2b9189"
+  "contentHash": "c62818a625531892"
 }
