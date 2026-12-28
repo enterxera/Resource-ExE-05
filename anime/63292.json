@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-27T18:05:52.273Z",
-  "updatedAt": "2026-12-27T18:05:52.273Z",
+  "updatedAt": "2026-12-28T06:32:28.070Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -38,12 +38,12 @@
     "meanScore": 65,
     "malScore": 6.51,
     "malRank": 8124,
-    "malPopularityRank": 4151,
-    "malMembers": 41827,
-    "malScoringUsers": 7615,
-    "popularity": 41827,
-    "favourites": 321,
-    "trending": 435,
+    "malPopularityRank": 4071,
+    "malMembers": 43529,
+    "malScoringUsers": 10566,
+    "popularity": 43529,
+    "favourites": 330,
+    "trending": 207,
     "genres": [
       "Fantasy",
       "Isekai",
@@ -465,5 +465,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "ece59ccbba4692b3"
+  "contentHash": "e4a40b9e1a98bc1e"
 }
