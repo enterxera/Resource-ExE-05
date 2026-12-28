@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-29T04:50:15.564Z",
-  "updatedAt": "2026-12-27T18:05:36.850Z",
+  "updatedAt": "2026-12-28T06:32:43.618Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -36,14 +36,14 @@
     "duration": 24,
     "averageScore": 83,
     "meanScore": 83,
-    "malScore": 8.34,
-    "malRank": 292,
-    "malPopularityRank": 2191,
-    "malMembers": 119960,
-    "malScoringUsers": 18653,
-    "popularity": 119960,
-    "favourites": 1284,
-    "trending": 484,
+    "malScore": 8.32,
+    "malRank": 305,
+    "malPopularityRank": 2177,
+    "malMembers": 120845,
+    "malScoringUsers": 22584,
+    "popularity": 120845,
+    "favourites": 1368,
+    "trending": 200,
     "genres": [
       "Romance",
       "School",
@@ -73,55 +73,55 @@
       },
       {
         "name": "Athletics",
-        "rank": 90
+        "rank": 92
       },
       {
         "name": "Male Protagonist",
         "rank": 84
       },
       {
-        "name": "Coming of Age",
+        "name": "School",
         "rank": 82
       },
       {
-        "name": "School",
-        "rank": 80
-      },
-      {
         "name": "Badminton",
-        "rank": 78
+        "rank": 80
       },
       {
         "name": "Iyashikei",
         "rank": 77
       },
       {
+        "name": "Coming of Age",
+        "rank": 75
+      },
+      {
         "name": "Basketball",
-        "rank": 71
+        "rank": 70
       },
       {
         "name": "Female Protagonist",
-        "rank": 62
+        "rank": 66
+      },
+      {
+        "name": "School Club",
+        "rank": 66
       },
       {
         "name": "Shounen",
         "rank": 53
       },
       {
-        "name": "School Club",
-        "rank": 50
-      },
-      {
-        "name": "Snowscape",
-        "rank": 40
+        "name": "Unrequited Love",
+        "rank": 36
       },
       {
         "name": "Acrobatics",
-        "rank": 40
+        "rank": 35
       },
       {
-        "name": "Unrequited Love",
-        "rank": 33
+        "name": "Snowscape",
+        "rank": 30
       }
     ],
     "trailer": {
@@ -1163,5 +1163,5 @@
     "companions": []
   },
   "seasonEpisodes": {},
-  "contentHash": "7aa6ce775c8c3eca"
+  "contentHash": "8c935da4aa1ea3c3"
 }
