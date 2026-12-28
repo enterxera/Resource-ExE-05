@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-28T15:37:39.821Z",
-  "updatedAt": "2026-12-27T18:05:59.868Z",
+  "updatedAt": "2026-12-28T06:32:35.718Z",
   "completeness": {
     "episodeCount": 13,
     "episodeStillsCount": 13,
@@ -36,14 +36,14 @@
     "duration": 24,
     "averageScore": 89,
     "meanScore": 88,
-    "malScore": 8.92,
+    "malScore": 8.91,
     "malRank": 21,
-    "malPopularityRank": 1414,
-    "malMembers": 204939,
-    "malScoringUsers": 44483,
-    "popularity": 204939,
-    "favourites": 4666,
-    "trending": 430,
+    "malPopularityRank": 1408,
+    "malMembers": 205965,
+    "malScoringUsers": 47184,
+    "popularity": 205965,
+    "favourites": 4798,
+    "trending": 206,
     "genres": [
       "Action",
       "Fantasy",
@@ -71,63 +71,63 @@
       },
       {
         "name": "Shounen",
-        "rank": 94
+        "rank": 95
       },
       {
         "name": "Demons",
         "rank": 90
       },
       {
-        "name": "Medieval",
-        "rank": 74
+        "name": "Found Family",
+        "rank": 79
       },
       {
-        "name": "Found Family",
-        "rank": 70
+        "name": "Medieval",
+        "rank": 76
       },
       {
         "name": "Super Power",
-        "rank": 66
+        "rank": 75
       },
       {
         "name": "Espionage",
-        "rank": 65
+        "rank": 72
       },
       {
         "name": "Travel",
-        "rank": 60
+        "rank": 68
       },
       {
-        "name": "Heterosexual",
+        "name": "Class Struggle",
         "rank": 60
       },
       {
         "name": "Tsundere",
-        "rank": 60
+        "rank": 50
       },
       {
         "name": "Orphan",
-        "rank": 55
-      },
-      {
-        "name": "Elf",
         "rank": 48
       },
       {
-        "name": "Class Struggle",
-        "rank": 40
+        "name": "Ensemble Cast",
+        "rank": 48
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 46
+      },
+      {
+        "name": "Elf",
+        "rank": 43
       },
       {
         "name": "Nun",
-        "rank": 40
-      },
-      {
-        "name": "Ensemble Cast",
-        "rank": 35
+        "rank": 36
       },
       {
         "name": "Politics",
-        "rank": 26
+        "rank": 25
       },
       {
         "name": "Kuudere",
@@ -1601,5 +1601,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "61a5b7f3a4e2bc1a"
+  "contentHash": "2387e4e9ec62d4b2"
 }
