@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "malId": 63098,
+  "anilistId": 204011,
+  "status": "FINISHED",
+  "isComplete": false,
+  "createdAt": "2026-12-28T22:28:55.586Z",
+  "updatedAt": "2026-12-28T22:28:55.586Z",
+  "completeness": {
+    "episodeCount": 10,
+    "episodeStillsCount": 10,
+    "episodeOverviewsCount": 10,
+    "providersCount": 1,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 63098,
+    "idMal": 63098,
+    "anilistId": 204011,
+    "title": "Psyren",
+    "romajiTitle": "Psyren",
+    "nativeTitle": "PSYЯEN -サイレン-",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/4p8RNcI2CpZ4xHRWD8EFxViHcMd.png",
+    "format": "TV",
+    "status": "FINISHED",
+    "description": "Ageha Yoshina is a self-confident high school student who helps others for a fee. On his way back from a job, he finds a strange calling card with the word \"Psyren\" imprinted left behind in a phone booth and decides to keep it, unaware of its purpose. The very next day, Ageha discovers that his classmate Sakurako Amamiya has the exact same calling card in her possession. When he questions her, Sakurako asks him to save her, signaling the day his troubles begin.\n\nConfused by the circumstances of this encounter, Ageha realizes something is wrong when Sakurako goes missing. In an attempt to figure out what is happening, he decides to call the number provided on the calling card and is asked a series of questions by a mysterious voice, ending with a final, cryptic question: \"Would you like to go to Psyren?\" Thus begins two teenagers' participation in a game of life or death within a strange world inhabited by monsters called Taboo. Granted the ability to use psychic powers known as PSI, the duo fight to return to the place they call home.\n\n[Written by MAL Rewrite]",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 10,
+    "duration": 24,
+    "averageScore": 66,
+    "meanScore": 69,
+    "malScore": 6.57,
+    "malRank": 7659,
+    "malPopularityRank": 4269,
+    "malMembers": 39619,
+    "malScoringUsers": 6744,
+    "popularity": 39619,
+    "favourites": 383,
+    "trending": 145,
+    "genres": [
+      "Action",
+      "High Stakes Game",
+      "Shounen",
+      "Supernatural",
+      "Survival",
+      "Suspense"
+    ],
+    "source": "MANGA",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1000/160405l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/3imj2VLU77bLOyJ4aPnEUlpJZDX.jpg",
+    "coverColor": "#0dd6e4",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/qRgXreXNyUO30yAniTckVAho2va.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/qRgXreXNyUO30yAniTckVAho2va.jpg 780w, https://image.tmdb.org/t/p/w1280/qRgXreXNyUO30yAniTckVAho2va.jpg 1280w",
+    "studios": [
+      "Satelight"
+    ],
+    "nextAiringEpisode": null,
+    "siteUrl": "https://myanimelist.net/anime/63098",
+    "tags": [
+      {
+        "name": "Death Game",
+        "rank": 80
+      },
+      {
+        "name": "Super Power",
+        "rank": 64
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 60
+      },
+      {
+        "name": "Shounen",
+        "rank": 60
+      },
+      {
+        "name": "Dystopian",
+        "rank": 50
+      },
+      {
+        "name": "Ensemble Cast",
+        "rank": 20
+      }
+    ],
+    "trailer": {
+      "id": "fmUpSXFbSK0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/fmUpSXFbSK0/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 98048,
+        "role": "Original Creator",
+        "name": "Toshiaki Iwashiro",
+        "nativeName": "岩代俊明"
+      },
+      {
+        "id": 117933,
+        "role": "Director",
+        "name": "Katsumi Ono",
+        "nativeName": "小野勝巳"
+      },
+      {
+        "id": 113727,
+        "role": "Series Composition",
+        "name": "Shin Yoshida",
+        "nativeName": "吉田伸"
+      },
+      {
+        "id": 314999,
+        "role": "Character Design",
+        "name": "Akira Ookuma",
+        "nativeName": "大熊白"
+      },
+      {
+        "id": 111063,
+        "role": "Art Director",
+        "name": "Kenichi Tajiri",
+        "nativeName": "田尻健一"
+      },
+      {
+        "id": 128911,
+        "role": "Color Design",
+        "name": "Yoshimi Kawakami",
+        "nativeName": "川上善美"
+      },
+      {
+        "id": 145938,
+        "role": "Director of Photography",
+        "name": "Haruhi Gotou",
+        "nativeName": "後藤春陽"
+      },
+      {
+        "id": 267471,
+        "role": "Director of Photography",
+        "name": "Kiho Sakai",
+        "nativeName": "酒井紀歩"
+      },
+      {
+        "id": 155046,
+        "role": "Editing",
+        "name": "Ryouko Kaneshige",
+        "nativeName": "兼重涼子"
+      },
+      {
+        "id": 101549,
+        "role": "Sound Director",
+        "name": "Satoshi Motoyama",
+        "nativeName": "本山哲"
+      },
+      {
+        "id": 148507,
+        "role": "Music",
+        "name": "Tatsuhiko Saiki",
+        "nativeName": "斎木達彦"
+      },
+      {
+        "id": 162907,
+        "role": "Music",
+        "name": "Shuu Kanematsu",
+        "nativeName": "兼松衆"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 10478,
+        "characterName": "Ageha Yoshina",
+        "characterNative": "夜科アゲハ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b10478-Xxs1Kr8NN20P.png",
+        "role": "MAIN",
+        "voiceActorName": "Rikuya Yasuda",
+        "voiceActorNative": "安田陸矢",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n128786-52fsMpv7qvCl.png"
+      },
+      {
+        "characterId": 10479,
+        "characterName": "Sakurako Amamiya",
+        "characterNative": "雨宮桜子",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b10479-OOUSZF0NI5IT.png",
+        "role": "MAIN",
+        "voiceActorName": "Mayuko Kazama",
+        "voiceActorNative": "風間万裕子",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n175810-qkPp3PAW4kYY.jpg"
+      },
+      {
+        "characterId": 10480,
+        "characterName": "Asaga Hiryuu",
+        "characterNative": "朝河飛龍",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b10480-zcyQlLSjmjHI.png",
+        "role": "MAIN",
+        "voiceActorName": "Shunsuke Takeuchi",
+        "voiceActorNative": "武内駿輔",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119185-65kkxuTRxAgo.png"
+      },
+      {
+        "characterId": 13808,
+        "characterName": "Oboro Mochizuki",
+        "characterNative": "望月朧",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b13808-DKK0teKbovPO.png",
+        "role": "MAIN",
+        "voiceActorName": "Souma Saitou",
+        "voiceActorNative": "斉藤壮馬",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n113227-x0UXLNL6v08X.png"
+      },
+      {
+        "characterId": 20296,
+        "characterName": "Kabuto Kirisaki",
+        "characterNative": "霧崎カブト",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b20296-QQD1fnVdLwh3.png",
+        "role": "MAIN",
+        "voiceActorName": "Yukihiro Nozuyama",
+        "voiceActorNative": "野津山幸宏",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n163689-feFL7yfBg2si.png"
+      },
+      {
+        "characterId": 13806,
+        "characterName": "Nemesis Q",
+        "characterNative": "ネメシスQ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b13806-x6NOI3Wpvts1.png",
+        "role": "SUPPORTING",
+        "voiceActorName": null,
+        "voiceActorNative": null,
+        "voiceActorImage": null
+      },
+      {
+        "characterId": 13807,
+        "characterName": "Fubuki Yoshina",
+        "characterNative": "夜科フブキ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b13807-efSq3ZdWEs1t.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Riho Sugiyama",
+        "voiceActorNative": "杉山里穂",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n125475-0CWs2AKNtmfk.png"
+      },
+      {
+        "characterId": 13809,
+        "characterName": "Matsuri Yakumo",
+        "characterNative": "八雲祭",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b13809-juP5eMh5TO32.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yuuko Kaida",
+        "voiceActorNative": "甲斐田裕子",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95428-1e4kSvr5fkmQ.png"
+      },
+      {
+        "characterId": 13810,
+        "characterName": "Tatsuo Mana",
+        "characterNative": "真名辰夫",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b13810-XzYoDiRzxUim.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Saho Shirasu",
+        "voiceActorNative": "白砂沙帆",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n205010-aKqMPkF9Aj3f.jpg"
+      },
+      {
+        "characterId": 17693,
+        "characterName": "Kagetora Hyoudou",
+        "characterNative": null,
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/17693.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Takaya Kuroda",
+        "voiceActorNative": "黒田崇矢",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n96122-mE58m4OYsIeQ.png"
+      },
+      {
+        "characterId": 19854,
+        "characterName": "Frederica Tenjuin",
+        "characterNative": "天樹院 フレデリカ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/19854.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Ayana Taketatsu",
+        "voiceActorNative": "竹達彩奈",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n101996-7GM2C37RembP.jpg"
+      },
+      {
+        "characterId": 19855,
+        "characterName": "Marie Tenjuin",
+        "characterNative": "天樹院 マリー",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/19855.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kana Ichinose",
+        "voiceActorNative": "市ノ瀬加那",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n124390-03LHel2XSFel.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - Urban Legend",
+        "thumbnail": "https://image.tmdb.org/t/p/original/asAwNRMJMgBoNaUpWCOrgMMbqYT.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00371866/psyren",
+        "site": "Crunchyroll",
+        "overview": "High school student Ageha finds a mysterious telephone card in a phone booth.",
+        "runtime": 24,
+        "airingAt": 1791158400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - Tavoo",
+        "thumbnail": "https://image.tmdb.org/t/p/original/qeu2JR5tDNq8tK82VkHhjIQPsrc.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00371866/psyren",
+        "site": "Crunchyroll",
+        "overview": "The Psyren game begins. Ageha must protect Amamiya in a world overrun by monsters.",
+        "runtime": 24,
+        "airingAt": 1791763200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - PSI",
+        "thumbnail": "https://image.tmdb.org/t/p/original/dwbx24j019r1trCqZZX0aCt8P6S.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00371866/psyren",
+        "site": "Crunchyroll",
+        "overview": "Ageha and his friends have ended up in a death game. While heading for the finish line, before they can make it to safety, an unworldly monster calls a Taboo appears before them.",
+        "runtime": 24,
+        "airingAt": 1792368000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - Recall",
+        "thumbnail": "https://image.tmdb.org/t/p/original/92YVxeNHjgIVTwt7EYBYKxsuE85.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00371866/psyren",
+        "site": "Crunchyroll",
+        "overview": "In a bid for survival, Ageha undergoes PSI training. Meanwhile, the actor Oboro and opportunistic Kabuto also receive phone cards.",
+        "runtime": 24,
+        "airingAt": 1792972800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 5 - Those Gathered",
+        "thumbnail": "https://image.tmdb.org/t/p/original/uyrzycJEiiWc84gObsO3v1ngInJ.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00371866/psyren",
+        "site": "Crunchyroll",
+        "overview": "A giant monster appears in the Psyren world where Ageha and the other Drifters have been teleported. Then, it turns out that the person standing in their path is Hiryu’s close friend, Tatsuo.",
+        "runtime": 24,
+        "airingAt": 1794182400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 6 - Memory",
+        "thumbnail": "https://image.tmdb.org/t/p/original/cVD2fmVsM5zvkdaxbCI0Cb8tpnV.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00371866/psyren",
+        "site": "Crunchyroll",
+        "overview": "Unless they defeat Tatsuo, they won't make it to the goal. Ageha and Hiryu launch an attack on him together.",
+        "runtime": 24,
+        "airingAt": 1794787200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 7 - Melzez Door",
+        "thumbnail": "https://image.tmdb.org/t/p/original/tMuMJspErrHoZy3MmRP02HEX6NV.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00371866/psyren",
+        "site": "Crunchyroll",
+        "overview": "Ageha and his friends pay a visit to a clairvoyant woman named Elmore, where they find orphaned Psykicker children living under her care.",
+        "runtime": 24,
+        "airingAt": 1796601600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 8 - Legacy News",
+        "thumbnail": "https://image.tmdb.org/t/p/original/2mATfGAiskI8bf1fw6jYED8zacA.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00371866/psyren",
+        "site": "Crunchyroll",
+        "overview": "Ageha learns how to control his PSI while living at Elmore Wood. Amidst this, a new summons arrives from Nemesis Q. Ageha and his friends are transported to new city ruins in the future, only to find that Kabuto isn't there. He seemingly headed to his uncle's mountain villa on his own, so Ageha and the others set out after him.",
+        "runtime": 24,
+        "airingAt": 1797206400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 9 - Dolkey",
+        "thumbnail": "https://image.tmdb.org/t/p/original/nYOErTV2SsIJxB1V4nrLJukh4zZ.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00371866/psyren",
+        "site": "Crunchyroll",
+        "overview": "WISE Commander Dolkey finds Ageha and his friends after they learn WISE destroyed the world.",
+        "runtime": 24,
+        "airingAt": 1797811200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 10 - Explosure",
+        "thumbnail": "https://image.tmdb.org/t/p/original/zuK9LlOJbVa0EeTcutNa99PbW3V.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00371866/psyren",
+        "site": "Crunchyroll",
+        "overview": "Ageha and his friends have been separated. Goldorf moves to block Hiryu’s way, when Oboro appears to save him. At the same time, Dolkey hunts down Ageha and Kabuto, launching a carpet bombing attack on them. Under serious threat, Kabuto’s abilities manifest. He acts as a decoy to catch Dolkey’s attention, finding himself cornered in a life-or-death situation…when Ageha takes a gamble to survive.",
+        "runtime": 24,
+        "airingAt": 1798416000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "162991-Crunchyroll",
+        "site": "Crunchyroll",
+        "displayName": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00371866/psyren",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#F88B24",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "MANGA",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "05ea9e28ae0b8dfd"
+}
