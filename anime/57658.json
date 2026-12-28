@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-29T00:12:56.643Z",
-  "updatedAt": "2026-11-29T13:09:59.640Z",
+  "updatedAt": "2026-12-28T08:59:32.887Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -37,12 +37,12 @@
     "averageScore": 86,
     "meanScore": 86,
     "malScore": 8.57,
-    "malRank": 130,
-    "malPopularityRank": 425,
-    "malMembers": 606457,
-    "malScoringUsers": 323787,
-    "popularity": 606457,
-    "favourites": 323787,
+    "malRank": 131,
+    "malPopularityRank": 419,
+    "malMembers": 617349,
+    "malScoringUsers": 332110,
+    "popularity": 617349,
+    "favourites": 332110,
     "trending": 0,
     "genres": [
       "Action",
@@ -51,9 +51,9 @@
     ],
     "source": "MANGA",
     "coverImage": "https://cdn.myanimelist.net/images/anime/1659/154920l.webp",
-    "heroPoster": "https://cdn.myanimelist.net/images/anime/1659/154920l.webp",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/fHpKWq9ayzSk8nSwqRuaAUemRKh.jpg",
     "coverColor": "#78aee4",
-    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/172463-3J2o3qQZadFJ.jpg",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg",
     "bannerSrcSet": "https://image.tmdb.org/t/p/w780/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg 780w, https://image.tmdb.org/t/p/w1280/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg 1280w",
     "studios": [
       "MAPPA"
@@ -71,27 +71,83 @@
       },
       {
         "name": "Urban",
-        "rank": 94
-      },
-      {
-        "name": "Shounen",
-        "rank": 91
+        "rank": 95
       },
       {
         "name": "Death Game",
         "rank": 91
       },
       {
-        "name": "Super Power",
-        "rank": 90
+        "name": "Shounen",
+        "rank": 91
       },
       {
         "name": "Battle Royale",
         "rank": 90
       },
       {
+        "name": "Super Power",
+        "rank": 90
+      },
+      {
+        "name": "Exorcism",
+        "rank": 83
+      },
+      {
         "name": "Survival",
         "rank": 83
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 82
+      },
+      {
+        "name": "Primarily Teen Cast",
+        "rank": 80
+      },
+      {
+        "name": "Gore",
+        "rank": 80
+      },
+      {
+        "name": "Primarily Male Cast",
+        "rank": 74
+      },
+      {
+        "name": "Ensemble Cast",
+        "rank": 72
+      },
+      {
+        "name": "Martial Arts",
+        "rank": 71
+      },
+      {
+        "name": "Demons",
+        "rank": 61
+      },
+      {
+        "name": "Magic",
+        "rank": 60
+      },
+      {
+        "name": "Rotoscoping",
+        "rank": 55
+      },
+      {
+        "name": "Swordplay",
+        "rank": 54
+      },
+      {
+        "name": "Gambling",
+        "rank": 52
+      },
+      {
+        "name": "Achromatic",
+        "rank": 40
+      },
+      {
+        "name": "Philosophy",
+        "rank": 40
       }
     ],
     "trailer": {
@@ -383,8 +439,8 @@
     ],
     "streamingEpisodes": [
       {
-        "title": "Episode 1",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/v1n7UJLQCDSZU6opoKi4pantkP.jpg",
+        "title": "Episode 1 - Execution",
+        "thumbnail": "https://image.tmdb.org/t/p/original/v1n7UJLQCDSZU6opoKi4pantkP.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
         "overview": "While Yuji grapples with the weight of his sins, Naoya Zen'in and Yuta Okkotsu set out to execute him.",
@@ -395,8 +451,8 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 2",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/mVTNtGCnwuE1ayDQ4YellOGAqZ.jpg",
+        "title": "Episode 2 - One More Time",
+        "thumbnail": "https://image.tmdb.org/t/p/original/mVTNtGCnwuE1ayDQ4YellOGAqZ.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
         "overview": "After fighting Yuta, Yuji learns his real objective. Megumi asks for Yuji's help to save his sister.",
@@ -407,8 +463,8 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 3",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/buHU8HMXtQIVirrrERclsvNhBkh.jpg",
+        "title": "Episode 3 - About the Culling Game",
+        "thumbnail": "https://image.tmdb.org/t/p/original/buHU8HMXtQIVirrrERclsvNhBkh.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
         "overview": "Itadori and his friends speak with Tengen about Kenjaku's objectives and their plans for the Culling Game.",
@@ -419,20 +475,20 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 4",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/kGNQcoL2zigPdrlDkZ40rh9tH95.jpg",
+        "title": "Episode 4 - Perfect Preparation",
+        "thumbnail": "https://image.tmdb.org/t/p/original/kGNQcoL2zigPdrlDkZ40rh9tH95.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
         "overview": "After going to collect their Cursed Tools, Maki awakens her true potential & slaughters the whole Zen'in Clan.",
-        "runtime": 24,
+        "runtime": 28,
         "airingAt": 1769126400,
         "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       },
       {
-        "title": "Episode 5",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/iB7beiAcT76F49mIjY81en0CLcx.jpg",
+        "title": "Episode 5 - Passion",
+        "thumbnail": "https://image.tmdb.org/t/p/original/iB7beiAcT76F49mIjY81en0CLcx.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
         "overview": "Yaga is executed. Yuji and Fushiguro go to Hakari's fight club hoping to meet him and recruit him.",
@@ -443,8 +499,8 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 6",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/nhktJ4DxPVV8qMswwBg4GY9klZk.jpg",
+        "title": "Episode 6 - Cog",
+        "thumbnail": "https://image.tmdb.org/t/p/original/nhktJ4DxPVV8qMswwBg4GY9klZk.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
         "overview": "Fushiguro and Panda fight Kirara to try and persuade them while Yuji attempts to convince Hakari.",
@@ -455,8 +511,8 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 7",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/5o3IoYM0iwz0Zy2AdU5tEf3h5Ic.jpg",
+        "title": "Episode 7 - Tokyo Colony No. 1",
+        "thumbnail": "https://image.tmdb.org/t/p/original/5o3IoYM0iwz0Zy2AdU5tEf3h5Ic.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
         "overview": "Yuji's group enters two of the colonies and fight the Culling Game's newbie hunters.",
@@ -467,8 +523,8 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 8",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/dmvtvvYetrxgH217Qlgi5pgofzP.jpg",
+        "title": "Episode 8 - Tokyo Colony No. 1 (2)",
+        "thumbnail": "https://image.tmdb.org/t/p/original/dmvtvvYetrxgH217Qlgi5pgofzP.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
         "overview": "Yuji meets Higuruma and tries to persuade him, while Fushiguro is falsely led to Reggie.",
@@ -479,8 +535,8 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 9",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vK5i4rioPM3JmX6LWu1SDBBf8fU.jpg",
+        "title": "Episode 9 - Tokyo Colony No. 1 (3)",
+        "thumbnail": "https://image.tmdb.org/t/p/original/vK5i4rioPM3JmX6LWu1SDBBf8fU.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
         "overview": "Yuji Itadori fights Hiromi Higuruma.",
@@ -491,8 +547,8 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 10",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/dTxospdYJYATOY15svZiexTD6Uc.jpg",
+        "title": "Episode 10 - Tokyo Colony No. 1 (4)",
+        "thumbnail": "https://image.tmdb.org/t/p/original/dTxospdYJYATOY15svZiexTD6Uc.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
         "overview": "Takaba handles the minions while Fushiguro has his showdown with Reggie.",
@@ -503,8 +559,8 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 11",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/cDtoVcO4zDWj3UhJQq7nf41xSg.jpg",
+        "title": "Episode 11 - Tokyo Colony No. 1 (5)",
+        "thumbnail": "https://image.tmdb.org/t/p/original/cDtoVcO4zDWj3UhJQq7nf41xSg.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
         "overview": "Fushiguro deploys his Domain Expansion in his climatic fight against Reggie.",
@@ -515,12 +571,12 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 12",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/3A5kRJKO3ziU0cBVMBjzaaEhvSD.jpg",
+        "title": "Episode 12 - Sendai Colony",
+        "thumbnail": "https://image.tmdb.org/t/p/original/3A5kRJKO3ziU0cBVMBjzaaEhvSD.jpg",
         "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC",
         "site": "Ani-One Asia · YouTube",
         "overview": "Okkotsu fights three powerful sorcerers in Sendai Colony.",
-        "runtime": 24,
+        "runtime": 29,
         "airingAt": 1774569600,
         "isUpcoming": false,
         "inSiteEmbedUrl": null,
@@ -646,9 +702,9 @@
         "malScore": 9.03,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 3266944,
+        "malMembers": 3275819,
         "malScoringUsers": null,
-        "popularity": 3266944,
+        "popularity": 3275819,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -689,9 +745,9 @@
         "malScore": 7.33,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 338119,
+        "malMembers": 338735,
         "malScoringUsers": null,
-        "popularity": 338119,
+        "popularity": 338735,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -701,7 +757,7 @@
           "Visual Arts"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/4/80752l.jpg",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/4/80752l.webp",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -732,9 +788,9 @@
         "malScore": 8.36,
         "malRank": null,
         "malPopularityRank": null,
-        "malMembers": 593153,
+        "malMembers": 594749,
         "malScoringUsers": null,
-        "popularity": 593153,
+        "popularity": 594749,
         "favourites": 0,
         "trending": 0,
         "genres": [
@@ -744,7 +800,7 @@
           "Vampire"
         ],
         "source": null,
-        "coverImage": "https://cdn.myanimelist.net/images/anime/1783/112810l.jpg",
+        "coverImage": "https://cdn.myanimelist.net/images/anime/1783/112810l.webp",
         "heroPoster": null,
         "coverColor": null,
         "bannerImage": null,
@@ -777,9 +833,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 257367,
-        "favourites": 19716,
-        "trending": 8,
+        "popularity": 264256,
+        "favourites": 20423,
+        "trending": 13,
         "genres": [
           "Action",
           "Drama",
@@ -821,9 +877,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 540522,
-        "favourites": 33517,
-        "trending": 59,
+        "popularity": 546794,
+        "favourites": 34634,
+        "trending": 56,
         "genres": [
           "Action",
           "Adventure",
@@ -863,9 +919,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 216937,
-        "favourites": 12271,
-        "trending": 7,
+        "popularity": 219912,
+        "favourites": 12593,
+        "trending": 5,
         "genres": [
           "Action",
           "Adventure",
@@ -905,9 +961,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 162167,
-        "favourites": 9199,
-        "trending": 3,
+        "popularity": 163460,
+        "favourites": 9312,
+        "trending": 4,
         "genres": [
           "Action",
           "Adventure",
@@ -948,9 +1004,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 657532,
-        "favourites": 36933,
-        "trending": 24,
+        "popularity": 666365,
+        "favourites": 38487,
+        "trending": 14,
         "genres": [
           "Action",
           "Drama",
@@ -991,9 +1047,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 138058,
-        "favourites": 4551,
-        "trending": 2,
+        "popularity": 139321,
+        "favourites": 4696,
+        "trending": 4,
         "genres": [
           "Action",
           "Adventure",
@@ -1033,9 +1089,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 354511,
-        "favourites": 12322,
-        "trending": 7,
+        "popularity": 356881,
+        "favourites": 12500,
+        "trending": 3,
         "genres": [
           "Action",
           "Drama",
@@ -1076,9 +1132,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 376297,
-        "favourites": 12052,
-        "trending": 9,
+        "popularity": 381778,
+        "favourites": 12440,
+        "trending": 10,
         "genres": [
           "Action",
           "Adventure",
@@ -1119,9 +1175,9 @@
         "malPopularityRank": null,
         "malMembers": null,
         "malScoringUsers": null,
-        "popularity": 86170,
-        "favourites": 2475,
-        "trending": 4,
+        "popularity": 87543,
+        "favourites": 2522,
+        "trending": 2,
         "genres": [
           "Action",
           "Adventure",
@@ -1176,7 +1232,7 @@
     "awards": [],
     "editorialSynopsis": {
       "summary": "Blending choreographed combat sequences and paranormal encounters, Jujutsu Kaisen: The Culling Game Part 1 stands out within Winter 2026 as a compelling television anime series. Centered around Megumi Fushiguro, Yuuji Itadori, and Yuuta Okkotsu, the narrative explores key motifs such as curses, urban fantasy, and urban, adapting a serialized manga property for the screen.",
-      "productionBrief": "Animated by MAPPA with direction by Shouta Goshozono and series composition from Hiroshi Seko, the production spans a single-cour structure spanning 12 episodes at roughly 24 minutes each. It holds widespread critical acclaim with an 86% average rating across 606,457 tracked viewers and 323,787 community favorites.",
+      "productionBrief": "Animated by MAPPA with direction by Shouta Goshozono and series composition from Hiroshi Seko, the production spans a single-cour structure spanning 12 episodes at roughly 24 minutes each. It holds widespread critical acclaim with an 86% average rating across 617,349 tracked viewers and 332,110 community favorites.",
       "watchOrderGuide": "Watch Order Note: This installment continues directly from \"Jujutsu Kaisen Season 2\". Viewers should finish the preceding entry first before proceeding onward to \"Jujutsu Kaisen: The Culling Game Part 2\".",
       "highlights": [
         "Primary Profile: Action · Shounen · Supernatural",
@@ -1353,10 +1409,10 @@
         "status": "NOT_YET_RELEASED",
         "episodes": null,
         "duration": null,
-        "season": null,
-        "seasonYear": null,
-        "startYear": null,
-        "startMonth": null,
+        "season": "FALL",
+        "seasonYear": 2027,
+        "startYear": 2027,
+        "startMonth": 10,
         "startDay": null,
         "averageScore": null,
         "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209895-vTRv4YqkdAbX.jpg",
@@ -1523,10 +1579,10 @@
         "status": "NOT_YET_RELEASED",
         "episodes": null,
         "duration": null,
-        "season": null,
-        "seasonYear": null,
-        "startYear": null,
-        "startMonth": null,
+        "season": "FALL",
+        "seasonYear": 2027,
+        "startYear": 2027,
+        "startMonth": 10,
         "startDay": null,
         "averageScore": null,
         "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209895-vTRv4YqkdAbX.jpg",
@@ -1839,5 +1895,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "c956620425672cd0"
+  "contentHash": "4c2e145d924514b7"
 }
