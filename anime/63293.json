@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-26T01:12:21.869Z",
-  "updatedAt": "2026-12-27T18:06:37.994Z",
+  "updatedAt": "2026-12-28T06:33:21.285Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -36,20 +36,20 @@
     "duration": 23,
     "averageScore": 77,
     "meanScore": 77,
-    "malScore": 7.71,
-    "malRank": 1455,
-    "malPopularityRank": 2101,
-    "malMembers": 126620,
-    "malScoringUsers": 27550,
-    "popularity": 126620,
-    "favourites": 1908,
-    "trending": 189,
+    "malScore": 7.7,
+    "malRank": 1478,
+    "malPopularityRank": 2089,
+    "malMembers": 127390,
+    "malScoringUsers": 28892,
+    "popularity": 127390,
+    "favourites": 1946,
+    "trending": 111,
     "genres": [
       "Historical",
       "Romance"
     ],
     "source": "WEB_MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1172/159893l.webp",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1172/159893l.jpg",
     "heroPoster": "https://image.tmdb.org/t/p/w500/954dt0dTqoUhIW0EvMFZ0KvVQmk.jpg",
     "coverColor": "#aebb35",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
@@ -78,7 +78,7 @@
       },
       {
         "name": "Josei",
-        "rank": 82
+        "rank": 83
       },
       {
         "name": "Historical",
@@ -494,5 +494,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "08b2f7ce319dc5ca"
+  "contentHash": "4cc222b446350165"
 }
