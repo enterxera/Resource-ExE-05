@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": false,
   "createdAt": "2026-12-27T18:06:30.574Z",
-  "updatedAt": "2026-12-28T06:33:44.339Z",
+  "updatedAt": "2026-12-28T22:29:32.576Z",
   "completeness": {
     "episodeCount": 8,
     "episodeStillsCount": 7,
@@ -33,17 +33,17 @@
     "season": "WINTER",
     "seasonYear": 2027,
     "episodes": 18,
-    "duration": null,
+    "duration": 24,
     "averageScore": 77,
-    "meanScore": null,
-    "malScore": 7.67,
-    "malRank": 1556,
-    "malPopularityRank": 6110,
-    "malMembers": 16635,
-    "malScoringUsers": 599,
-    "popularity": 16635,
+    "meanScore": 79,
+    "malScore": 7.71,
+    "malRank": 1437,
+    "malPopularityRank": 5987,
+    "malMembers": 17766,
+    "malScoringUsers": 855,
+    "popularity": 17766,
     "favourites": 61,
-    "trending": 97,
+    "trending": 118,
     "genres": [
       "Action",
       "Adventure",
@@ -56,7 +56,7 @@
     ],
     "source": "MANGA",
     "coverImage": "https://cdn.myanimelist.net/images/anime/1894/161604l.jpg",
-    "heroPoster": "https://image.tmdb.org/t/p/w500/yhMYCdKSYJb972v1e6k2LzVBwmy.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/p6m72lwAFGxhIYLsyopwGkZ3CnA.jpg",
     "coverColor": null,
     "bannerImage": "https://image.tmdb.org/t/p/w1280/m5ykdDgBrquQmK4QsR72D4yrI5I.jpg",
     "bannerSrcSet": "https://image.tmdb.org/t/p/w780/m5ykdDgBrquQmK4QsR72D4yrI5I.jpg 780w, https://image.tmdb.org/t/p/w1280/m5ykdDgBrquQmK4QsR72D4yrI5I.jpg 1280w",
@@ -67,7 +67,7 @@
     "nextAiringEpisode": {
       "airingAt": 1799418600,
       "episode": 8,
-      "timeUntilAiring": 978980
+      "timeUntilAiring": 921632
     },
     "siteUrl": "https://myanimelist.net/anime/65323",
     "tags": [
@@ -129,6 +129,24 @@
         "nativeName": "水野健太郎"
       },
       {
+        "id": 393242,
+        "role": "Original Work Assistance",
+        "name": "Masahiro Oono",
+        "nativeName": "大野正拓"
+      },
+      {
+        "id": 415452,
+        "role": "Original Work Assistance",
+        "name": "Takehiro Sumi",
+        "nativeName": "須見武広"
+      },
+      {
+        "id": 415453,
+        "role": "Original Work Assistance",
+        "name": "Tarukan Sawai",
+        "nativeName": "澤井タルカン"
+      },
+      {
         "id": 100391,
         "role": "Series Composition",
         "name": "Tatsuo Satou",
@@ -141,46 +159,28 @@
         "nativeName": "藤本さとる"
       },
       {
-        "id": 120228,
-        "role": "Art Director",
-        "name": "Kenta Masuda",
-        "nativeName": "益田健太"
+        "id": 127536,
+        "role": "Sub Character Design",
+        "name": "Tooru Imanishi",
+        "nativeName": "今西亨"
       },
       {
-        "id": 375546,
-        "role": "Color Design",
-        "name": "Natsumi Watabe",
-        "nativeName": "渡部夏美"
+        "id": 155058,
+        "role": "Sub Character Design",
+        "name": "Hanyuu",
+        "nativeName": "ハニュー"
       },
       {
-        "id": 287126,
-        "role": "Director of Photography",
-        "name": "Mizuki Satou",
-        "nativeName": "佐藤瑞希"
+        "id": 165434,
+        "role": "Sub Character Design",
+        "name": "Marin Inai",
+        "nativeName": "稲井マリン"
       },
       {
-        "id": 145109,
-        "role": "Editing",
-        "name": "Kentarou Tsubone",
-        "nativeName": "坪根健太郎"
-      },
-      {
-        "id": 101549,
-        "role": "Sound Director",
-        "name": "Satoshi Motoyama",
-        "nativeName": "本山哲"
-      },
-      {
-        "id": 146147,
-        "role": "Sound Effects",
-        "name": "Toshiya Wada",
-        "nativeName": "和田俊也"
-      },
-      {
-        "id": 108115,
-        "role": "Music",
-        "name": "Tatsuya Katou",
-        "nativeName": "加藤達也"
+        "id": 183843,
+        "role": "Sub Character Design",
+        "name": "Izumi Kawahara",
+        "nativeName": "河原泉生"
       }
     ],
     "characters": [
@@ -397,7 +397,7 @@
         "url": "https://www.crunchyroll.com/series/GT00384011",
         "site": "Crunchyroll",
         "overview": null,
-        "runtime": null,
+        "runtime": 24,
         "airingAt": 1799418600,
         "isUpcoming": true,
         "inSiteEmbedUrl": null,
@@ -437,5 +437,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "c62818a625531892"
+  "contentHash": "9264d37a52e67197"
 }
