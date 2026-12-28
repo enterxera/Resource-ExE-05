@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-27T18:05:44.795Z",
-  "updatedAt": "2026-12-28T06:32:51.037Z",
+  "updatedAt": "2026-12-28T22:28:40.927Z",
   "completeness": {
     "episodeCount": 13,
     "episodeStillsCount": 13,
@@ -36,14 +36,14 @@
     "duration": 24,
     "averageScore": 69,
     "meanScore": 69,
-    "malScore": 6.87,
-    "malRank": 5705,
-    "malPopularityRank": 3654,
-    "malMembers": 52255,
-    "malScoringUsers": 13010,
-    "popularity": 52255,
+    "malScore": 6.88,
+    "malRank": 5707,
+    "malPopularityRank": 3623,
+    "malMembers": 53118,
+    "malScoringUsers": 14534,
+    "popularity": 53118,
     "favourites": 559,
-    "trending": 195,
+    "trending": 157,
     "genres": [
       "Action",
       "Isekai",
@@ -444,5 +444,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "c34b342440b18d24"
+  "contentHash": "e327fbabf7629de9"
 }
