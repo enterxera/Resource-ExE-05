@@ -5,11 +5,11 @@
   "status": "RELEASING",
   "isComplete": true,
   "createdAt": "2026-12-24T15:25:32.272Z",
-  "updatedAt": "2026-12-27T18:06:08.014Z",
+  "updatedAt": "2026-12-28T06:33:51.675Z",
   "completeness": {
     "episodeCount": 19,
-    "episodeStillsCount": 11,
-    "episodeOverviewsCount": 11,
+    "episodeStillsCount": 12,
+    "episodeOverviewsCount": 12,
     "providersCount": 2,
     "hasTitleLogo": true,
     "hasBackdrop": true,
@@ -34,16 +34,16 @@
     "seasonYear": 2026,
     "episodes": null,
     "duration": 23,
-    "averageScore": 81,
+    "averageScore": 80,
     "meanScore": 80,
-    "malScore": 8.05,
-    "malRank": 685,
-    "malPopularityRank": 3339,
-    "malMembers": 61064,
-    "malScoringUsers": 10158,
-    "popularity": 61064,
-    "favourites": 943,
-    "trending": 336,
+    "malScore": 8.04,
+    "malRank": 705,
+    "malPopularityRank": 3332,
+    "malMembers": 61168,
+    "malScoringUsers": 10225,
+    "popularity": 61168,
+    "favourites": 946,
+    "trending": 92,
     "genres": [
       "Action",
       "Adventure",
@@ -60,7 +60,11 @@
     "studios": [
       "Toei Animation"
     ],
-    "nextAiringEpisode": null,
+    "nextAiringEpisode": {
+      "airingAt": 1799590500,
+      "episode": 13,
+      "timeUntilAiring": 1150873
+    },
     "siteUrl": "https://myanimelist.net/anime/63367",
     "tags": [
       {
@@ -514,24 +518,24 @@
       },
       {
         "title": "Episode 12 - Universe 6's God of Destruction",
-        "thumbnail": null,
+        "thumbnail": "https://image.tmdb.org/t/p/original/5ac8s2LOFuThOyMqG8NOKOwyywY.jpg",
         "url": "https://www.crunchyroll.com/series/GT00389311/dragon-ball-super-beerus",
         "site": "Crunchyroll",
-        "overview": null,
-        "runtime": 23,
+        "overview": "Goku and his allies must save Earth when Beerus, the God of Destruction, awakens from a long sleep.",
+        "runtime": 24,
         "airingAt": 1798329600,
         "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       },
       {
-        "title": "Episode 13 - Episode 13",
+        "title": "Episode 13 - Universe 7's Warriors",
         "thumbnail": null,
         "url": "https://www.crunchyroll.com/series/GT00389311/dragon-ball-super-beerus",
         "site": "Crunchyroll",
         "overview": null,
         "runtime": 23,
-        "airingAt": 1798934400,
+        "airingAt": 1799590500,
         "isUpcoming": true,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
@@ -3701,5 +3705,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "d0253f09509c923f"
+  "contentHash": "44fa5703c5bb3a1b"
 }
