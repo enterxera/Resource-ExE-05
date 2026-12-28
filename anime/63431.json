@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-24T13:09:31.602Z",
-  "updatedAt": "2026-12-27T05:46:27.472Z",
+  "updatedAt": "2026-12-28T06:33:36.311Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -36,14 +36,14 @@
     "duration": 24,
     "averageScore": 74,
     "meanScore": 74,
-    "malScore": 7.36,
-    "malRank": 2910,
-    "malPopularityRank": 2588,
-    "malMembers": 94259,
-    "malScoringUsers": 30886,
-    "popularity": 94259,
-    "favourites": 1193,
-    "trending": 88,
+    "malScore": 7.35,
+    "malRank": 2967,
+    "malPopularityRank": 2566,
+    "malMembers": 95580,
+    "malScoringUsers": 32555,
+    "popularity": 95580,
+    "favourites": 1201,
+    "trending": 100,
     "genres": [
       "Action",
       "Comedy",
@@ -67,7 +67,7 @@
       },
       {
         "name": "Slapstick",
-        "rank": 90
+        "rank": 91
       },
       {
         "name": "Found Family",
@@ -86,16 +86,16 @@
         "rank": 72
       },
       {
+        "name": "Parody",
+        "rank": 72
+      },
+      {
         "name": "Exiled",
         "rank": 71
       },
       {
         "name": "Urban Fantasy",
         "rank": 70
-      },
-      {
-        "name": "Parody",
-        "rank": 68
       },
       {
         "name": "Delinquents",
@@ -543,5 +543,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "1fa7550202766268"
+  "contentHash": "c1b576a7fe3ba9ee"
 }
