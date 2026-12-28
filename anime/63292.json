@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-27T18:05:52.273Z",
-  "updatedAt": "2026-12-28T06:32:28.070Z",
+  "updatedAt": "2026-12-28T22:29:03.062Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -36,21 +36,21 @@
     "duration": 24,
     "averageScore": 65,
     "meanScore": 65,
-    "malScore": 6.51,
-    "malRank": 8124,
-    "malPopularityRank": 4071,
-    "malMembers": 43529,
-    "malScoringUsers": 10566,
-    "popularity": 43529,
+    "malScore": 6.52,
+    "malRank": 8050,
+    "malPopularityRank": 4018,
+    "malMembers": 44645,
+    "malScoringUsers": 12252,
+    "popularity": 44645,
     "favourites": 330,
-    "trending": 207,
+    "trending": 143,
     "genres": [
       "Fantasy",
       "Isekai",
       "Romance"
     ],
     "source": "LIGHT_NOVEL",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1016/159863l.jpg",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1016/159863l.webp",
     "heroPoster": "https://image.tmdb.org/t/p/w500/yXzXgRmPaQGhkmitPkTzYKKujJQ.jpg",
     "coverColor": "#5dbbe4",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/4hKtdyTXt4O2hy4zqadlENY1qpM.jpg",
@@ -465,5 +465,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "e4a40b9e1a98bc1e"
+  "contentHash": "e1b3a9ac2f147ea7"
 }
