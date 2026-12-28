@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-25T13:01:46.023Z",
-  "updatedAt": "2026-12-27T18:06:15.939Z",
+  "updatedAt": "2026-12-28T06:32:58.265Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -36,14 +36,14 @@
     "duration": 24,
     "averageScore": 81,
     "meanScore": 78,
-    "malScore": 8.09,
-    "malRank": 630,
-    "malPopularityRank": 2271,
-    "malMembers": 113952,
-    "malScoringUsers": 24581,
-    "popularity": 113952,
-    "favourites": 1470,
-    "trending": 312,
+    "malScore": 8.1,
+    "malRank": 612,
+    "malPopularityRank": 2255,
+    "malMembers": 115200,
+    "malScoringUsers": 27036,
+    "popularity": 115200,
+    "favourites": 1606,
+    "trending": 192,
     "genres": [
       "Comedy",
       "Ecchi",
@@ -80,11 +80,19 @@
       },
       {
         "name": "Nudity",
-        "rank": 81
+        "rank": 82
       },
       {
         "name": "Male Protagonist",
         "rank": 80
+      },
+      {
+        "name": "Mixed Gender Harem",
+        "rank": 79
+      },
+      {
+        "name": "Found Family",
+        "rank": 73
       },
       {
         "name": "Femboy",
@@ -107,16 +115,8 @@
         "rank": 66
       },
       {
-        "name": "Found Family",
-        "rank": 60
-      },
-      {
         "name": "Episodic",
         "rank": 60
-      },
-      {
-        "name": "LGBTQ+ Themes",
-        "rank": 50
       },
       {
         "name": "Meta",
@@ -536,5 +536,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "b2c632b76f3962a2"
+  "contentHash": "2308396469377e69"
 }
