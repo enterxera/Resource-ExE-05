@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-25T13:01:46.023Z",
-  "updatedAt": "2026-12-28T06:32:58.265Z",
+  "updatedAt": "2026-12-28T22:28:33.469Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -38,12 +38,12 @@
     "meanScore": 78,
     "malScore": 8.1,
     "malRank": 612,
-    "malPopularityRank": 2255,
-    "malMembers": 115200,
-    "malScoringUsers": 27036,
-    "popularity": 115200,
+    "malPopularityRank": 2242,
+    "malMembers": 116304,
+    "malScoringUsers": 29008,
+    "popularity": 116304,
     "favourites": 1606,
-    "trending": 192,
+    "trending": 185,
     "genres": [
       "Comedy",
       "Ecchi",
@@ -51,7 +51,7 @@
       "Shounen"
     ],
     "source": "4_KOMA_MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1877/160134l.webp",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1877/160134l.jpg",
     "heroPoster": "https://image.tmdb.org/t/p/w500/lpjQKu1KfceCLeO8ga71gwJMieg.jpg",
     "coverColor": "#5dbbe4",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
@@ -71,28 +71,24 @@
         "rank": 93
       },
       {
-        "name": "School",
+        "name": "Primarily Teen Cast",
         "rank": 88
       },
       {
-        "name": "Primarily Teen Cast",
-        "rank": 87
+        "name": "School",
+        "rank": 88
       },
       {
         "name": "Nudity",
         "rank": 82
       },
       {
-        "name": "Male Protagonist",
+        "name": "Found Family",
         "rank": 80
       },
       {
-        "name": "Mixed Gender Harem",
-        "rank": 79
-      },
-      {
-        "name": "Found Family",
-        "rank": 73
+        "name": "Male Protagonist",
+        "rank": 80
       },
       {
         "name": "Femboy",
@@ -116,7 +112,11 @@
       },
       {
         "name": "Episodic",
-        "rank": 60
+        "rank": 65
+      },
+      {
+        "name": "Mixed Gender Harem",
+        "rank": 50
       },
       {
         "name": "Meta",
@@ -536,5 +536,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "2308396469377e69"
+  "contentHash": "208dbc5b2488b6a3"
 }
