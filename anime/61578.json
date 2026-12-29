@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-25T13:01:46.023Z",
-  "updatedAt": "2026-12-29T07:06:57.187Z",
+  "updatedAt": "2026-12-29T19:58:08.153Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -35,15 +35,15 @@
     "episodes": 12,
     "duration": 24,
     "averageScore": 81,
-    "meanScore": 78,
+    "meanScore": 79,
     "malScore": 8.1,
     "malRank": 613,
-    "malPopularityRank": 2236,
-    "malMembers": 116850,
-    "malScoringUsers": 29888,
-    "popularity": 116850,
+    "malPopularityRank": 2225,
+    "malMembers": 117511,
+    "malScoringUsers": 30873,
+    "popularity": 117511,
     "favourites": 1686,
-    "trending": 148,
+    "trending": 153,
     "genres": [
       "Comedy",
       "Ecchi",
@@ -80,7 +80,7 @@
       },
       {
         "name": "Nudity",
-        "rank": 82
+        "rank": 81
       },
       {
         "name": "Found Family",
@@ -536,5 +536,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "fb5151fa0bb623ee"
+  "contentHash": "2775c17e0e1a7604"
 }
