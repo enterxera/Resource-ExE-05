@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-24T13:10:26.496Z",
-  "updatedAt": "2026-12-28T22:29:47.901Z",
+  "updatedAt": "2026-12-29T19:59:15.608Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -37,13 +37,13 @@
     "averageScore": 83,
     "meanScore": 82,
     "malScore": 8.25,
-    "malRank": 395,
-    "malPopularityRank": 2262,
-    "malMembers": 114446,
-    "malScoringUsers": 39319,
-    "popularity": 114446,
-    "favourites": 1577,
-    "trending": 108,
+    "malRank": 394,
+    "malPopularityRank": 2253,
+    "malMembers": 115623,
+    "malScoringUsers": 40116,
+    "popularity": 115623,
+    "favourites": 1607,
+    "trending": 97,
     "genres": [
       "Adult Cast",
       "Drama",
@@ -68,11 +68,11 @@
         "rank": 100
       },
       {
-        "name": "Class Struggle",
-        "rank": 96
+        "name": "Eco-Horror",
+        "rank": 95
       },
       {
-        "name": "Eco-Horror",
+        "name": "Class Struggle",
         "rank": 95
       },
       {
@@ -80,20 +80,20 @@
         "rank": 92
       },
       {
-        "name": "Post-Apocalyptic",
+        "name": "Seinen",
         "rank": 90
       },
       {
-        "name": "Seinen",
-        "rank": 89
-      },
-      {
-        "name": "Body Horror",
-        "rank": 82
+        "name": "Post-Apocalyptic",
+        "rank": 88
       },
       {
         "name": "Primarily Adult Cast",
         "rank": 82
+      },
+      {
+        "name": "Body Horror",
+        "rank": 80
       },
       {
         "name": "Philosophy",
@@ -513,5 +513,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "d6d969e3a186758e"
+  "contentHash": "c70461e827966e5a"
 }
