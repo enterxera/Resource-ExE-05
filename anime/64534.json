@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-25T01:15:45.958Z",
-  "updatedAt": "2026-12-28T22:28:48.244Z",
+  "updatedAt": "2026-12-29T07:07:34.979Z",
   "completeness": {
     "episodeCount": 13,
     "episodeStillsCount": 13,
@@ -38,20 +38,20 @@
     "meanScore": 86,
     "malScore": 8.59,
     "malRank": 120,
-    "malPopularityRank": 2513,
-    "malMembers": 98401,
-    "malScoringUsers": 37023,
-    "popularity": 98401,
-    "favourites": 1812,
-    "trending": 145,
+    "malPopularityRank": 2510,
+    "malMembers": 98809,
+    "malScoringUsers": 37716,
+    "popularity": 98809,
+    "favourites": 1874,
+    "trending": 95,
     "genres": [
       "Drama",
       "Romance",
       "School"
     ],
     "source": "WEB_MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1963/159754l.jpg",
-    "heroPoster": "https://cdn.myanimelist.net/images/anime/1963/159754l.jpg",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1963/159754l.webp",
+    "heroPoster": "https://cdn.myanimelist.net/images/anime/1963/159754l.webp",
     "coverColor": "#e4a143",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
     "bannerSrcSet": "https://image.tmdb.org/t/p/w780/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg 780w, https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg 1280w",
@@ -78,16 +78,16 @@
         "rank": 82
       },
       {
-        "name": "Love Triangle",
-        "rank": 77
+        "name": "Coming of Age",
+        "rank": 80
       },
       {
         "name": "Female Protagonist",
-        "rank": 77
+        "rank": 80
       },
       {
-        "name": "Coming of Age",
-        "rank": 76
+        "name": "Love Triangle",
+        "rank": 77
       },
       {
         "name": "Male Protagonist",
@@ -103,7 +103,7 @@
       },
       {
         "name": "Chibi",
-        "rank": 46
+        "rank": 55
       }
     ],
     "trailer": {
@@ -499,5 +499,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "f4776537dd4da752"
+  "contentHash": "8449fc8036f45cda"
 }
