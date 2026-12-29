@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-26T01:12:21.869Z",
-  "updatedAt": "2026-12-29T07:07:57.100Z",
+  "updatedAt": "2026-12-29T19:59:30.674Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -38,12 +38,12 @@
     "meanScore": 77,
     "malScore": 7.69,
     "malRank": 1514,
-    "malPopularityRank": 2070,
-    "malMembers": 128460,
-    "malScoringUsers": 30700,
-    "popularity": 128460,
+    "malPopularityRank": 2066,
+    "malMembers": 128958,
+    "malScoringUsers": 31475,
+    "popularity": 128958,
     "favourites": 1991,
-    "trending": 82,
+    "trending": 92,
     "genres": [
       "Historical",
       "Romance"
@@ -65,52 +65,52 @@
         "rank": 95
       },
       {
-        "name": "Assassins",
-        "rank": 85
-      },
-      {
         "name": "Marriage",
-        "rank": 84
+        "rank": 86
       },
       {
-        "name": "Heterosexual",
-        "rank": 83
+        "name": "Assassins",
+        "rank": 86
       },
       {
         "name": "Josei",
-        "rank": 83
+        "rank": 85
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 84
       },
       {
         "name": "Historical",
-        "rank": 77
-      },
-      {
-        "name": "Ojou-sama",
-        "rank": 76
+        "rank": 78
       },
       {
         "name": "Female Protagonist",
-        "rank": 72
+        "rank": 75
+      },
+      {
+        "name": "Ojou-sama",
+        "rank": 71
       },
       {
         "name": "Oiran",
-        "rank": 66
+        "rank": 71
       },
       {
         "name": "Survival",
-        "rank": 65
-      },
-      {
-        "name": "Primarily Adult Cast",
-        "rank": 65
+        "rank": 71
       },
       {
         "name": "Disability",
-        "rank": 60
+        "rank": 68
+      },
+      {
+        "name": "Primarily Adult Cast",
+        "rank": 67
       },
       {
         "name": "Male Protagonist",
-        "rank": 46
+        "rank": 48
       }
     ],
     "trailer": {
@@ -494,5 +494,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "11767daf0f434e3a"
+  "contentHash": "227c411d1ebd32d8"
 }
