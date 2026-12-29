@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-28T15:37:39.821Z",
-  "updatedAt": "2026-12-28T22:28:08.672Z",
+  "updatedAt": "2026-12-29T07:06:49.579Z",
   "completeness": {
     "episodeCount": 13,
     "episodeStillsCount": 13,
@@ -36,14 +36,14 @@
     "duration": 24,
     "averageScore": 89,
     "meanScore": 88,
-    "malScore": 8.91,
+    "malScore": 8.9,
     "malRank": 23,
-    "malPopularityRank": 1402,
-    "malMembers": 206846,
-    "malScoringUsers": 49423,
-    "popularity": 206846,
-    "favourites": 4798,
-    "trending": 232,
+    "malPopularityRank": 1400,
+    "malMembers": 207332,
+    "malScoringUsers": 50443,
+    "popularity": 207332,
+    "favourites": 4871,
+    "trending": 149,
     "genres": [
       "Action",
       "Fantasy",
@@ -1601,5 +1601,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "50446a9efdf77ecb"
+  "contentHash": "707fef7e9d28575a"
 }
