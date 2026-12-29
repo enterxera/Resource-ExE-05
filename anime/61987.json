@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-28T15:57:39.774Z",
-  "updatedAt": "2026-12-29T07:08:19.267Z",
+  "updatedAt": "2026-12-29T19:58:22.912Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -39,13 +39,13 @@
     "averageScore": 84,
     "meanScore": 84,
     "malScore": 8.39,
-    "malRank": 249,
-    "malPopularityRank": 1103,
-    "malMembers": 268637,
-    "malScoringUsers": 70591,
-    "popularity": 268637,
+    "malRank": 250,
+    "malPopularityRank": 1100,
+    "malMembers": 269201,
+    "malScoringUsers": 71407,
+    "popularity": 269201,
     "favourites": 3998,
-    "trending": 75,
+    "trending": 131,
     "genres": [
       "Drama",
       "Historical",
@@ -1927,5 +1927,5 @@
       ]
     }
   },
-  "contentHash": "182016a4b59f37d2"
+  "contentHash": "e7bc2f2121a19040"
 }
