@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-27T18:05:44.795Z",
-  "updatedAt": "2026-12-29T07:07:12.951Z",
+  "updatedAt": "2026-12-29T19:58:46.055Z",
   "completeness": {
     "episodeCount": 13,
     "episodeStillsCount": 13,
@@ -38,12 +38,12 @@
     "meanScore": 69,
     "malScore": 6.88,
     "malRank": 5654,
-    "malPopularityRank": 3601,
-    "malMembers": 53575,
-    "malScoringUsers": 15275,
-    "popularity": 53575,
+    "malPopularityRank": 3581,
+    "malMembers": 54068,
+    "malScoringUsers": 15959,
+    "popularity": 54068,
     "favourites": 583,
-    "trending": 120,
+    "trending": 112,
     "genres": [
       "Action",
       "Isekai",
@@ -243,7 +243,7 @@
       },
       {
         "characterId": 409272,
-        "characterName": "Shoko",
+        "characterName": "Shouko",
         "characterNative": "ショーコ",
         "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b409272-6BPqXDXKmG2m.png",
         "role": "SUPPORTING",
@@ -444,5 +444,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "c2d1e962d51c4780"
+  "contentHash": "5d696daa0fc72af9"
 }
