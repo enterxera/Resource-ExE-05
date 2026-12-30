@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-24T13:10:34.412Z",
-  "updatedAt": "2026-12-26T01:14:09.648Z",
+  "updatedAt": "2026-12-30T19:33:38.133Z",
   "completeness": {
     "episodeCount": 366,
     "episodeStillsCount": 366,
@@ -37,13 +37,13 @@
     "averageScore": 80,
     "meanScore": 79,
     "malScore": 8.01,
-    "malRank": 755,
+    "malRank": 756,
     "malPopularityRank": 32,
-    "malMembers": 2276859,
-    "malScoringUsers": 1298482,
-    "popularity": 2276859,
-    "favourites": 34678,
-    "trending": 68,
+    "malMembers": 2278059,
+    "malScoringUsers": 1299208,
+    "popularity": 2278059,
+    "favourites": 30549,
+    "trending": 79,
     "genres": [
       "Action",
       "Adventure",
@@ -51,7 +51,7 @@
       "Supernatural"
     ],
     "source": "MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1541/147774l.webp",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1541/147774l.jpg",
     "heroPoster": "https://image.tmdb.org/t/p/w500/2EewmxXe72ogD0EaWM8gqa0ccIw.jpg",
     "coverColor": "#f1a150",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg",
@@ -123,10 +123,6 @@
         "rank": 60
       },
       {
-        "name": "Isekai",
-        "rank": 60
-      },
-      {
         "name": "School",
         "rank": 60
       },
@@ -153,6 +149,10 @@
       {
         "name": "Centaur",
         "rank": 42
+      },
+      {
+        "name": "Isekai",
+        "rank": 40
       },
       {
         "name": "Guns",
@@ -5208,5 +5208,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "8fbac80e460e2c7e"
+  "contentHash": "09bd473e5a6696f1"
 }
