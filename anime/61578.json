@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-25T13:01:46.023Z",
-  "updatedAt": "2026-12-29T19:58:08.153Z",
+  "updatedAt": "2026-12-30T06:27:05.971Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -36,14 +36,14 @@
     "duration": 24,
     "averageScore": 81,
     "meanScore": 79,
-    "malScore": 8.1,
-    "malRank": 613,
-    "malPopularityRank": 2225,
-    "malMembers": 117511,
-    "malScoringUsers": 30873,
-    "popularity": 117511,
-    "favourites": 1686,
-    "trending": 153,
+    "malScore": 8.11,
+    "malRank": 601,
+    "malPopularityRank": 2220,
+    "malMembers": 118139,
+    "malScoringUsers": 31803,
+    "popularity": 118139,
+    "favourites": 1750,
+    "trending": 101,
     "genres": [
       "Comedy",
       "Ecchi",
@@ -79,16 +79,16 @@
         "rank": 88
       },
       {
-        "name": "Nudity",
-        "rank": 81
-      },
-      {
         "name": "Found Family",
         "rank": 80
       },
       {
-        "name": "Male Protagonist",
+        "name": "Nudity",
         "rank": 80
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 79
       },
       {
         "name": "Femboy",
@@ -536,5 +536,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "2775c17e0e1a7604"
+  "contentHash": "2545a261c408b700"
 }
