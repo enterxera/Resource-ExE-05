@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-26T01:12:21.869Z",
-  "updatedAt": "2026-12-30T06:28:45.068Z",
+  "updatedAt": "2026-12-30T19:33:07.821Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -37,13 +37,13 @@
     "averageScore": 77,
     "meanScore": 77,
     "malScore": 7.69,
-    "malRank": 1514,
-    "malPopularityRank": 2060,
-    "malMembers": 129448,
-    "malScoringUsers": 32130,
-    "popularity": 129448,
+    "malRank": 1515,
+    "malPopularityRank": 2053,
+    "malMembers": 129925,
+    "malScoringUsers": 32698,
+    "popularity": 129925,
     "favourites": 2020,
-    "trending": 67,
+    "trending": 92,
     "genres": [
       "Historical",
       "Romance"
@@ -494,5 +494,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "db81dc794537d18c"
+  "contentHash": "ff3810d194b6f97a"
 }
