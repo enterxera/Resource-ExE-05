@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "malId": 62978,
+  "anilistId": 202503,
+  "status": "RELEASING",
+  "isComplete": false,
+  "createdAt": "2026-12-30T19:31:49.302Z",
+  "updatedAt": "2026-12-30T19:31:49.302Z",
+  "completeness": {
+    "episodeCount": 4,
+    "episodeStillsCount": 1,
+    "episodeOverviewsCount": 1,
+    "providersCount": 1,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 62978,
+    "idMal": 62978,
+    "anilistId": 202503,
+    "title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+    "romajiTitle": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+    "nativeTitle": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
+    "titleLogo": "/api/img?url=https%3A%2F%2Fimages.metahub.space%2Flogo%2Flarge%2Ftt48276204%2Fimg",
+    "format": "TV",
+    "status": "RELEASING",
+    "description": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.\n\n(Source: Crunchyroll)",
+    "season": "WINTER",
+    "seasonYear": 2027,
+    "episodes": null,
+    "duration": null,
+    "averageScore": 68,
+    "meanScore": null,
+    "malScore": 6.82,
+    "malRank": 6282,
+    "malPopularityRank": 6425,
+    "malMembers": 14620,
+    "malScoringUsers": 139,
+    "popularity": 14620,
+    "favourites": 91,
+    "trending": 290,
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Isekai",
+      "Reincarnation"
+    ],
+    "source": "WEB_MANGA",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1811/162268l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/hWO30oyQCjLCTaRx2QcwwmZn9qX.jpg",
+    "coverColor": "#d6f1ae",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/m0aZswbptBViHwn5a76IcGj5ylj.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/m0aZswbptBViHwn5a76IcGj5ylj.jpg 780w, https://image.tmdb.org/t/p/w1280/m0aZswbptBViHwn5a76IcGj5ylj.jpg 1280w",
+    "studios": [
+      "Studio Palette"
+    ],
+    "nextAiringEpisode": {
+      "airingAt": 1799247600,
+      "episode": 2,
+      "timeUntilAiring": 588495
+    },
+    "siteUrl": "https://myanimelist.net/anime/62978",
+    "tags": [
+      {
+        "name": "Medieval",
+        "rank": 79
+      },
+      {
+        "name": "Elf",
+        "rank": 60
+      },
+      {
+        "name": "Magic",
+        "rank": 60
+      },
+      {
+        "name": "Isekai",
+        "rank": 20
+      }
+    ],
+    "trailer": {
+      "id": "zRvOQb5Vic8",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/zRvOQb5Vic8/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 203647,
+        "role": "Original Story",
+        "name": "Monsho Sakakibara",
+        "nativeName": "榊原モンショー"
+      },
+      {
+        "id": 119508,
+        "role": "Original Character Design",
+        "name": "Hatori Kyoka",
+        "nativeName": "匈歌ハトリ"
+      },
+      {
+        "id": 144679,
+        "role": "Original Illustration",
+        "name": "kanco",
+        "nativeName": "かんこ"
+      },
+      {
+        "id": 148630,
+        "role": "Director",
+        "name": "Yuki Inaba",
+        "nativeName": "稲葉友紀"
+      },
+      {
+        "id": 412920,
+        "role": "Assistant Director",
+        "name": "Yuuki Miura",
+        "nativeName": "三浦優生"
+      },
+      {
+        "id": 148630,
+        "role": "Series Composition",
+        "name": "Yuki Inaba",
+        "nativeName": "稲葉友紀"
+      },
+      {
+        "id": 187567,
+        "role": "Character Design",
+        "name": "Kaori Yoshikawa",
+        "nativeName": "吉川佳織"
+      },
+      {
+        "id": 257208,
+        "role": "Art Director",
+        "name": "Ayumi Inoue",
+        "nativeName": "井上歩美"
+      },
+      {
+        "id": 170108,
+        "role": "Color Design",
+        "name": "Haruka Yanatori",
+        "nativeName": "梁取春花"
+      },
+      {
+        "id": 187596,
+        "role": "Editing",
+        "name": "Kanade Yogo",
+        "nativeName": "余語奏美"
+      },
+      {
+        "id": 412921,
+        "role": "CG Director",
+        "name": "Hiroki Kawamoto",
+        "nativeName": "河本浩紀"
+      },
+      {
+        "id": 148630,
+        "role": "Sound Director",
+        "name": "Yuki Inaba",
+        "nativeName": "稲葉友紀"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 380094,
+        "characterName": "Liese Klein",
+        "characterNative": "リース・クライン",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b380094-MIu6YgcMTeTP.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Daiki Yamashita",
+        "voiceActorNative": "山下大輝",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n116971-KDHjlYPO4HrS.png"
+      },
+      {
+        "characterId": 380096,
+        "characterName": "Minori",
+        "characterNative": "ミノリ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b380096-QDZJr6f7r8nn.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Hana Hishikawa",
+        "voiceActorNative": "菱川花菜",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n260902-ohids5dn665e.png"
+      },
+      {
+        "characterId": 380098,
+        "characterName": "Rahab",
+        "characterNative": "ラハブ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Haruka Terui",
+        "voiceActorNative": "照井春佳",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n109161-vJHWg4PyYW0a.png"
+      },
+      {
+        "characterId": 380103,
+        "characterName": "Grillet",
+        "characterNative": "グリレット",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Nobuyuki Hiyama",
+        "voiceActorNative": "檜山修之",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95257-PgYwsBplRSJa.png"
+      },
+      {
+        "characterId": 380104,
+        "characterName": "Gallius",
+        "characterNative": "ガリウス",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Hiro Shimono",
+        "voiceActorNative": "下野紘",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95356-PFaZRlI9oJ56.png"
+      },
+      {
+        "characterId": 380105,
+        "characterName": "Silpha",
+        "characterNative": "シルファ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Megumi Ogata",
+        "voiceActorNative": "緒方恵美",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95287-3moX16xmYedv.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - Reincarnated Elf",
+        "thumbnail": "https://image.tmdb.org/t/p/original/ig5QDD6mNyLxIr0kWkwT08MNQGD.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00392352",
+        "site": "Crunchyroll",
+        "overview": "Liese grew up in a safe forest and with loving parents, but he's eager to see the outside world.",
+        "runtime": 24,
+        "airingAt": 1799280000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - Episode 2",
+        "thumbnail": null,
+        "url": "https://www.crunchyroll.com/series/GT00392352",
+        "site": "Crunchyroll",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": 1799247600,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - Episode 3",
+        "thumbnail": null,
+        "url": "https://www.crunchyroll.com/series/GT00392352",
+        "site": "Crunchyroll",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": 1800489600,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - Episode 4",
+        "thumbnail": null,
+        "url": "https://www.crunchyroll.com/series/GT00392352",
+        "site": "Crunchyroll",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": 1801094400,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "176862-Crunchyroll",
+        "site": "Crunchyroll",
+        "displayName": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00392352",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#F88B24",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "WEB_MANGA",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "2fa5f0ea88fc8d34"
+}
