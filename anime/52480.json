@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "malId": 52480,
   "anilistId": 152677,
-  "status": "RELEASING",
+  "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-12-25T16:08:11.060Z",
-  "updatedAt": "2026-12-25T16:08:11.060Z",
+  "updatedAt": "2026-12-30T19:32:22.707Z",
   "completeness": {
     "episodeCount": 13,
-    "episodeStillsCount": 12,
-    "episodeOverviewsCount": 12,
+    "episodeStillsCount": 13,
+    "episodeOverviewsCount": 13,
     "providersCount": 1,
     "hasTitleLogo": true,
     "hasBackdrop": true,
@@ -28,22 +28,22 @@
     "nativeTitle": "探偵はもう、死んでいる。Season2",
     "titleLogo": "/api/img?url=https%3A%2F%2Fartworks.thetvdb.com%2Fbanners%2Fv4%2Fseries%2F397197%2Fclearlogo%2F612180a703bd0.png",
     "format": "TV",
-    "status": "RELEASING",
+    "status": "FINISHED",
     "description": "Second season of Tantei wa Mou, Shindeiru.",
     "season": "FALL",
     "seasonYear": 2026,
     "episodes": 13,
     "duration": 24,
     "averageScore": 67,
-    "meanScore": 67,
-    "malScore": 6.71,
-    "malRank": 6791,
-    "malPopularityRank": 3084,
-    "malMembers": 70703,
-    "malScoringUsers": 3298,
-    "popularity": 70703,
-    "favourites": 3298,
-    "trending": 0,
+    "meanScore": 70,
+    "malScore": 6.67,
+    "malRank": 7002,
+    "malPopularityRank": 3074,
+    "malMembers": 71220,
+    "malScoringUsers": 4063,
+    "popularity": 71220,
+    "favourites": 398,
+    "trending": 111,
     "genres": [
       "Comedy",
       "Detective",
@@ -59,11 +59,7 @@
     "studios": [
       "ENGI"
     ],
-    "nextAiringEpisode": {
-      "airingAt": 1798633800,
-      "episode": 13,
-      "timeUntilAiring": 418912
-    },
+    "nextAiringEpisode": null,
     "siteUrl": "https://myanimelist.net/anime/52480",
     "tags": [
       {
@@ -290,66 +286,6 @@
         "voiceActorName": "Akari Komiyama",
         "voiceActorNative": "小宮山あかり",
         "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n404432-m8seXJODsSA1.jpg"
-      },
-      {
-        "characterId": 242718,
-        "characterName": "Hel",
-        "characterNative": "ヘル",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b242718-IITxnrhe6qxK.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Yumiri Hanamori",
-        "voiceActorNative": "花守ゆみり",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n116543-ugu1HZWiQkqi.jpg"
-      },
-      {
-        "characterId": 245625,
-        "characterName": "Rose Bennett",
-        "characterNative": "ローズ・ベネット",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b245625-ZqZVx6RZCZKl.png",
-        "role": "SUPPORTING",
-        "voiceActorName": "Aya Hisakawa",
-        "voiceActorNative": "久川綾",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95080-7dOAcrnsSghI.jpg"
-      },
-      {
-        "characterId": 264617,
-        "characterName": "Seed",
-        "characterNative": "Seed",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b264617-h02i5aXEBFh7.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Hiroki Yasumoto",
-        "voiceActorNative": "安元洋貴",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95025-LGHr4VufmfCc.jpg"
-      },
-      {
-        "characterId": 284677,
-        "characterName": "Olivia",
-        "characterNative": "オリビア",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b284677-M9m8IFUCurue.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Yurina Amami",
-        "voiceActorNative": "天海由梨奈",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n162030-C2qHFnngFjgn.jpg"
-      },
-      {
-        "characterId": 406666,
-        "characterName": "Noches",
-        "characterNative": "ノーチェス",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b406666-zbcf1nWSggRh.jpg",
-        "role": "SUPPORTING",
-        "voiceActorName": "Saki Miyashita",
-        "voiceActorNative": "宮下早紀",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n126572-5ni2qLZWAGMz.jpg"
-      },
-      {
-        "characterId": 280371,
-        "characterName": "Iroha Kazama",
-        "characterNative": "風真いろは",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b280371-gWb3yX04258R.png",
-        "role": "BACKGROUND",
-        "voiceActorName": "Iroha Kazama",
-        "voiceActorNative": "風真いろは",
-        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n280372-ogVOWDelQRmc.png"
       }
     ],
     "relations": [
@@ -508,14 +444,14 @@
         "inSiteProvider": null
       },
       {
-        "title": "Episode 13 - That Is My \"To Live\"",
-        "thumbnail": null,
+        "title": "Episode 13 - That's What It Means to 'Live' for Me",
+        "thumbnail": "https://artworks.thetvdb.com/banners/v4/episode/12022997/screencap/6b34fd1948ab6.jpg",
         "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
         "site": "Crunchyroll",
-        "overview": null,
+        "overview": "Kimihiko and his friends go to save Siesta one last time.",
         "runtime": 47,
-        "airingAt": 1798633800,
-        "isUpcoming": true,
+        "airingAt": 1798588800,
+        "isUpcoming": false,
         "inSiteEmbedUrl": null,
         "inSiteProvider": null
       }
@@ -729,6 +665,7 @@
       "chapters": null,
       "malId": 128721
     },
+    "awards": [],
     "ageRating": null,
     "externalLinks": [
       {
@@ -746,20 +683,7 @@
         "url": "https://myanimelist.net/anime/52480",
         "category": "info"
       }
-    ],
-    "awards": [],
-    "editorialSynopsis": {
-      "summary": "Blending character-driven humor and twisting puzzle-box storytelling, The Detective Is Already Dead Season 2 stands out within Fall 2026 as a compelling television anime series. Centered around Kimihiko Kimizuka, Siesta, and Nagisa Natsunagi, the narrative explores key motifs such as heterosexual, detective, and male protagonist, adapting an acclaimed light novel series for the screen.",
-      "productionBrief": "Animated by ENGI with direction by Manabu Kurihara and series composition from Hitomi Mieno, the production spans a single-cour structure spanning 13 episodes at roughly 24 minutes each. It holds steady genre following with a 67% average rating across 70,703 tracked viewers and 3,298 community favorites.",
-      "watchOrderGuide": "Watch Order Note: Catch up with \"The Detective Is Already Dead\" prior to starting The Detective Is Already Dead Season 2 so returning character arcs and world events carry full weight.",
-      "highlights": [
-        "Primary Profile: Comedy · Detective · Mystery",
-        "Animation Studio: ENGI",
-        "Key Focus Cast: Kimihiko Kimizuka, Siesta, Nagisa Natsunagi",
-        "Series Continuity: Direct sequel / continuation of The Detective Is Already Dead"
-      ],
-      "generatedBy": "EnterXEra Editorial Engine"
-    }
+    ]
   },
   "watchOrder": {
     "animeId": 52480,
@@ -918,5 +842,5 @@
     "companions": []
   },
   "seasonEpisodes": {},
-  "contentHash": "b6f9b41a9de9d351"
+  "contentHash": "03027c430e70cf9f"
 }
