@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": false,
   "createdAt": "2026-12-27T18:06:30.574Z",
-  "updatedAt": "2026-12-29T19:59:00.965Z",
+  "updatedAt": "2026-12-30T06:29:04.282Z",
   "completeness": {
     "episodeCount": 8,
     "episodeStillsCount": 7,
@@ -36,14 +36,14 @@
     "duration": 24,
     "averageScore": 77,
     "meanScore": 79,
-    "malScore": 7.73,
-    "malRank": 1437,
-    "malPopularityRank": 5819,
-    "malMembers": 19028,
-    "malScoringUsers": 1130,
-    "popularity": 19028,
-    "favourites": 78,
-    "trending": 99,
+    "malScore": 7.74,
+    "malRank": 1349,
+    "malPopularityRank": 5761,
+    "malMembers": 19582,
+    "malScoringUsers": 1259,
+    "popularity": 19582,
+    "favourites": 91,
+    "trending": 60,
     "genres": [
       "Action",
       "Adventure",
@@ -55,7 +55,7 @@
       "Supernatural"
     ],
     "source": "MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1894/161604l.jpg",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1894/161604l.webp",
     "heroPoster": "https://image.tmdb.org/t/p/w500/p6m72lwAFGxhIYLsyopwGkZ3CnA.jpg",
     "coverColor": null,
     "bannerImage": "https://image.tmdb.org/t/p/w1280/m5ykdDgBrquQmK4QsR72D4yrI5I.jpg",
@@ -67,7 +67,7 @@
     "nextAiringEpisode": {
       "airingAt": 1799418600,
       "episode": 8,
-      "timeUntilAiring": 844263
+      "timeUntilAiring": 806461
     },
     "siteUrl": "https://myanimelist.net/anime/65323",
     "tags": [
@@ -437,5 +437,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "96c9b33bdadf0096"
+  "contentHash": "9a1e91d2e74cca2e"
 }
