@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-24T13:10:34.412Z",
-  "updatedAt": "2026-12-31T06:22:28.157Z",
+  "updatedAt": "2026-12-31T19:52:48.544Z",
   "completeness": {
     "episodeCount": 366,
     "episodeStillsCount": 366,
@@ -39,11 +39,11 @@
     "malScore": 8.01,
     "malRank": 756,
     "malPopularityRank": 32,
-    "malMembers": 2278156,
-    "malScoringUsers": 1299260,
-    "popularity": 2278156,
+    "malMembers": 2278292,
+    "malScoringUsers": 1299327,
+    "popularity": 2278292,
     "favourites": 30549,
-    "trending": 68,
+    "trending": 72,
     "genres": [
       "Action",
       "Adventure",
@@ -369,8 +369,8 @@
       {
         "title": "Episode 1 - The Day I Became a Shinigami",
         "thumbnail": "https://image.tmdb.org/t/p/original/euMG2K90juZdDVq4rdOLUuMLmmQ.jpg",
-        "url": "https://www.crunchyroll.com/watch/GR2PWW38R/untitled",
-        "site": "Crunchyroll",
+        "url": "https://www.youtube.com/watch?v=t1j8Cb_f1S8&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd",
+        "site": "Ani-One Asia",
         "overview": "Fifteen-year-old Ichigo Kurosaki has the uncanny ability to see ghosts, but otherwise lives an ordinary life. However, once a Shinigami named Rukia Kuchiki appears before him, everything changes.",
         "runtime": 23,
         "airingAt": 1096934400,
@@ -381,8 +381,8 @@
       {
         "title": "Episode 2 - A Shinigami's Work",
         "thumbnail": "https://image.tmdb.org/t/p/original/gxi29dkEwdfgVkDzvHn26mw3mYV.jpg",
-        "url": "https://www.crunchyroll.com/watch/GRZXQ933Y/untitled",
-        "site": "Crunchyroll",
+        "url": "https://www.youtube.com/watch?v=2vf_Qw11lt4&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd",
+        "site": "Ani-One Asia",
         "overview": "After becoming a Shinigami, Ichigo Kurosaki refuses to help Rukia Kuchiki with her work as the local Shinigami of Karakura Town.",
         "runtime": 23,
         "airingAt": 1097539200,
@@ -393,8 +393,8 @@
       {
         "title": "Episode 3 - The Older Brother's Wish, the Younger Sister's Wish",
         "thumbnail": "https://image.tmdb.org/t/p/original/kxEgLT87fYJ9BgzuYTpjojcviOz.jpg",
-        "url": "https://www.crunchyroll.com/watch/G6Q4MPG4R/untitled",
-        "site": "Crunchyroll",
+        "url": "https://www.youtube.com/watch?v=Y1TPp9trxgE&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd",
+        "site": "Ani-One Asia",
         "overview": "When a Hollowfied Sora Inoue attacks his younger sister, Ichigo Kurosaki and Rukia Kuchiki set out to save her.",
         "runtime": 23,
         "airingAt": 1098144000,
@@ -405,8 +405,8 @@
       {
         "title": "Episode 4 - Cursed Parakeet",
         "thumbnail": "https://image.tmdb.org/t/p/original/LiDwVUfIgH5ZRPCPNFITrI48HW.jpg",
-        "url": "https://www.crunchyroll.com/watch/GYWEX0GMY/untitled",
-        "site": "Crunchyroll",
+        "url": "https://www.youtube.com/watch?v=iEDLpfnfHy4&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd",
+        "site": "Ani-One Asia",
         "overview": "When Yasutora Sado receives a parakeet that contains the Soul of a young boy, it is up to Ichigo Kurosaki and Rukia Kuchiki to protect him from the Hollow that is after them.",
         "runtime": 23,
         "airingAt": 1098748800,
@@ -417,8 +417,8 @@
       {
         "title": "Episode 5 - Beat the Invisible Enemy!",
         "thumbnail": "https://image.tmdb.org/t/p/original/wvjKubGxpHtD6xa2eO2PyVQXENg.jpg",
-        "url": "https://www.crunchyroll.com/watch/GR09QMVGR/untitled",
-        "site": "Crunchyroll",
+        "url": "https://www.youtube.com/watch?v=xPE8wG1CU4Y&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd",
+        "site": "Ani-One Asia",
         "overview": "Rukia Kuchiki and Yasutora Sado team up to take on the Hollow Shrieker.",
         "runtime": 23,
         "airingAt": 1099353600,
@@ -429,8 +429,8 @@
       {
         "title": "Episode 6 - Fight to the Death! Ichigo vs. Ichigo",
         "thumbnail": "https://image.tmdb.org/t/p/original/4ltVjfvaOwVWv5zeX72m0xQNqng.jpg",
-        "url": "https://www.crunchyroll.com/watch/GR752MVMY/untitled",
-        "site": "Crunchyroll",
+        "url": "https://www.youtube.com/watch?v=brLX6IBozg8&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd",
+        "site": "Ani-One Asia",
         "overview": "At Rukia Kuchiki's behest, Ichigo Kurosaki puts an artificial soul in his body to take care of it and not arouse suspicion while he carries out his Substitute Shinigami duties, but the artificial soul has its own agenda.",
         "runtime": 23,
         "airingAt": 1099958400,
@@ -441,8 +441,8 @@
       {
         "title": "Episode 7 - Greetings from a Stuffed Lion",
         "thumbnail": "https://image.tmdb.org/t/p/original/jFqXYoZ2KoEYNCtdPrOcvGrS8uI.jpg",
-        "url": "https://www.crunchyroll.com/watch/G6X04E72Y/untitled",
-        "site": "Crunchyroll",
+        "url": "https://www.youtube.com/watch?v=WXCbMm1a8gQ&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd",
+        "site": "Ani-One Asia",
         "overview": "Ichigo Kurosaki becomes friends with the Modified Soul, Kon, and puts him into a plushie.",
         "runtime": 23,
         "airingAt": 1100563200,
@@ -453,8 +453,8 @@
       {
         "title": "Episode 8 - June 17, Memories in the Rain",
         "thumbnail": "https://image.tmdb.org/t/p/original/37Uy7lDRIUljkQ9g9RXlcrEHGHn.jpg",
-        "url": "https://www.crunchyroll.com/watch/GY195VKZR/untitled",
-        "site": "Crunchyroll",
+        "url": "https://www.youtube.com/watch?v=YIo5gLdEH_Q&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd",
+        "site": "Ani-One Asia",
         "overview": "Ichigo Kurosaki goes to his mother's grave with the rest of his family.",
         "runtime": 23,
         "airingAt": 1101168000,
@@ -465,8 +465,8 @@
       {
         "title": "Episode 9 - Unbeatable Enemy",
         "thumbnail": "https://image.tmdb.org/t/p/original/80LNwWsGEDs433WDwFMlc2OEi20.jpg",
-        "url": "https://www.crunchyroll.com/watch/G6NQ180Z6/untitled",
-        "site": "Crunchyroll",
+        "url": "https://www.youtube.com/watch?v=Kia8EnBeiTM&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd",
+        "site": "Ani-One Asia",
         "overview": "Ichigo Kurosaki battles against Grand Fisher.",
         "runtime": 23,
         "airingAt": 1101772800,
@@ -477,8 +477,8 @@
       {
         "title": "Episode 10 - Assault on Trip at Sacred Ground!",
         "thumbnail": "https://image.tmdb.org/t/p/original/eBab0ai3Fxjc0sEkLdVnw2SoZR4.jpg",
-        "url": "https://www.crunchyroll.com/watch/GRMG1V45R/untitled",
-        "site": "Crunchyroll",
+        "url": "https://www.youtube.com/watch?v=xksZiPNMKsI&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd",
+        "site": "Ani-One Asia",
         "overview": "While grudgingly attending Don Kanonji's show with the rest of his family, Ichigo Kurosaki is forced to fight a Hollow inadvertently created by Don Kanonji himself.",
         "runtime": 23,
         "airingAt": 1102377600,
@@ -489,8 +489,8 @@
       {
         "title": "Episode 11 - The Legendary Quincy",
         "thumbnail": "https://image.tmdb.org/t/p/original/7YXdkWz5KaQKdJcWK61PvZ3ssJa.jpg",
-        "url": "https://www.crunchyroll.com/watch/GR3VGD4N6/untitled",
-        "site": "Crunchyroll",
+        "url": "https://www.youtube.com/watch?v=UMWVCIgLb54&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd",
+        "site": "Ani-One Asia",
         "overview": "Ichigo Kurosaki and Rukia Kuchiki meet Uryū Ishida, a Quincy.",
         "runtime": 23,
         "airingAt": 1102982400,
@@ -501,8 +501,8 @@
       {
         "title": "Episode 12 - A Gentle Right Arm",
         "thumbnail": "https://image.tmdb.org/t/p/original/vBByvDRB8N5bJX8kEp1GtupHknY.jpg",
-        "url": "https://www.crunchyroll.com/watch/GY2PWMK8Y/untitled",
-        "site": "Crunchyroll",
+        "url": "https://www.youtube.com/watch?v=cLeNoa3pIik&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd",
+        "site": "Ani-One Asia",
         "overview": "As Ichigo Kurosaki begins his duel with Uryū Ishida, Yasutora Sado gains a new power.",
         "runtime": 23,
         "airingAt": 1103587200,
@@ -513,8 +513,8 @@
       {
         "title": "Episode 13 - Flower and Hollow",
         "thumbnail": "https://image.tmdb.org/t/p/original/m5uys78Y23oNqXXyv79YtHEHuBI.jpg",
-        "url": "https://www.crunchyroll.com/watch/GYZXQ9736/untitled",
-        "site": "Crunchyroll",
+        "url": "https://www.youtube.com/watch?v=t9_TQ-zGvug&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd",
+        "site": "Ani-One Asia",
         "overview": "Orihime Inoue gains a new power in order to protect Tatsuki Arisawa.",
         "runtime": 23,
         "airingAt": 1104192000,
@@ -525,8 +525,8 @@
       {
         "title": "Episode 14 - Back to Back, a Fight to the Death!",
         "thumbnail": "https://image.tmdb.org/t/p/original/aiZTC9lbIr03rdDOwmbHIzlWjmF.jpg",
-        "url": "https://www.crunchyroll.com/watch/GRQ4MPJ4Y/untitled",
-        "site": "Crunchyroll",
+        "url": "https://www.youtube.com/watch?v=8M-4ceGEN0Q&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd",
+        "site": "Ani-One Asia",
         "overview": "Ichigo Kurosaki and Uryū Ishida work together to defeat a Menos Grande.",
         "runtime": 23,
         "airingAt": 1105401600,
@@ -537,8 +537,8 @@
       {
         "title": "Episode 15 - Kon's Great Plan",
         "thumbnail": "https://image.tmdb.org/t/p/original/o1vumNWdM9NgNaiSsQwt5DlcYSE.jpg",
-        "url": "https://www.crunchyroll.com/watch/G6WEX0DM6/untitled",
-        "site": "Crunchyroll",
+        "url": "https://www.youtube.com/watch?v=w0WQqsC0XBs&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd",
+        "site": "Ani-One Asia",
         "overview": "Kon decides to run away from the Kurosaki Clinic as Soul Society comes after Rukia Kuchiki.",
         "runtime": 23,
         "airingAt": 1106006400,
@@ -981,8 +981,8 @@
       {
         "title": "Episode 52 - Renji, Oath of the Soul! Death Match with Byakuya",
         "thumbnail": "https://image.tmdb.org/t/p/original/zH8zl3xXTy6Q8RwdLoRrRHxeVt.jpg",
-        "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
-        "site": "Ani-One Asia · YouTube",
+        "url": "https://www.youtube.com/watch?v=m2Su1wtNYjs&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
+        "site": "Ani-One Asia",
         "overview": "6th Division Lieutenant Renji Abarai battles his captain, Byakuya Kuchiki.",
         "runtime": 25,
         "airingAt": 1128384000,
@@ -993,8 +993,8 @@
       {
         "title": "Episode 53 - Ichimaru Gin's Temptation, Resolution Shattered",
         "thumbnail": "https://image.tmdb.org/t/p/original/f9ukzUAnng65N4qsxNTKtdm3qSG.jpg",
-        "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
-        "site": "Ani-One Asia · YouTube",
+        "url": "https://www.youtube.com/watch?v=mReZAGVWA8k&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
+        "site": "Ani-One Asia",
         "overview": "11th Division Captain Kenpachi Zaraki and his subordinates battle the 7th and 9th Division captains and lieutenants.",
         "runtime": 25,
         "airingAt": 1128384000,
@@ -1005,8 +1005,8 @@
       {
         "title": "Episode 54 - An Accomplished Oath! Get back Rukia!",
         "thumbnail": "https://image.tmdb.org/t/p/original/bbItb2iiF5cTtDk7ExegF4kcJIJ.jpg",
-        "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
-        "site": "Ani-One Asia · YouTube",
+        "url": "https://www.youtube.com/watch?v=SfAx1RxOfmI&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
+        "site": "Ani-One Asia",
         "overview": "Rukia Kuchiki's execution ceremony commences, but does not proceed as planned.",
         "runtime": 25,
         "airingAt": 1129593600,
@@ -1017,8 +1017,8 @@
       {
         "title": "Episode 55 - The Strongest Shinigami! Ultimate Confrontation Between Teacher and Students",
         "thumbnail": "https://image.tmdb.org/t/p/original/kME9hg5bwsWJlkMvS9QY2S1Topz.jpg",
-        "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
-        "site": "Ani-One Asia · YouTube",
+        "url": "https://www.youtube.com/watch?v=Sbb_IHYDZ3I&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
+        "site": "Ani-One Asia",
         "overview": "After the interruption of Rukia Kuchiki's execution, battles commence all across the Seireitei.",
         "runtime": 25,
         "airingAt": 1130198400,
@@ -1029,8 +1029,8 @@
       {
         "title": "Episode 56 - Supersonic Battle! Determine the Goddess of Battle",
         "thumbnail": "https://image.tmdb.org/t/p/original/vGyi4Q3iapR94stIAog2yip5rNp.jpg",
-        "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
-        "site": "Ani-One Asia · YouTube",
+        "url": "https://www.youtube.com/watch?v=LCC1teC8a7U&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
+        "site": "Ani-One Asia",
         "overview": "Yoruichi Shihōin battles 2nd Division Captain Suì-Fēng.",
         "runtime": 25,
         "airingAt": 1130803200,
@@ -1041,8 +1041,8 @@
       {
         "title": "Episode 57 - Senbonzakura, Crushed! Zangetsu Thrusts through the Sky",
         "thumbnail": "https://image.tmdb.org/t/p/original/eFXMSVGqSWLvohrD6VhZXBGiqQf.jpg",
-        "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
-        "site": "Ani-One Asia · YouTube",
+        "url": "https://www.youtube.com/watch?v=iYR6ep4CPHY&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
+        "site": "Ani-One Asia",
         "overview": "Ichigo Kurosaki and Captain Byakuya Kuchiki continue their battle.",
         "runtime": 25,
         "airingAt": 1131408000,
@@ -1053,8 +1053,8 @@
       {
         "title": "Episode 58 - Unseal! The Black Blade, the Miraculous Power",
         "thumbnail": "https://image.tmdb.org/t/p/original/zYYNOvSnrogFOUb9SrSUNUW1n2j.jpg",
-        "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
-        "site": "Ani-One Asia · YouTube",
+        "url": "https://www.youtube.com/watch?v=cbl8VP3EYCM&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
+        "site": "Ani-One Asia",
         "overview": "Ichigo Kurosaki and 6th Division Captain Byakuya Kuchiki activate their Bankai.",
         "runtime": 25,
         "airingAt": 1132012800,
@@ -1065,8 +1065,8 @@
       {
         "title": "Episode 59 - Conclusion of the Death Match! White Pride and Black Desire",
         "thumbnail": "https://image.tmdb.org/t/p/original/u3KhXr7T9LvCK3QYT0kIBfyPvV8.jpg",
-        "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
-        "site": "Ani-One Asia · YouTube",
+        "url": "https://www.youtube.com/watch?v=jjkENyDnZ8U&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
+        "site": "Ani-One Asia",
         "overview": "Ichigo Kurosaki and 6th Division Captain Byakuya Kuchiki's battle reaches its conclusion.",
         "runtime": 25,
         "airingAt": 1132617600,
@@ -1077,8 +1077,8 @@
       {
         "title": "Episode 60 - Reality of the Despair, the Assassin's Dagger is Swung",
         "thumbnail": "https://image.tmdb.org/t/p/original/8a8rW4stowKf4kUuaHwqRC3KYbp.jpg",
-        "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
-        "site": "Ani-One Asia · YouTube",
+        "url": "https://www.youtube.com/watch?v=jWWbTz0b2Ls&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
+        "site": "Ani-One Asia",
         "overview": "A conspiracy connecting several recent events in Soul Society is revealed.",
         "runtime": 25,
         "airingAt": 1133827200,
@@ -1089,8 +1089,8 @@
       {
         "title": "Episode 61 - Aizen Stands! Horrible Ambitions",
         "thumbnail": "https://image.tmdb.org/t/p/original/dQ8ukCO9v3UP4JoZciR8fwWrZLv.jpg",
-        "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
-        "site": "Ani-One Asia · YouTube",
+        "url": "https://www.youtube.com/watch?v=ZTEPu8RRhl4&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
+        "site": "Ani-One Asia",
         "overview": "4th Division Lieutenant Isane Kotetsu informs the Gotei 13 that Sōsuke Aizen is alive as the latter reveals his machinations.",
         "runtime": 25,
         "airingAt": 1134432000,
@@ -1101,8 +1101,8 @@
       {
         "title": "Episode 62 - Gather Together! Group of the Strongest Shinigami!",
         "thumbnail": "https://image.tmdb.org/t/p/original/e2kKL7yZRrucl5BYBKO885qZRO8.jpg",
-        "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
-        "site": "Ani-One Asia · YouTube",
+        "url": "https://www.youtube.com/watch?v=q97Ya45QiSs&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
+        "site": "Ani-One Asia",
         "overview": "5th Division Captain Sōsuke Aizen removes the Hōgyoku from Rukia Kuchiki's Soul and retreats to Hueco Mundo.",
         "runtime": 25,
         "airingAt": 1135036800,
@@ -1113,8 +1113,8 @@
       {
         "title": "Episode 63 - Rukia's Resolution, Ichigo's Feelings",
         "thumbnail": "https://image.tmdb.org/t/p/original/oi1ug6pbhwbbrKDo1zE04Ucp4IO.jpg",
-        "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
-        "site": "Ani-One Asia · YouTube",
+        "url": "https://www.youtube.com/watch?v=zwms7YI54qc&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
+        "site": "Ani-One Asia",
         "overview": "Ichigo Kurosaki and his friends say their goodbyes in Soul Society before heading back home through the Dangai.",
         "runtime": 25,
         "airingAt": 1136851200,
@@ -1125,8 +1125,8 @@
       {
         "title": "Episode 64 - New School Term, Renji Has Come to the Material World?!",
         "thumbnail": "https://image.tmdb.org/t/p/original/q1aKtpmoRFA3LOc3a2vtmM2umcF.jpg",
-        "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
-        "site": "Ani-One Asia · YouTube",
+        "url": "https://www.youtube.com/watch?v=uKaZC__1jd4&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
+        "site": "Ani-One Asia",
         "overview": "As the lives of Ichigo Kurosaki and his friends begin to return to normal, three mysterious figures appear and abduct Orihime Inoue.",
         "runtime": 25,
         "airingAt": 1137456000,
@@ -1137,8 +1137,8 @@
       {
         "title": "Episode 65 - Creeping Terror, the Second Victim",
         "thumbnail": "https://image.tmdb.org/t/p/original/r9Boizg6c0TG67muDOwDcuLyV0y.jpg",
-        "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
-        "site": "Ani-One Asia · YouTube",
+        "url": "https://www.youtube.com/watch?v=7fx34B2OF64&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
+        "site": "Ani-One Asia",
         "overview": "Ichigo Kurosaki, Uryū Ishida, Yasutora Sado, and 6th Division Lieutenant Renji Abarai are forced to play a game in order to find Orihime Inoue.",
         "runtime": 25,
         "airingAt": 1138060800,
@@ -1149,8 +1149,8 @@
       {
         "title": "Episode 66 - Breakthrough! The Trap Hidden in the Labyrinth",
         "thumbnail": "https://image.tmdb.org/t/p/original/5M4hWe9dR3H9A5MwbUfQmRLmniV.jpg",
-        "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
-        "site": "Ani-One Asia · YouTube",
+        "url": "https://www.youtube.com/watch?v=Ry645cZmOMI&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
+        "site": "Ani-One Asia",
         "overview": "Ichigo Kurosaki, Lieutenant Renji Abarai, and Uryū Ishida must navigate a labyrinth in order to free their friends.",
         "runtime": 25,
         "airingAt": 1138665600,
@@ -4773,8 +4773,160 @@
         "youtubePlaylistId": "PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y",
         "youtubeChannelName": "Ani-One Asia",
         "youtubePlaylistTitle": "《死神 第二季》|《Bleach (Season 2)》#52-#109【Ani-One Asia ULTRA】",
-        "embedUrl": "https://www.youtube.com/embed/videoseries?list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y&autoplay=1&rel=0",
-        "isTrailerOnly": false
+        "embedUrl": "https://www.youtube.com/embed/m2Su1wtNYjs?list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y&autoplay=1&rel=0",
+        "isTrailerOnly": false,
+        "playlistVideos": [
+          {
+            "videoId": "m2Su1wtNYjs",
+            "title": "《死神 第二季》#52 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i2.ytimg.com/vi/m2Su1wtNYjs/hqdefault.jpg",
+            "episodeStart": 52,
+            "episodeEnd": 52,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/m2Su1wtNYjs?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=m2Su1wtNYjs&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y"
+          },
+          {
+            "videoId": "mReZAGVWA8k",
+            "title": "《死神 第二季》#53 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i2.ytimg.com/vi/mReZAGVWA8k/hqdefault.jpg",
+            "episodeStart": 53,
+            "episodeEnd": 53,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/mReZAGVWA8k?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=mReZAGVWA8k&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y"
+          },
+          {
+            "videoId": "SfAx1RxOfmI",
+            "title": "《死神 第二季》#54 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i4.ytimg.com/vi/SfAx1RxOfmI/hqdefault.jpg",
+            "episodeStart": 54,
+            "episodeEnd": 54,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/SfAx1RxOfmI?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=SfAx1RxOfmI&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y"
+          },
+          {
+            "videoId": "Sbb_IHYDZ3I",
+            "title": "《死神 第二季》#55 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i4.ytimg.com/vi/Sbb_IHYDZ3I/hqdefault.jpg",
+            "episodeStart": 55,
+            "episodeEnd": 55,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/Sbb_IHYDZ3I?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=Sbb_IHYDZ3I&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y"
+          },
+          {
+            "videoId": "LCC1teC8a7U",
+            "title": "《死神 第二季》#56 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i1.ytimg.com/vi/LCC1teC8a7U/hqdefault.jpg",
+            "episodeStart": 56,
+            "episodeEnd": 56,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/LCC1teC8a7U?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=LCC1teC8a7U&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y"
+          },
+          {
+            "videoId": "iYR6ep4CPHY",
+            "title": "《死神 第二季》#57 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i2.ytimg.com/vi/iYR6ep4CPHY/hqdefault.jpg",
+            "episodeStart": 57,
+            "episodeEnd": 57,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/iYR6ep4CPHY?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=iYR6ep4CPHY&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y"
+          },
+          {
+            "videoId": "cbl8VP3EYCM",
+            "title": "《死神 第二季》#58 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i4.ytimg.com/vi/cbl8VP3EYCM/hqdefault.jpg",
+            "episodeStart": 58,
+            "episodeEnd": 58,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/cbl8VP3EYCM?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=cbl8VP3EYCM&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y"
+          },
+          {
+            "videoId": "jjkENyDnZ8U",
+            "title": "《死神 第二季》#59 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i3.ytimg.com/vi/jjkENyDnZ8U/hqdefault.jpg",
+            "episodeStart": 59,
+            "episodeEnd": 59,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/jjkENyDnZ8U?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=jjkENyDnZ8U&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y"
+          },
+          {
+            "videoId": "jWWbTz0b2Ls",
+            "title": "《死神 第二季》#60 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i3.ytimg.com/vi/jWWbTz0b2Ls/hqdefault.jpg",
+            "episodeStart": 60,
+            "episodeEnd": 60,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/jWWbTz0b2Ls?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=jWWbTz0b2Ls&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y"
+          },
+          {
+            "videoId": "ZTEPu8RRhl4",
+            "title": "《死神 第二季》#61 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i3.ytimg.com/vi/ZTEPu8RRhl4/hqdefault.jpg",
+            "episodeStart": 61,
+            "episodeEnd": 61,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/ZTEPu8RRhl4?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=ZTEPu8RRhl4&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y"
+          },
+          {
+            "videoId": "q97Ya45QiSs",
+            "title": "《死神 第二季》#62 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i2.ytimg.com/vi/q97Ya45QiSs/hqdefault.jpg",
+            "episodeStart": 62,
+            "episodeEnd": 62,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/q97Ya45QiSs?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=q97Ya45QiSs&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y"
+          },
+          {
+            "videoId": "zwms7YI54qc",
+            "title": "《死神 第二季》#63 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i3.ytimg.com/vi/zwms7YI54qc/hqdefault.jpg",
+            "episodeStart": 63,
+            "episodeEnd": 63,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/zwms7YI54qc?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=zwms7YI54qc&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y"
+          },
+          {
+            "videoId": "uKaZC__1jd4",
+            "title": "《死神 第二季》#64 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i2.ytimg.com/vi/uKaZC__1jd4/hqdefault.jpg",
+            "episodeStart": 64,
+            "episodeEnd": 64,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/uKaZC__1jd4?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=uKaZC__1jd4&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y"
+          },
+          {
+            "videoId": "7fx34B2OF64",
+            "title": "《死神 第二季》#65 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i4.ytimg.com/vi/7fx34B2OF64/hqdefault.jpg",
+            "episodeStart": 65,
+            "episodeEnd": 65,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/7fx34B2OF64?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=7fx34B2OF64&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y"
+          },
+          {
+            "videoId": "Ry645cZmOMI",
+            "title": "《死神 第二季》#66 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i3.ytimg.com/vi/Ry645cZmOMI/hqdefault.jpg",
+            "episodeStart": 66,
+            "episodeEnd": 66,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/Ry645cZmOMI?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=Ry645cZmOMI&list=PLxSscENEp7JhUQ-NvGTp34p7vqZarUZ7Y"
+          }
+        ]
       },
       {
         "id": "59430-YouTube",
@@ -4789,8 +4941,160 @@
         "youtubePlaylistId": "PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd",
         "youtubeChannelName": "Ani-One Asia",
         "youtubePlaylistTitle": "《死神 第一季》|《Bleach (Season 1)》#1-#51【Ani-One Asia ULTRA】",
-        "embedUrl": "https://www.youtube.com/embed/videoseries?list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd&autoplay=1&rel=0",
-        "isTrailerOnly": false
+        "embedUrl": "https://www.youtube.com/embed/t1j8Cb_f1S8?list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd&autoplay=1&rel=0",
+        "isTrailerOnly": false,
+        "playlistVideos": [
+          {
+            "videoId": "t1j8Cb_f1S8",
+            "title": "《死神 第一季》#1 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i1.ytimg.com/vi/t1j8Cb_f1S8/hqdefault.jpg",
+            "episodeStart": 1,
+            "episodeEnd": 1,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/t1j8Cb_f1S8?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=t1j8Cb_f1S8&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd"
+          },
+          {
+            "videoId": "2vf_Qw11lt4",
+            "title": "《死神 第一季》#2 (繁中字幕 | 日語原聲)【Ani-One Asia】",
+            "thumbnail": "https://i3.ytimg.com/vi/2vf_Qw11lt4/hqdefault.jpg",
+            "episodeStart": 2,
+            "episodeEnd": 2,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/2vf_Qw11lt4?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=2vf_Qw11lt4&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd"
+          },
+          {
+            "videoId": "Y1TPp9trxgE",
+            "title": "《死神 第一季》#3 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i2.ytimg.com/vi/Y1TPp9trxgE/hqdefault.jpg",
+            "episodeStart": 3,
+            "episodeEnd": 3,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/Y1TPp9trxgE?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=Y1TPp9trxgE&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd"
+          },
+          {
+            "videoId": "iEDLpfnfHy4",
+            "title": "《死神 第一季》#4 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i2.ytimg.com/vi/iEDLpfnfHy4/hqdefault.jpg",
+            "episodeStart": 4,
+            "episodeEnd": 4,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/iEDLpfnfHy4?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=iEDLpfnfHy4&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd"
+          },
+          {
+            "videoId": "xPE8wG1CU4Y",
+            "title": "《死神 第一季》#5 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i1.ytimg.com/vi/xPE8wG1CU4Y/hqdefault.jpg",
+            "episodeStart": 5,
+            "episodeEnd": 5,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/xPE8wG1CU4Y?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=xPE8wG1CU4Y&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd"
+          },
+          {
+            "videoId": "brLX6IBozg8",
+            "title": "《死神 第一季》#6 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i3.ytimg.com/vi/brLX6IBozg8/hqdefault.jpg",
+            "episodeStart": 6,
+            "episodeEnd": 6,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/brLX6IBozg8?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=brLX6IBozg8&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd"
+          },
+          {
+            "videoId": "WXCbMm1a8gQ",
+            "title": "《死神 第一季》#7 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i4.ytimg.com/vi/WXCbMm1a8gQ/hqdefault.jpg",
+            "episodeStart": 7,
+            "episodeEnd": 7,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/WXCbMm1a8gQ?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=WXCbMm1a8gQ&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd"
+          },
+          {
+            "videoId": "YIo5gLdEH_Q",
+            "title": "《死神 第一季》#8 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i2.ytimg.com/vi/YIo5gLdEH_Q/hqdefault.jpg",
+            "episodeStart": 8,
+            "episodeEnd": 8,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/YIo5gLdEH_Q?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=YIo5gLdEH_Q&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd"
+          },
+          {
+            "videoId": "Kia8EnBeiTM",
+            "title": "《死神 第一季》#9 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i4.ytimg.com/vi/Kia8EnBeiTM/hqdefault.jpg",
+            "episodeStart": 9,
+            "episodeEnd": 9,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/Kia8EnBeiTM?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=Kia8EnBeiTM&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd"
+          },
+          {
+            "videoId": "xksZiPNMKsI",
+            "title": "《死神 第一季》#10 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i1.ytimg.com/vi/xksZiPNMKsI/hqdefault.jpg",
+            "episodeStart": 10,
+            "episodeEnd": 10,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/xksZiPNMKsI?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=xksZiPNMKsI&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd"
+          },
+          {
+            "videoId": "UMWVCIgLb54",
+            "title": "《死神 第一季》#11 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i2.ytimg.com/vi/UMWVCIgLb54/hqdefault.jpg",
+            "episodeStart": 11,
+            "episodeEnd": 11,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/UMWVCIgLb54?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=UMWVCIgLb54&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd"
+          },
+          {
+            "videoId": "cLeNoa3pIik",
+            "title": "《死神 第一季》#12 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i4.ytimg.com/vi/cLeNoa3pIik/hqdefault.jpg",
+            "episodeStart": 12,
+            "episodeEnd": 12,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/cLeNoa3pIik?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=cLeNoa3pIik&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd"
+          },
+          {
+            "videoId": "t9_TQ-zGvug",
+            "title": "《死神 第一季》#13 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i1.ytimg.com/vi/t9_TQ-zGvug/hqdefault.jpg",
+            "episodeStart": 13,
+            "episodeEnd": 13,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/t9_TQ-zGvug?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=t9_TQ-zGvug&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd"
+          },
+          {
+            "videoId": "8M-4ceGEN0Q",
+            "title": "《死神 第一季》#14 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i1.ytimg.com/vi/8M-4ceGEN0Q/hqdefault.jpg",
+            "episodeStart": 14,
+            "episodeEnd": 14,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/8M-4ceGEN0Q?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=8M-4ceGEN0Q&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd"
+          },
+          {
+            "videoId": "w0WQqsC0XBs",
+            "title": "《死神 第一季》#15 (繁中字幕 | 日語原聲)【Ani-One Asia ULTRA】",
+            "thumbnail": "https://i4.ytimg.com/vi/w0WQqsC0XBs/hqdefault.jpg",
+            "episodeStart": 15,
+            "episodeEnd": 15,
+            "seasonEpisode": null,
+            "embedUrl": "https://www.youtube.com/embed/w0WQqsC0XBs?autoplay=1&rel=0",
+            "watchUrl": "https://www.youtube.com/watch?v=w0WQqsC0XBs&list=PLxSscENEp7Jh8xTD3hhwG-NyaZHEXe7rd"
+          }
+        ]
       },
       {
         "id": "59176-Bilibili TV",
@@ -4904,5 +5208,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "fe9b06e0442d6416"
+  "contentHash": "5d544ca7bd9893dc"
 }
