@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "malId": 66036,
+  "anilistId": 221861,
+  "status": "NOT_YET_RELEASED",
+  "isComplete": false,
+  "createdAt": "2026-12-31T19:51:40.678Z",
+  "updatedAt": "2026-12-31T19:51:40.678Z",
+  "completeness": {
+    "episodeCount": 1,
+    "episodeStillsCount": 1,
+    "episodeOverviewsCount": 1,
+    "providersCount": 0,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 66036,
+    "idMal": 66036,
+    "anilistId": 221861,
+    "title": "Monogatari Series: Off & Monster Season - Yoimonogatari: Mayoi Snail",
+    "romajiTitle": "Monogatari Series: Off & Monster Season - Yoimonogatari: Mayoi Snail",
+    "nativeTitle": "〈物語〉シリーズ オフ&モンスターシーズン  宵物語 まよいスネイル",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/1PloWpJba8A3I0x8Ry92IGYromk.png",
+    "format": "UNKNOWN",
+    "status": "NOT_YET_RELEASED",
+    "description": "Sequel to Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre.",
+    "season": null,
+    "seasonYear": null,
+    "episodes": 1,
+    "duration": null,
+    "averageScore": null,
+    "meanScore": null,
+    "malScore": null,
+    "malRank": null,
+    "malPopularityRank": 12426,
+    "malMembers": 2406,
+    "malScoringUsers": 8,
+    "popularity": 2406,
+    "favourites": 0,
+    "trending": 151,
+    "genres": [
+      "Comedy",
+      "Mystery",
+      "Supernatural",
+      "Vampire"
+    ],
+    "source": "LIGHT_NOVEL",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1094/162566l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg",
+    "coverColor": "#f1bb50",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/2WBO3C7CjsOTT5wgi9Inn5iQhVv.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/2WBO3C7CjsOTT5wgi9Inn5iQhVv.jpg 780w, https://image.tmdb.org/t/p/w1280/2WBO3C7CjsOTT5wgi9Inn5iQhVv.jpg 1280w",
+    "studios": [],
+    "nextAiringEpisode": null,
+    "siteUrl": "https://myanimelist.net/anime/66036",
+    "tags": [],
+    "trailer": {
+      "id": "HKoHrjF4JBg",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/HKoHrjF4JBg/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 100254,
+        "role": "Original Creator",
+        "name": "NISIOISIN",
+        "nativeName": "西尾維新"
+      },
+      {
+        "id": 103594,
+        "role": "Original Character Design",
+        "name": "VOFAN",
+        "nativeName": "戴源亨"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 22052,
+        "characterName": "Mayoi Hachikuji",
+        "characterNative": "八九寺真宵",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b22052-beyfl4AyMGhn.png",
+        "role": "MAIN",
+        "voiceActorName": "Emiri Katou",
+        "voiceActorNative": "加藤英美里",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95052-mvDPeBcLCWmX.jpg"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - Hitagi Crab (1)",
+        "thumbnail": "https://image.tmdb.org/t/p/original/v3y4HkePhLeVb4LtOQTdyELO3x2.jpg",
+        "url": "https://myanimelist.net/anime/66036",
+        "site": "TMDB Episode Guide",
+        "overview": "High school senior Koyomi Araragi discovers a shocking secret one day after helping his classmate Hitagi Senjougahara—a secret he is never to tell.",
+        "runtime": 25,
+        "airingAt": 1246579200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "LIGHT_NOVEL",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "7b4a9554d846125a"
+}
