@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": false,
   "createdAt": "2026-12-30T19:31:49.302Z",
-  "updatedAt": "2026-12-30T19:31:49.302Z",
+  "updatedAt": "2026-12-31T06:21:28.021Z",
   "completeness": {
     "episodeCount": 4,
     "episodeStillsCount": 1,
@@ -26,7 +26,7 @@
     "title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
     "romajiTitle": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
     "nativeTitle": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
-    "titleLogo": "/api/img?url=https%3A%2F%2Fimages.metahub.space%2Flogo%2Flarge%2Ftt48276204%2Fimg",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/fd8ZxWbKyFhWItj5mLEkAvmIr4l.png",
     "format": "TV",
     "status": "RELEASING",
     "description": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.\n\n(Source: Crunchyroll)",
@@ -34,16 +34,16 @@
     "seasonYear": 2027,
     "episodes": null,
     "duration": null,
-    "averageScore": 68,
+    "averageScore": 70,
     "meanScore": null,
-    "malScore": 6.82,
-    "malRank": 6282,
-    "malPopularityRank": 6425,
-    "malMembers": 14620,
-    "malScoringUsers": 139,
-    "popularity": 14620,
-    "favourites": 91,
-    "trending": 290,
+    "malScore": 7.03,
+    "malRank": 4936,
+    "malPopularityRank": 6086,
+    "malMembers": 16984,
+    "malScoringUsers": 632,
+    "popularity": 16984,
+    "favourites": 117,
+    "trending": 163,
     "genres": [
       "Adventure",
       "Fantasy",
@@ -62,7 +62,7 @@
     "nextAiringEpisode": {
       "airingAt": 1799247600,
       "episode": 2,
-      "timeUntilAiring": 588495
+      "timeUntilAiring": 549516
     },
     "siteUrl": "https://myanimelist.net/anime/62978",
     "tags": [
@@ -187,7 +187,7 @@
         "characterId": 380098,
         "characterName": "Rahab",
         "characterNative": "ラハブ",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b380098-GOwBMyr5oFR6.png",
         "role": "SUPPORTING",
         "voiceActorName": "Haruka Terui",
         "voiceActorNative": "照井春佳",
@@ -197,7 +197,7 @@
         "characterId": 380103,
         "characterName": "Grillet",
         "characterNative": "グリレット",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b380103-okoa24i7NZ4I.png",
         "role": "SUPPORTING",
         "voiceActorName": "Nobuyuki Hiyama",
         "voiceActorNative": "檜山修之",
@@ -207,7 +207,7 @@
         "characterId": 380104,
         "characterName": "Gallius",
         "characterNative": "ガリウス",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b380104-mQsJyW9AidsV.png",
         "role": "SUPPORTING",
         "voiceActorName": "Hiro Shimono",
         "voiceActorNative": "下野紘",
@@ -217,7 +217,7 @@
         "characterId": 380105,
         "characterName": "Silpha",
         "characterNative": "シルファ",
-        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b380105-xDEdh7uErIRm.png",
         "role": "SUPPORTING",
         "voiceActorName": "Megumi Ogata",
         "voiceActorNative": "緒方恵美",
@@ -227,7 +227,7 @@
     "relations": [],
     "streamingEpisodes": [
       {
-        "title": "Episode 1 - Reincarnated Elf",
+        "title": "Episode 1 - The Reincarnated Elf",
         "thumbnail": "https://image.tmdb.org/t/p/original/ig5QDD6mNyLxIr0kWkwT08MNQGD.jpg",
         "url": "https://www.crunchyroll.com/series/GT00392352",
         "site": "Crunchyroll",
@@ -308,5 +308,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "2fa5f0ea88fc8d34"
+  "contentHash": "f8ca5c8c4ae2ae83"
 }
