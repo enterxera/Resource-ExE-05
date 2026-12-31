@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-24T13:10:26.496Z",
-  "updatedAt": "2026-12-30T06:28:34.932Z",
+  "updatedAt": "2026-12-31T06:22:36.275Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -38,11 +38,11 @@
     "meanScore": 82,
     "malScore": 8.25,
     "malRank": 394,
-    "malPopularityRank": 2243,
-    "malMembers": 116310,
-    "malScoringUsers": 40601,
-    "popularity": 116310,
-    "favourites": 1638,
+    "malPopularityRank": 2226,
+    "malMembers": 117541,
+    "malScoringUsers": 41475,
+    "popularity": 117541,
+    "favourites": 1668,
     "trending": 68,
     "genres": [
       "Adult Cast",
@@ -513,5 +513,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "bce707e9390b342b"
+  "contentHash": "e1b5d279c45996a5"
 }
