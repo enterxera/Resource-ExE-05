@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-29T04:50:15.564Z",
-  "updatedAt": "2026-12-31T06:23:13.122Z",
+  "updatedAt": "2026-12-31T19:52:18.764Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -38,12 +38,12 @@
     "meanScore": 83,
     "malScore": 8.3,
     "malRank": 331,
-    "malPopularityRank": 2140,
-    "malMembers": 123282,
-    "malScoringUsers": 29562,
-    "popularity": 123282,
+    "malPopularityRank": 2138,
+    "malMembers": 123583,
+    "malScoringUsers": 30248,
+    "popularity": 123583,
     "favourites": 1467,
-    "trending": 55,
+    "trending": 79,
     "genres": [
       "Romance",
       "School",
@@ -1163,5 +1163,5 @@
     "companions": []
   },
   "seasonEpisodes": {},
-  "contentHash": "9b28511caabb00c0"
+  "contentHash": "9aec41e2aff6cdda"
 }
