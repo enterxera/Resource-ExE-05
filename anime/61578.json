@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-25T13:01:46.023Z",
-  "updatedAt": "2026-12-31T06:21:43.866Z",
+  "updatedAt": "2026-12-31T19:52:56.251Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -37,13 +37,13 @@
     "averageScore": 81,
     "meanScore": 79,
     "malScore": 8.11,
-    "malRank": 601,
-    "malPopularityRank": 2204,
-    "malMembers": 119333,
-    "malScoringUsers": 33362,
-    "popularity": 119333,
+    "malRank": 602,
+    "malPopularityRank": 2196,
+    "malMembers": 119877,
+    "malScoringUsers": 34092,
+    "popularity": 119877,
     "favourites": 1775,
-    "trending": 104,
+    "trending": 70,
     "genres": [
       "Comedy",
       "Ecchi",
@@ -51,7 +51,7 @@
       "Shounen"
     ],
     "source": "4_KOMA_MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1877/160134l.jpg",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1810/159933l.jpg",
     "heroPoster": "https://image.tmdb.org/t/p/w500/lpjQKu1KfceCLeO8ga71gwJMieg.jpg",
     "coverColor": "#5dbbe4",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
@@ -536,5 +536,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "c2ea03d55f8e57fc"
+  "contentHash": "8b17b7316ea062e3"
 }
