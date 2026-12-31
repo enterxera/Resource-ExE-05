@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-11-28T15:37:39.821Z",
-  "updatedAt": "2026-12-31T06:21:51.168Z",
+  "updatedAt": "2026-12-31T19:51:55.704Z",
   "completeness": {
     "episodeCount": 13,
     "episodeStillsCount": 13,
@@ -38,19 +38,19 @@
     "meanScore": 88,
     "malScore": 8.89,
     "malRank": 26,
-    "malPopularityRank": 1384,
-    "malMembers": 209417,
-    "malScoringUsers": 54347,
-    "popularity": 209417,
+    "malPopularityRank": 1381,
+    "malMembers": 209861,
+    "malScoringUsers": 55137,
+    "popularity": 209861,
     "favourites": 4964,
-    "trending": 94,
+    "trending": 114,
     "genres": [
       "Action",
       "Fantasy",
       "Shounen"
     ],
     "source": "MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1857/160133l.webp",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1857/160133l.jpg",
     "heroPoster": "https://image.tmdb.org/t/p/w500/58NUAlo3wlBY7MWZsjmcmQqeKJl.jpg",
     "coverColor": "#f1a143",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
@@ -1601,5 +1601,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "2c641d0149756f87"
+  "contentHash": "300d55926aff8d0a"
 }
