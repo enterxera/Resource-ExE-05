@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "malId": 64467,
+  "anilistId": 213497,
+  "status": "RELEASING",
+  "isComplete": false,
+  "createdAt": "2026-12-31T19:51:16.757Z",
+  "updatedAt": "2026-12-31T19:51:16.757Z",
+  "completeness": {
+    "episodeCount": 4,
+    "episodeStillsCount": 1,
+    "episodeOverviewsCount": 1,
+    "providersCount": 2,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 64467,
+    "idMal": 64467,
+    "anilistId": 213497,
+    "title": "The Fledgling Demon Lord's Starter Shop",
+    "romajiTitle": "Sudachi no Maoujou",
+    "nativeTitle": "すだちの魔王城",
+    "titleLogo": "/api/img?url=https%3A%2F%2Fartworks.thetvdb.com%2Fbanners%2Fv4%2Fseries%2F479650%2Fclearlogo%2F6b35b2a3a29f7.png",
+    "format": "TV",
+    "status": "RELEASING",
+    "description": "After the hero defeated the demon lord, the world is finally at peace... leaving the young Villager of Beginnerville in a bind! Without a demon lord to defeat, people have no need for potions and items...leaving Villager's item shop, The Nest, empty and lifeless. At this rate, Villager might have to close The Nest...! But then suddenly a mysterious girl appears and everything changes...\n\n(Source: Kodansha)",
+    "season": "WINTER",
+    "seasonYear": 2027,
+    "episodes": null,
+    "duration": null,
+    "averageScore": 69,
+    "meanScore": null,
+    "malScore": 6.94,
+    "malRank": 5243,
+    "malPopularityRank": 7079,
+    "malMembers": 11620,
+    "malScoringUsers": 279,
+    "popularity": 11620,
+    "favourites": 61,
+    "trending": 299,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Shounen"
+    ],
+    "source": "MANGA",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1613/162436l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/AoP1cwERjCibz1QFfQdAkBksNag.jpg",
+    "coverColor": "#50bbf1",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/kOmxn69u5O7OvneReS5iSG8yrTb.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/kOmxn69u5O7OvneReS5iSG8yrTb.jpg 780w, https://image.tmdb.org/t/p/w1280/kOmxn69u5O7OvneReS5iSG8yrTb.jpg 1280w",
+    "studios": [
+      "Project No.9"
+    ],
+    "nextAiringEpisode": {
+      "airingAt": 1799332200,
+      "episode": 2,
+      "timeUntilAiring": 585528
+    },
+    "siteUrl": "https://myanimelist.net/anime/64467",
+    "tags": [
+      {
+        "name": "Shounen",
+        "rank": 60
+      },
+      {
+        "name": "Shapeshifting",
+        "rank": 20
+      },
+      {
+        "name": "Medicine",
+        "rank": 20
+      },
+      {
+        "name": "Rural",
+        "rank": 20
+      },
+      {
+        "name": "Economics",
+        "rank": 20
+      },
+      {
+        "name": "Magic",
+        "rank": 20
+      },
+      {
+        "name": "Demons",
+        "rank": 20
+      }
+    ],
+    "trailer": {
+      "id": "7JCdAr1CsSQ",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/7JCdAr1CsSQ/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 120907,
+        "role": "Original Creator",
+        "name": "Makoto Morishita",
+        "nativeName": "森下真"
+      },
+      {
+        "id": 412765,
+        "role": "Director",
+        "name": "Jun Taira",
+        "nativeName": "平純"
+      },
+      {
+        "id": 128110,
+        "role": "Series Composition",
+        "name": "Keiichirou Oochi",
+        "nativeName": "大知慶一郎"
+      },
+      {
+        "id": 133509,
+        "role": "Character Design",
+        "name": "Katsuyuki Satou",
+        "nativeName": "佐藤勝行"
+      },
+      {
+        "id": 370246,
+        "role": "Art Director",
+        "name": "Hisato Shiota",
+        "nativeName": "塩田久人"
+      },
+      {
+        "id": 370246,
+        "role": "Art Design",
+        "name": "Hisato Shiota",
+        "nativeName": "塩田久人"
+      },
+      {
+        "id": 142685,
+        "role": "Color Design",
+        "name": "Miyuki Satou",
+        "nativeName": "佐藤美由紀"
+      },
+      {
+        "id": 170134,
+        "role": "Director of Photography",
+        "name": "Yuuta Katayama",
+        "nativeName": "片山雄太"
+      },
+      {
+        "id": 146526,
+        "role": "Editing",
+        "name": "Akari Saitou",
+        "nativeName": "齋藤朱里"
+      },
+      {
+        "id": 142606,
+        "role": "Sound Director",
+        "name": "Noboru Haraguchi",
+        "nativeName": "原口昇"
+      },
+      {
+        "id": 121390,
+        "role": "Music",
+        "name": "Takurou Iga",
+        "nativeName": "伊賀拓郎"
+      },
+      {
+        "id": 237964,
+        "role": "Animation Producer",
+        "name": "Satoshi Koutani",
+        "nativeName": "糀谷智司"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 402404,
+        "characterName": "Murabito",
+        "characterNative": "ムラビト",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b402404-Gq1hardGkh2B.png",
+        "role": "MAIN",
+        "voiceActorName": "Reiji Kawashima",
+        "voiceActorNative": "川島零士",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n180532-mOjlNlbvm1N4.png"
+      },
+      {
+        "characterId": 402405,
+        "characterName": "Mao",
+        "characterNative": "マオ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b402405-pTA5C1x3Lv4T.png",
+        "role": "MAIN",
+        "voiceActorName": "Rumi Ookubo",
+        "voiceActorNative": "大久保瑠美",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n107041-ZqPloXZhcuQw.jpg"
+      },
+      {
+        "characterId": 410461,
+        "characterName": "Ash",
+        "characterNative": "アッシュ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b410461-PtCVl2kqiTW8.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Youhei Azakami",
+        "voiceActorNative": "阿座上洋平",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n109155-kQHazg0bG4Pv.png"
+      },
+      {
+        "characterId": 414137,
+        "characterName": "Jabara",
+        "characterNative": "ジャバラ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b414137-iMyO9p66Secz.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Satoshi Hino",
+        "voiceActorNative": "日野聡",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95245-prBoWpg0HaGX.jpg"
+      },
+      {
+        "characterId": 415402,
+        "characterName": "Kuchi Mogura",
+        "characterNative": "クチモグラ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Taiten Kusunoki",
+        "voiceActorNative": "楠大典",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95893-k0qEVnRygyIn.png"
+      },
+      {
+        "characterId": 415403,
+        "characterName": "Charite",
+        "characterNative": "シャリテ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Minori Fujidera",
+        "voiceActorNative": "藤寺美徳",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n206623-psT6IlXSYUnk.jpg"
+      },
+      {
+        "characterId": 415404,
+        "characterName": "Sonchou",
+        "characterNative": "村長",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Nobuyuki Hiyama",
+        "voiceActorNative": "檜山修之",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95257-PgYwsBplRSJa.png"
+      },
+      {
+        "characterId": 415405,
+        "characterName": "Lila",
+        "characterNative": "リラ",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Mariya Ise",
+        "voiceActorNative": "伊瀬茉莉也",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95655-cR519BXmteKA.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - No Returns?",
+        "thumbnail": "https://image.tmdb.org/t/p/original/36bUsjlTjwuu1b4gwFrPSz7GufB.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00392351",
+        "site": "Crunchyroll",
+        "overview": "The drop in adventurers since the Demon Lord's defeat has put an item shop at risk of going out of business.",
+        "runtime": 24,
+        "airingAt": 1799020800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - Episode 2",
+        "thumbnail": null,
+        "url": "https://www.crunchyroll.com/series/GT00392351",
+        "site": "Crunchyroll",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": 1799332200,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - Episode 3",
+        "thumbnail": null,
+        "url": "https://www.crunchyroll.com/series/GT00392351",
+        "site": "Crunchyroll",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": 1800230400,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - Episode 4",
+        "thumbnail": null,
+        "url": "https://www.crunchyroll.com/series/GT00392351",
+        "site": "Crunchyroll",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": 1800835200,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "176860-Crunchyroll",
+        "site": "Crunchyroll",
+        "displayName": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00392351",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#F88B24",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      },
+      {
+        "id": "176861-YouTube",
+        "site": "YouTube",
+        "displayName": "YouTube Official Channel",
+        "url": "https://www.youtube.com/channel/UCZvKvBwTrGi2Pg3hlJWkkaA",
+        "accessTier": "freemium",
+        "tierLabel": "Official YouTube Channel",
+        "color": "#FF0000",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/13-ZwR1Xwgtyrwa.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": true
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "MANGA",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "83cc4ed74c084387"
+}
