@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": false,
   "createdAt": "2026-12-30T19:31:49.302Z",
-  "updatedAt": "2026-12-31T06:21:28.021Z",
+  "updatedAt": "2026-12-31T19:51:48.236Z",
   "completeness": {
     "episodeCount": 4,
     "episodeStillsCount": 1,
@@ -26,24 +26,24 @@
     "title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
     "romajiTitle": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
     "nativeTitle": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
-    "titleLogo": "https://image.tmdb.org/t/p/w500/fd8ZxWbKyFhWItj5mLEkAvmIr4l.png",
+    "titleLogo": "/api/img?url=https%3A%2F%2Fartworks.thetvdb.com%2Fbanners%2Fv4%2Fseries%2F470611%2Fclearlogo%2F6b35a3ad8a394.png",
     "format": "TV",
     "status": "RELEASING",
     "description": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.\n\n(Source: Crunchyroll)",
     "season": "WINTER",
     "seasonYear": 2027,
     "episodes": null,
-    "duration": null,
-    "averageScore": 70,
-    "meanScore": null,
-    "malScore": 7.03,
-    "malRank": 4936,
-    "malPopularityRank": 6086,
-    "malMembers": 16984,
-    "malScoringUsers": 632,
-    "popularity": 16984,
+    "duration": 24,
+    "averageScore": 71,
+    "meanScore": 75,
+    "malScore": 7.13,
+    "malRank": 4214,
+    "malPopularityRank": 5834,
+    "malMembers": 18923,
+    "malScoringUsers": 966,
+    "popularity": 18923,
     "favourites": 117,
-    "trending": 163,
+    "trending": 144,
     "genres": [
       "Adventure",
       "Fantasy",
@@ -52,7 +52,7 @@
     ],
     "source": "WEB_MANGA",
     "coverImage": "https://cdn.myanimelist.net/images/anime/1811/162268l.jpg",
-    "heroPoster": "https://image.tmdb.org/t/p/w500/hWO30oyQCjLCTaRx2QcwwmZn9qX.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/dMA3TT03aZLQtNvmcBkfTvVEYv3.jpg",
     "coverColor": "#d6f1ae",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/m0aZswbptBViHwn5a76IcGj5ylj.jpg",
     "bannerSrcSet": "https://image.tmdb.org/t/p/w780/m0aZswbptBViHwn5a76IcGj5ylj.jpg 780w, https://image.tmdb.org/t/p/w1280/m0aZswbptBViHwn5a76IcGj5ylj.jpg 1280w",
@@ -62,7 +62,7 @@
     "nextAiringEpisode": {
       "airingAt": 1799247600,
       "episode": 2,
-      "timeUntilAiring": 549516
+      "timeUntilAiring": 500896
     },
     "siteUrl": "https://myanimelist.net/anime/62978",
     "tags": [
@@ -75,12 +75,12 @@
         "rank": 60
       },
       {
-        "name": "Magic",
+        "name": "Isekai",
         "rank": 60
       },
       {
-        "name": "Isekai",
-        "rank": 20
+        "name": "Magic",
+        "rank": 60
       }
     ],
     "trailer": {
@@ -308,5 +308,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "f8ca5c8c4ae2ae83"
+  "contentHash": "2bda45f500cb4e73"
 }
