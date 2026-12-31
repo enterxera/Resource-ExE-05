@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-26T01:12:21.869Z",
-  "updatedAt": "2026-12-30T19:33:07.821Z",
+  "updatedAt": "2026-12-31T06:23:05.812Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -38,12 +38,12 @@
     "meanScore": 77,
     "malScore": 7.69,
     "malRank": 1515,
-    "malPopularityRank": 2053,
-    "malMembers": 129925,
-    "malScoringUsers": 32698,
-    "popularity": 129925,
-    "favourites": 2020,
-    "trending": 92,
+    "malPopularityRank": 2048,
+    "malMembers": 130366,
+    "malScoringUsers": 33270,
+    "popularity": 130366,
+    "favourites": 2057,
+    "trending": 56,
     "genres": [
       "Historical",
       "Romance"
@@ -62,7 +62,7 @@
     "tags": [
       {
         "name": "Yandere",
-        "rank": 91
+        "rank": 92
       },
       {
         "name": "Josei",
@@ -494,5 +494,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "ff3810d194b6f97a"
+  "contentHash": "1123b3b3285ee2dc"
 }
