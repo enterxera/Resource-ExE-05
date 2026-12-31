@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "malId": 61968,
+  "anilistId": 195448,
+  "status": "FINISHED",
+  "isComplete": false,
+  "createdAt": "2026-12-31T19:51:24.301Z",
+  "updatedAt": "2026-12-31T19:51:24.301Z",
+  "completeness": {
+    "episodeCount": 1,
+    "episodeStillsCount": 0,
+    "episodeOverviewsCount": 0,
+    "providersCount": 1,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 61968,
+    "idMal": 61968,
+    "anilistId": 195448,
+    "title": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+    "romajiTitle": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+    "nativeTitle": "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/1PloWpJba8A3I0x8Ry92IGYromk.png",
+    "format": "SPECIAL",
+    "status": "FINISHED",
+    "description": "Continuation of Monogatari Series: Off & Monster Season.",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": 2,
+    "duration": 24,
+    "averageScore": 78,
+    "meanScore": null,
+    "malScore": 7.83,
+    "malRank": 1150,
+    "malPopularityRank": 5263,
+    "malMembers": 24512,
+    "malScoringUsers": 920,
+    "popularity": 24512,
+    "favourites": 66,
+    "trending": 173,
+    "genres": [
+      "Comedy",
+      "Supernatural",
+      "Vampire"
+    ],
+    "source": "LIGHT_NOVEL",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1484/161413l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg",
+    "coverColor": "#d61a35",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/2WBO3C7CjsOTT5wgi9Inn5iQhVv.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/2WBO3C7CjsOTT5wgi9Inn5iQhVv.jpg 780w, https://image.tmdb.org/t/p/w1280/2WBO3C7CjsOTT5wgi9Inn5iQhVv.jpg 1280w",
+    "studios": [
+      "Shaft"
+    ],
+    "nextAiringEpisode": null,
+    "siteUrl": "https://myanimelist.net/anime/61968",
+    "tags": [
+      {
+        "name": "Mountaineering",
+        "rank": 100
+      },
+      {
+        "name": "Philosophy",
+        "rank": 96
+      },
+      {
+        "name": "Urban Fantasy",
+        "rank": 95
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 95
+      },
+      {
+        "name": "Coming of Age",
+        "rank": 91
+      },
+      {
+        "name": "Primarily Female Cast",
+        "rank": 88
+      },
+      {
+        "name": "Vampire",
+        "rank": 87
+      },
+      {
+        "name": "Incest",
+        "rank": 50
+      }
+    ],
+    "trailer": {
+      "id": "SJk6B_8NBx0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/SJk6B_8NBx0/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 100254,
+        "role": "Original Creator",
+        "name": "NISIOISIN",
+        "nativeName": "西尾維新"
+      },
+      {
+        "id": 103594,
+        "role": "Original Character Design",
+        "name": "VOFAN",
+        "nativeName": "戴源亨"
+      },
+      {
+        "id": 100089,
+        "role": "Chief Director",
+        "name": "Akiyuki Shinbou",
+        "nativeName": "新房昭之"
+      },
+      {
+        "id": 142257,
+        "role": "Director",
+        "name": "Midori Yoshizawa",
+        "nativeName": "吉澤翠"
+      },
+      {
+        "id": 100089,
+        "role": "Series Composition",
+        "name": "Akiyuki Shinbou",
+        "nativeName": "新房昭之"
+      },
+      {
+        "id": 104999,
+        "role": "Series Composition",
+        "name": "Fuyashi Tou",
+        "nativeName": "東冨耶子"
+      },
+      {
+        "id": 100724,
+        "role": "Character Design",
+        "name": "Akio Watanabe",
+        "nativeName": "渡辺明夫"
+      },
+      {
+        "id": 119819,
+        "role": "Sub Character Design",
+        "name": "Kana Miyai",
+        "nativeName": "宮井加奈"
+      },
+      {
+        "id": 110635,
+        "role": "Art Director",
+        "name": "Hisaharu Iijima",
+        "nativeName": "飯島寿治"
+      },
+      {
+        "id": 106033,
+        "role": "Color Design",
+        "name": "Hitoshi Hibino",
+        "nativeName": "日比野仁"
+      },
+      {
+        "id": 158175,
+        "role": "Color Design",
+        "name": "Yuuko Kawakami",
+        "nativeName": "川上優子"
+      },
+      {
+        "id": 156384,
+        "role": "Director of Photography",
+        "name": "Hiyori Hashimoto",
+        "nativeName": "橋本日和"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 23602,
+        "characterName": "Shinobu Oshino",
+        "characterNative": "忍野忍",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b23602-Z4MDNYcoAWZu.png",
+        "role": "MAIN",
+        "voiceActorName": "Maaya Sakamoto",
+        "voiceActorNative": "坂本真綾",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95090-oARRP42NEhu0.jpg"
+      },
+      {
+        "characterId": 24194,
+        "characterName": "Karen Araragi",
+        "characterNative": "阿良々木火憐",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/n24194-SZwAIpP4IDum.jpg",
+        "role": "MAIN",
+        "voiceActorName": "Eri Kitamura",
+        "voiceActorNative": "喜多村英梨",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95413-FwAIrc8Ishpt.png"
+      },
+      {
+        "characterId": 22036,
+        "characterName": "Koyomi Araragi",
+        "characterNative": "阿良々木暦",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b22036-Ed3CjwPlDLp4.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Hiroshi Kamiya",
+        "voiceActorNative": "神谷浩史",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95118-oOElrn1aSaiC.png"
+      },
+      {
+        "characterId": 24195,
+        "characterName": "Tsukihi Araragi",
+        "characterNative": "阿良々木月火",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/24195-iKisWgh6a4kl.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yuka Iguchi",
+        "voiceActorNative": "井口裕香",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95885-NrKdS094Ae59.jpg"
+      },
+      {
+        "characterId": 57499,
+        "characterName": "Yotsugi Ononoki",
+        "characterNative": "斧乃木余接",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b57499-6cjBq1SlPRpq.png",
+        "role": "BACKGROUND",
+        "voiceActorName": null,
+        "voiceActorNative": null,
+        "voiceActorImage": null
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - TV Special",
+        "thumbnail": null,
+        "url": "https://www.crunchyroll.com/series/G69PXP1EY/monogatari-series",
+        "site": "Crunchyroll",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": null,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "177701-Crunchyroll",
+        "site": "Crunchyroll",
+        "displayName": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/G69PXP1EY/monogatari-series",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#F88B24",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "LIGHT_NOVEL",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "78519e51f552ff78"
+}
