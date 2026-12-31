@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-25T13:01:46.023Z",
-  "updatedAt": "2026-12-30T19:32:37.778Z",
+  "updatedAt": "2026-12-31T06:21:43.866Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -38,12 +38,12 @@
     "meanScore": 79,
     "malScore": 8.11,
     "malRank": 601,
-    "malPopularityRank": 2212,
-    "malMembers": 118774,
-    "malScoringUsers": 32595,
-    "popularity": 118774,
-    "favourites": 1750,
-    "trending": 108,
+    "malPopularityRank": 2204,
+    "malMembers": 119333,
+    "malScoringUsers": 33362,
+    "popularity": 119333,
+    "favourites": 1775,
+    "trending": 104,
     "genres": [
       "Comedy",
       "Ecchi",
@@ -68,23 +68,19 @@
       },
       {
         "name": "Slapstick",
-        "rank": 93
+        "rank": 92
       },
       {
         "name": "Primarily Teen Cast",
-        "rank": 88
+        "rank": 84
       },
       {
         "name": "School",
-        "rank": 88
-      },
-      {
-        "name": "Found Family",
-        "rank": 80
+        "rank": 83
       },
       {
         "name": "Nudity",
-        "rank": 80
+        "rank": 79
       },
       {
         "name": "Male Protagonist",
@@ -92,35 +88,39 @@
       },
       {
         "name": "Femboy",
-        "rank": 72
-      },
-      {
-        "name": "Ensemble Cast",
-        "rank": 72
-      },
-      {
-        "name": "Female Protagonist",
         "rank": 71
       },
       {
-        "name": "Shounen",
+        "name": "Ensemble Cast",
         "rank": 70
       },
       {
-        "name": "Heterosexual",
-        "rank": 66
+        "name": "Female Protagonist",
+        "rank": 70
       },
       {
         "name": "Episodic",
-        "rank": 65
+        "rank": 64
+      },
+      {
+        "name": "Found Family",
+        "rank": 63
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 61
+      },
+      {
+        "name": "Shounen",
+        "rank": 60
       },
       {
         "name": "Mixed Gender Harem",
-        "rank": 50
+        "rank": 33
       },
       {
         "name": "Meta",
-        "rank": 40
+        "rank": 32
       }
     ],
     "trailer": {
@@ -536,5 +536,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "3de74a440de9a609"
+  "contentHash": "c2ea03d55f8e57fc"
 }
