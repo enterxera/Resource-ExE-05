@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": true,
   "createdAt": "2026-12-27T05:45:41.351Z",
-  "updatedAt": "2027-01-01T06:54:30.139Z",
+  "updatedAt": "2027-01-01T19:52:55.190Z",
   "completeness": {
     "episodeCount": 1181,
     "episodeStillsCount": 1175,
@@ -39,11 +39,11 @@
     "malScore": 8.72,
     "malRank": 61,
     "malPopularityRank": 17,
-    "malMembers": 2759150,
-    "malScoringUsers": 1575695,
-    "popularity": 2759150,
+    "malMembers": 2759379,
+    "malScoringUsers": 1575846,
+    "popularity": 2759379,
     "favourites": 79553,
-    "trending": 113,
+    "trending": 173,
     "genres": [
       "Action",
       "Adventure",
@@ -62,7 +62,7 @@
     "nextAiringEpisode": {
       "airingAt": 1806840000,
       "episode": 1181,
-      "timeUntilAiring": 8053535
+      "timeUntilAiring": 8006830
     },
     "siteUrl": "https://myanimelist.net/anime/21",
     "tags": [
@@ -19963,5 +19963,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "a08528441b297444"
+  "contentHash": "3e19936a50fe5356"
 }
