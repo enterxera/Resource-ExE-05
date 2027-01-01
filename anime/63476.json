@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "malId": 63476,
+  "anilistId": 207782,
+  "status": "RELEASING",
+  "isComplete": false,
+  "createdAt": "2027-01-01T19:52:46.822Z",
+  "updatedAt": "2027-01-01T19:52:46.822Z",
+  "completeness": {
+    "episodeCount": 4,
+    "episodeStillsCount": 1,
+    "episodeOverviewsCount": 1,
+    "providersCount": 1,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 63476,
+    "idMal": 63476,
+    "anilistId": 207782,
+    "title": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+    "romajiTitle": "Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu",
+    "nativeTitle": "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています",
+    "titleLogo": "/api/img?url=https%3A%2F%2Fartworks.thetvdb.com%2Fbanners%2Fv4%2Fseries%2F473974%2Fclearlogo%2F6b35b240701fd.png",
+    "format": "TV",
+    "status": "RELEASING",
+    "description": "After dying of illness, she has been reincarnated as Celine, the selfish, fat, villainous duchess, sister of the heroine of a popular novel. If she stays this way, she will be killed by the hero prince and die a miserable death, just as in the novel. She vows to reform herself with all her might and begins to struggle, but she finds herself caught up in unexpected doting and obsession! Will Celine be able to find \"peaceful happiness\"?\n\nA fantasy love story about a reincarnation in another world where she is loved too much by a yandere.\n\n(Source: NHN comico Corp.)",
+    "season": "WINTER",
+    "seasonYear": 2027,
+    "episodes": null,
+    "duration": null,
+    "averageScore": 67,
+    "meanScore": null,
+    "malScore": 6.73,
+    "malRank": 6788,
+    "malPopularityRank": 6450,
+    "malMembers": 14645,
+    "malScoringUsers": 282,
+    "popularity": 14645,
+    "favourites": 63,
+    "trending": 301,
+    "genres": [
+      "Fantasy",
+      "Isekai",
+      "Romance",
+      "Villainess"
+    ],
+    "source": "WEB_MANGA",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1862/161394l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/AalM49CPorKxgFFOBBKOPyAyi3P.jpg",
+    "coverColor": "#e4d6a1",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/lgE8ykQ1Tl0abDbID1jHrZo4IKn.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/lgE8ykQ1Tl0abDbID1jHrZo4IKn.jpg 780w, https://image.tmdb.org/t/p/w1280/lgE8ykQ1Tl0abDbID1jHrZo4IKn.jpg 1280w",
+    "studios": [
+      "Studio Lings"
+    ],
+    "nextAiringEpisode": {
+      "airingAt": 1799415000,
+      "episode": 2,
+      "timeUntilAiring": 581838
+    },
+    "siteUrl": "https://myanimelist.net/anime/63476",
+    "tags": [
+      {
+        "name": "Heterosexual",
+        "rank": 79
+      },
+      {
+        "name": "Yandere",
+        "rank": 79
+      },
+      {
+        "name": "Villainess",
+        "rank": 60
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 60
+      },
+      {
+        "name": "Body Image",
+        "rank": 20
+      },
+      {
+        "name": "Isekai",
+        "rank": 20
+      },
+      {
+        "name": "Josei",
+        "rank": 20
+      }
+    ],
+    "trailer": {
+      "id": "FTug94f5v68",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/FTug94f5v68/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 208054,
+        "role": "Original Story",
+        "name": "Kotoko",
+        "nativeName": "琴子"
+      },
+      {
+        "id": 301386,
+        "role": "Original Character Design",
+        "name": "Kaname Hanamiya",
+        "nativeName": "花宮かなめ"
+      },
+      {
+        "id": 140610,
+        "role": "Director",
+        "name": "Naoyuki Kuzuya",
+        "nativeName": "葛谷直行"
+      },
+      {
+        "id": 317652,
+        "role": "Assistant Director",
+        "name": "Shuusaku Katou",
+        "nativeName": "かとうしゅうさく"
+      },
+      {
+        "id": 110939,
+        "role": "Series Composition",
+        "name": "Mitsutaka Hirota",
+        "nativeName": "広田光毅"
+      },
+      {
+        "id": 148419,
+        "role": "Character Design",
+        "name": "Fumino Kakihata",
+        "nativeName": "柿畑文乃"
+      },
+      {
+        "id": 249268,
+        "role": "Character Design",
+        "name": "Yukiko Sekita",
+        "nativeName": "関田有紀子"
+      },
+      {
+        "id": 151562,
+        "role": "Character Design",
+        "name": "Nozomi Ikuyama",
+        "nativeName": "郁山想"
+      },
+      {
+        "id": 106485,
+        "role": "Art Director",
+        "name": "Keito Watanabe",
+        "nativeName": "渡辺佳人"
+      },
+      {
+        "id": 233780,
+        "role": "Art Director",
+        "name": "Yuri Takagi",
+        "nativeName": "高木佑梨"
+      },
+      {
+        "id": 147461,
+        "role": "Color Design",
+        "name": "Taeko Mizuno",
+        "nativeName": "水野多恵子"
+      },
+      {
+        "id": 128603,
+        "role": "Director of Photography",
+        "name": "Kenji Takehara",
+        "nativeName": "武原健二"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 390600,
+        "characterName": "Celine Eldred",
+        "characterNative": "セリーヌ・エルドレッド",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b390600-jvBmWB6J5v6C.png",
+        "role": "MAIN",
+        "voiceActorName": "Haruka Shiraishi",
+        "voiceActorNative": "白石晴香",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n112629-U0y9a5Z9ogfk.png"
+      },
+      {
+        "characterId": 390601,
+        "characterName": "Wilfred Percival",
+        "characterNative": "ウィルフレッド・パーシヴァル",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b390601-HsMWRT1li6Y7.png",
+        "role": "MAIN",
+        "voiceActorName": "Takeo Ootsuka",
+        "voiceActorNative": "大塚剛央",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n128426-uB8KFqVLbogF.png"
+      },
+      {
+        "characterId": 409918,
+        "characterName": "Adele",
+        "characterNative": "アデル",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b409918-srJWWkKfg5jB.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Fuuka Izumi",
+        "voiceActorNative": "和泉風花",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n164145-p1WTuYXX8or6.jpg"
+      },
+      {
+        "characterId": 409919,
+        "characterName": "Louis",
+        "characterNative": "ルイス",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b409919-0dCJH0hdsao8.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Shunichi Toki",
+        "voiceActorNative": "土岐隼一",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n123971-tp8zQxlKuhfZ.jpg"
+      },
+      {
+        "characterId": 413348,
+        "characterName": "Richard",
+        "characterNative": "リチャード",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yoshitsugu Matsuoka",
+        "voiceActorNative": "松岡禎丞",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n106817-mioGQjbTWWQ6.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - Episode 1",
+        "thumbnail": "https://artworks.thetvdb.com/banners/v4/episode/11703725/screencap/6b37cfedc1254.jpg",
+        "url": "https://www.crunchyroll.com/series/GT00392350",
+        "site": "Crunchyroll",
+        "overview": "A terminally ill woman reincarnates as the villainess from a novel series she loves, getting a second chance.",
+        "runtime": 24,
+        "airingAt": 1798761600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - Episode 2",
+        "thumbnail": null,
+        "url": "https://www.crunchyroll.com/series/GT00392350",
+        "site": "Crunchyroll",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": 1799415000,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - Episode 3",
+        "thumbnail": null,
+        "url": "https://www.crunchyroll.com/series/GT00392350",
+        "site": "Crunchyroll",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": 1800019800,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - Episode 4",
+        "thumbnail": null,
+        "url": "https://www.crunchyroll.com/series/GT00392350",
+        "site": "Crunchyroll",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": 1800624600,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "176859-Crunchyroll",
+        "site": "Crunchyroll",
+        "displayName": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00392350",
+        "accessTier": "freemium",
+        "tierLabel": "Free Tier / Ads",
+        "color": "#F88B24",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/5-AWN2pVlluCOO.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "WEB_MANGA",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "3c13bbb887afca4c"
+}
