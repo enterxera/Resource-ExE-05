@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": false,
   "createdAt": "2026-12-31T19:51:16.757Z",
-  "updatedAt": "2026-12-31T19:51:16.757Z",
+  "updatedAt": "2027-01-01T06:54:22.089Z",
   "completeness": {
     "episodeCount": 4,
     "episodeStillsCount": 1,
@@ -34,16 +34,16 @@
     "seasonYear": 2027,
     "episodes": null,
     "duration": null,
-    "averageScore": 69,
+    "averageScore": 70,
     "meanScore": null,
-    "malScore": 6.94,
-    "malRank": 5243,
-    "malPopularityRank": 7079,
-    "malMembers": 11620,
-    "malScoringUsers": 279,
-    "popularity": 11620,
-    "favourites": 61,
-    "trending": 299,
+    "malScore": 7.03,
+    "malRank": 4807,
+    "malPopularityRank": 6630,
+    "malMembers": 13669,
+    "malScoringUsers": 693,
+    "popularity": 13669,
+    "favourites": 83,
+    "trending": 164,
     "genres": [
       "Action",
       "Adventure",
@@ -63,7 +63,7 @@
     "nextAiringEpisode": {
       "airingAt": 1799332200,
       "episode": 2,
-      "timeUntilAiring": 585528
+      "timeUntilAiring": 545742
     },
     "siteUrl": "https://myanimelist.net/anime/64467",
     "tags": [
@@ -85,6 +85,10 @@
       },
       {
         "name": "Economics",
+        "rank": 20
+      },
+      {
+        "name": "Slapstick",
         "rank": 20
       },
       {
@@ -357,5 +361,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "83cc4ed74c084387"
+  "contentHash": "8ef0ac7b90f17b4b"
 }
