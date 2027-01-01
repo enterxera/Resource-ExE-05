@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-31T19:51:24.301Z",
-  "updatedAt": "2027-01-01T06:54:45.364Z",
+  "updatedAt": "2027-01-01T19:54:10.709Z",
   "completeness": {
     "episodeCount": 1,
     "episodeStillsCount": 0,
@@ -35,15 +35,15 @@
     "episodes": 2,
     "duration": 24,
     "averageScore": 80,
-    "meanScore": null,
-    "malScore": 7.97,
-    "malRank": 848,
-    "malPopularityRank": 5178,
-    "malMembers": 25466,
-    "malScoringUsers": 2113,
-    "popularity": 25466,
+    "meanScore": 81,
+    "malScore": 8,
+    "malRank": 778,
+    "malPopularityRank": 5093,
+    "malMembers": 26422,
+    "malScoringUsers": 3208,
+    "popularity": 26422,
     "favourites": 89,
-    "trending": 78,
+    "trending": 95,
     "genres": [
       "Comedy",
       "Supernatural",
@@ -66,28 +66,28 @@
         "rank": 100
       },
       {
-        "name": "Philosophy",
+        "name": "Female Protagonist",
         "rank": 96
       },
       {
+        "name": "Philosophy",
+        "rank": 94
+      },
+      {
         "name": "Urban Fantasy",
-        "rank": 95
-      },
-      {
-        "name": "Female Protagonist",
-        "rank": 95
-      },
-      {
-        "name": "Primarily Female Cast",
         "rank": 88
       },
       {
         "name": "Coming of Age",
-        "rank": 86
+        "rank": 85
       },
       {
         "name": "Vampire",
-        "rank": 84
+        "rank": 82
+      },
+      {
+        "name": "Primarily Female Cast",
+        "rank": 81
       }
     ],
     "trailer": {
@@ -229,7 +229,7 @@
         "url": "https://www.crunchyroll.com/series/G69PXP1EY/monogatari-series",
         "site": "Crunchyroll",
         "overview": null,
-        "runtime": 24,
+        "runtime": 50,
         "airingAt": null,
         "isUpcoming": false,
         "inSiteEmbedUrl": null,
@@ -269,5 +269,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "7fcb78f178042088"
+  "contentHash": "11db953b2ec0bdbd"
 }
