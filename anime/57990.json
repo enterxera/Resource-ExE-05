@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "malId": 57990,
+  "anilistId": 174427,
+  "status": "RELEASING",
+  "isComplete": false,
+  "createdAt": "2027-01-01T19:53:17.999Z",
+  "updatedAt": "2027-01-01T19:53:17.999Z",
+  "completeness": {
+    "episodeCount": 2,
+    "episodeStillsCount": 1,
+    "episodeOverviewsCount": 1,
+    "providersCount": 0,
+    "hasTitleLogo": false,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 57990,
+    "idMal": 57990,
+    "anilistId": 174427,
+    "title": "In a World Filled with Zombies I'm the Only One Who Doesn't Get Attacked",
+    "romajiTitle": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+    "nativeTitle": "ゾンビのあふれた世界で俺だけが襲われない",
+    "titleLogo": null,
+    "format": "ONA",
+    "status": "RELEASING",
+    "description": "Yuusuke is an office worker with a dislike for people, preferring to do his job alone and in silence. When the company he works for suddenly goes bankrupt, he loses his job, and with that, all his motivation disappears, and he becomes a complete shut-in. On one of the rare days he decides to leave his apartment after a week-long video game binge, a mysterious man attacks him and bites his arm. Though Yuusuke manages to escape back to his room, he comes down with a fever and becomes bedridden for several days.\n\nWhen Yuusuke wakes up, recovered, he goes to resume his normal life, but he soon finds that in the short time he was asleep the world has completely changed. Zombies have emerged in every corner of the world simultaneously, and the few human survivors are now in hiding. However... \"Why am I the only one the zombies don't attack?\"\n\nHow will Yuusuke take advantage of his new situation, and what will he discover?\n\n(Source: VNDB)",
+    "season": "WINTER",
+    "seasonYear": 2027,
+    "episodes": null,
+    "duration": null,
+    "averageScore": null,
+    "meanScore": null,
+    "malScore": null,
+    "malRank": null,
+    "malPopularityRank": 8914,
+    "malMembers": 6593,
+    "malScoringUsers": 68,
+    "popularity": 6593,
+    "favourites": 66,
+    "trending": 165,
+    "genres": [
+      "Erotica",
+      "Horror",
+      "Seinen"
+    ],
+    "source": "LIGHT_NOVEL",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1648/160477l.jpg",
+    "heroPoster": "https://cdn.myanimelist.net/images/anime/1648/160477l.jpg",
+    "coverColor": "#e41a43",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/eRTZNGkcq28IcjFcf6rF63Px3KH.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/eRTZNGkcq28IcjFcf6rF63Px3KH.jpg 780w, https://image.tmdb.org/t/p/w1280/eRTZNGkcq28IcjFcf6rF63Px3KH.jpg 1280w",
+    "studios": [
+      "Acca effe",
+      "Frontier Engine"
+    ],
+    "nextAiringEpisode": {
+      "airingAt": 1799424000,
+      "episode": 2,
+      "timeUntilAiring": 590806
+    },
+    "siteUrl": "https://myanimelist.net/anime/57990",
+    "tags": [
+      {
+        "name": "Zombie",
+        "rank": 73
+      },
+      {
+        "name": "Post-Apocalyptic",
+        "rank": 60
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 60
+      },
+      {
+        "name": "Seinen",
+        "rank": 60
+      },
+      {
+        "name": "Nudity",
+        "rank": 50
+      },
+      {
+        "name": "Psychosexual",
+        "rank": 20
+      },
+      {
+        "name": "Pandemic",
+        "rank": 20
+      },
+      {
+        "name": "Survival",
+        "rank": 20
+      },
+      {
+        "name": "Gore",
+        "rank": 20
+      }
+    ],
+    "trailer": {
+      "id": "ky1EjKvGMrA",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/ky1EjKvGMrA/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 208169,
+        "role": "Original Story",
+        "name": "Rokuro Uraji",
+        "nativeName": "裏地ろくろ"
+      },
+      {
+        "id": 110023,
+        "role": "Original Character Design",
+        "name": "Saburou",
+        "nativeName": "サブロー"
+      },
+      {
+        "id": 140608,
+        "role": "Director",
+        "name": "Kazuya Fujishiro",
+        "nativeName": "藤代和也"
+      },
+      {
+        "id": 102245,
+        "role": "Series Composition",
+        "name": "Yasushi Hirano",
+        "nativeName": "平野靖士"
+      },
+      {
+        "id": 101890,
+        "role": "Character Design",
+        "name": "Yoshiharu Ishihara",
+        "nativeName": "石原恵治"
+      },
+      {
+        "id": 147141,
+        "role": "Sound Director",
+        "name": "Naofumi Jinbo",
+        "nativeName": "神保直史"
+      },
+      {
+        "id": 402419,
+        "role": "Music",
+        "name": "ISAO",
+        "nativeName": null
+      },
+      {
+        "id": 402423,
+        "role": "Script",
+        "name": "Makuto Okumiri",
+        "nativeName": "沖見幕人"
+      },
+      {
+        "id": 402424,
+        "role": "Script",
+        "name": "Kayou Shimoyama",
+        "nativeName": "下山火陽"
+      },
+      {
+        "id": 279500,
+        "role": "Theme Song Performance (OP)",
+        "name": "RetBear",
+        "nativeName": "レトベア"
+      },
+      {
+        "id": 385408,
+        "role": "Theme Song Performance (ED)",
+        "name": "ITSUKA▶",
+        "nativeName": "イツカ▶"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 402400,
+        "characterName": "Yuusuke Takemura",
+        "characterNative": "武村雄介",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b402400-jGOnzzr1Lrch.png",
+        "role": "MAIN",
+        "voiceActorName": "Wataru Katou",
+        "voiceActorNative": "加藤渉",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n145234-wpbiwYFtVCWT.png"
+      },
+      {
+        "characterId": 402401,
+        "characterName": "Mitsuki Fujino",
+        "characterNative": "藤野深月",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b402401-wXgjLxGUMk7i.png",
+        "role": "MAIN",
+        "voiceActorName": "Yuno Azuma",
+        "voiceActorNative": "東ゆの",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n402402-NU51NH5CcK3g.png"
+      },
+      {
+        "characterId": 402403,
+        "characterName": "Tokiko Kurose",
+        "characterNative": "黒瀬時子",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b402403-rl7uPqwEQ0vM.png",
+        "role": "MAIN",
+        "voiceActorName": "Rikako Itou",
+        "voiceActorNative": "伊藤りかこ",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n163780-FNPVfAi8xSon.jpg"
+      },
+      {
+        "characterId": 410651,
+        "characterName": "Sayaka Makiura",
+        "characterNative": "牧浦さやか",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b410651-V6DCqNfhUnVo.png",
+        "role": "MAIN",
+        "voiceActorName": "Marie Miyake",
+        "voiceActorNative": "三宅麻理恵",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n107588-ZjivMTtcK1Qx.jpg"
+      },
+      {
+        "characterId": 414548,
+        "characterName": "Kiriko Ogura",
+        "characterNative": "小椋霧子",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Sarah Emi Bridcutt",
+        "voiceActorNative": "ブリドカット・セーラ・恵美",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n114371-OEVE30OTFBsk.png"
+      },
+      {
+        "characterId": 414549,
+        "characterName": "Takashi Fujino",
+        "characterNative": "藤野隆司",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Mitsuki Kuribayashi",
+        "voiceActorNative": "栗林美月",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n406778-xrVoiKuqzZvu.jpg"
+      },
+      {
+        "characterId": 414550,
+        "characterName": "Yuu Fujino",
+        "characterNative": "藤野優",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Risae Matsuda",
+        "voiceActorNative": "松田利冴",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119960-1b9eah3Af5f2.png"
+      },
+      {
+        "characterId": 414551,
+        "characterName": "Sasaki",
+        "characterNative": "佐々木",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Shuuhei Matsuda",
+        "voiceActorNative": "松田修平",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n127680-Lnkhk82o8DTF.jpg"
+      },
+      {
+        "characterId": 414552,
+        "characterName": "Kudou",
+        "characterNative": "工藤",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Seigo Yokota",
+        "voiceActorNative": "横田成吾",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/24712-DqThz8keDHhV.jpg"
+      },
+      {
+        "characterId": 414553,
+        "characterName": "Dokuro Otoko",
+        "characterNative": "髑髏男",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Kentarou Tone",
+        "voiceActorNative": "利根健太朗",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n105571-Ck9wy1fxMy3N.png"
+      },
+      {
+        "characterId": 414554,
+        "characterName": "Onodera",
+        "characterNative": "小野寺",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg",
+        "role": "SUPPORTING",
+        "voiceActorName": "Takeyuki Shimada",
+        "voiceActorNative": "島田武幸",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/default.jpg"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - Pandemic",
+        "thumbnail": "https://image.tmdb.org/t/p/original/bm96Ud0HNXym3GYRmk1WIdNqDYc.jpg",
+        "url": "https://myanimelist.net/anime/57990",
+        "site": "TMDB Episode Guide",
+        "overview": "Yusuke Takemura wakes from an ominous dream and heads outside in search of food, only to find the streets completely overrun with zombies. Yet, for some reason, he's the only one they won't touch. Realizing this, Yusuke sets out to rescue a mother and daughter trapped in an apartment building—but...",
+        "runtime": 24,
+        "airingAt": 1798848000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - Scheduled Broadcast",
+        "thumbnail": null,
+        "url": "https://myanimelist.net/anime/57990",
+        "site": "Upcoming Broadcast",
+        "overview": null,
+        "runtime": null,
+        "airingAt": 1799424000,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "LIGHT_NOVEL",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "6dbc04cf07080a38"
+}
