@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "malId": 63045,
+  "anilistId": 203275,
+  "status": "RELEASING",
+  "isComplete": false,
+  "createdAt": "2027-01-01T19:54:25.599Z",
+  "updatedAt": "2027-01-01T19:54:25.599Z",
+  "completeness": {
+    "episodeCount": 11,
+    "episodeStillsCount": 10,
+    "episodeOverviewsCount": 10,
+    "providersCount": 1,
+    "hasTitleLogo": true,
+    "hasBackdrop": true,
+    "hasWatchOrder": false,
+    "watchOrderStepsCount": 0,
+    "hasThemeSongs": false,
+    "hasSourceMaterial": true,
+    "seasonKeys": []
+  },
+  "detail": {
+    "id": 63045,
+    "idMal": 63045,
+    "anilistId": 203275,
+    "title": "Devils' Crest",
+    "romajiTitle": "Demons' Crest",
+    "nativeTitle": "デモンズ・クレスト",
+    "titleLogo": "https://image.tmdb.org/t/p/w500/27onkBjyvWdzAXjfaiUaYMYzQqN.png",
+    "format": "ONA",
+    "status": "RELEASING",
+    "description": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she's since undergone a terrible metamorphosis—into one of the game's horrifying monsters!\n\n(Source: Yen Press)",
+    "season": "FALL",
+    "seasonYear": 2026,
+    "episodes": null,
+    "duration": 24,
+    "averageScore": 60,
+    "meanScore": 51,
+    "malScore": 6.03,
+    "malRank": 11022,
+    "malPopularityRank": 6023,
+    "malMembers": 17449,
+    "malScoringUsers": 2162,
+    "popularity": 17449,
+    "favourites": 153,
+    "trending": 89,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Survival",
+      "Urban Fantasy"
+    ],
+    "source": "LIGHT_NOVEL",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1551/158889l.jpg",
+    "heroPoster": "https://image.tmdb.org/t/p/w500/dRflgHEhzpy12nsYR11hvdoHEoK.jpg",
+    "coverColor": "#0da1e4",
+    "bannerImage": "https://image.tmdb.org/t/p/w1280/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg",
+    "bannerSrcSet": "https://image.tmdb.org/t/p/w780/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg 780w, https://image.tmdb.org/t/p/w1280/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg 1280w",
+    "studios": [
+      "Production I.G"
+    ],
+    "nextAiringEpisode": {
+      "airingAt": 1799409600,
+      "episode": 11,
+      "timeUntilAiring": 576339
+    },
+    "siteUrl": "https://myanimelist.net/anime/63045",
+    "tags": [
+      {
+        "name": "Creature Taming",
+        "rank": 79
+      },
+      {
+        "name": "Virtual World",
+        "rank": 79
+      },
+      {
+        "name": "Video Games",
+        "rank": 76
+      },
+      {
+        "name": "CGI",
+        "rank": 73
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 72
+      },
+      {
+        "name": "Death Game",
+        "rank": 70
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 70
+      },
+      {
+        "name": "Urban Fantasy",
+        "rank": 60
+      }
+    ],
+    "trailer": {
+      "id": "z_aHrTag3Ig",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/z_aHrTag3Ig/hqdefault.jpg"
+    },
+    "staff": [
+      {
+        "id": 106466,
+        "role": "Original Story",
+        "name": "Reki Kawahara",
+        "nativeName": "川原礫"
+      },
+      {
+        "id": 102497,
+        "role": "Original Character Design",
+        "name": "Yukiko Horiguchi",
+        "nativeName": "堀口悠紀子"
+      },
+      {
+        "id": 102497,
+        "role": "Original Illustration",
+        "name": "Yukiko Horiguchi",
+        "nativeName": "堀口悠紀子"
+      },
+      {
+        "id": 104813,
+        "role": "Chief Director",
+        "name": "Shinji Ushiro",
+        "nativeName": "後信治"
+      },
+      {
+        "id": 149118,
+        "role": "Director",
+        "name": "Kenichirou Komaya",
+        "nativeName": "駒屋健一郎"
+      },
+      {
+        "id": 122997,
+        "role": "Series Composition",
+        "name": "Eiji Umehara",
+        "nativeName": "梅原英司"
+      },
+      {
+        "id": 102497,
+        "role": "Character Design",
+        "name": "Yukiko Horiguchi",
+        "nativeName": "堀口悠紀子"
+      },
+      {
+        "id": 99980,
+        "role": "Music",
+        "name": "Yuuki Hayashi",
+        "nativeName": "林ゆうき"
+      },
+      {
+        "id": 278658,
+        "role": "Music",
+        "name": "Naoyuki Chikatani",
+        "nativeName": "近谷直之"
+      },
+      {
+        "id": 102497,
+        "role": "Chief Animation Director (OP)",
+        "name": "Yukiko Horiguchi",
+        "nativeName": "堀口悠紀子"
+      },
+      {
+        "id": 103074,
+        "role": "Sound Director",
+        "name": "Jin Aketagawa",
+        "nativeName": "明田川仁"
+      },
+      {
+        "id": 115781,
+        "role": "Chief Animation Director",
+        "name": "Kazuchika Kise",
+        "nativeName": "黄瀬和哉"
+      }
+    ],
+    "characters": [
+      {
+        "characterId": 287000,
+        "characterName": "Sawa Ashihara",
+        "characterNative": "芦原佐羽",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b287000-pKORNlrs8OiH.png",
+        "role": "MAIN",
+        "voiceActorName": "Konomi Inagaki",
+        "voiceActorNative": "稲垣好",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n271036-0ek5c2MkANNg.png"
+      },
+      {
+        "characterId": 287001,
+        "characterName": "Minagi Sano",
+        "characterNative": "茶野水凪",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b287001-L6gD95DSc7c4.png",
+        "role": "MAIN",
+        "voiceActorName": "Satomi Amano",
+        "voiceActorNative": "天野聡美",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n137669-DnmLHSYs3wFf.png"
+      },
+      {
+        "characterId": 287002,
+        "characterName": "Kenji Kondo",
+        "characterNative": "近堂健児",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b287002-dZlr04X63AjC.png",
+        "role": "MAIN",
+        "voiceActorName": "Yuuya Hirose",
+        "voiceActorNative": "広瀬裕也",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n120129-V8zB2m0la0IW.png"
+      },
+      {
+        "characterId": 287003,
+        "characterName": "Yuuma Ashihara",
+        "characterNative": "芦原佑馬",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b287003-bBuEbyQJmuFb.png",
+        "role": "MAIN",
+        "voiceActorName": "Haruka Shiraishi",
+        "voiceActorNative": "白石晴香",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n112629-U0y9a5Z9ogfk.png"
+      },
+      {
+        "characterId": 376522,
+        "characterName": "Aria Misono",
+        "characterNative": "園愛理亜",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b376522-3A6tLAuORZhM.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Maaya Uchida",
+        "voiceActorNative": "内田真礼",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n108639-LLrR4WptCh5s.png"
+      },
+      {
+        "characterId": 376527,
+        "characterName": "Teruki Sugamo",
+        "characterNative": "須鴨光輝",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b376527-M52cKRtJpKZZ.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Yuusuke Kobayashi",
+        "voiceActorNative": "小林裕介",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n118407-DMPcKY2AUSHV.png"
+      },
+      {
+        "characterId": 409044,
+        "characterName": "Kai Kisanuki",
+        "characterNative": "木佐貫櫂",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b409044-lZfpoYLjU71O.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Rie Murakawa",
+        "voiceActorNative": "村川梨衣",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n107212-4OHHrSs8srTU.png"
+      },
+      {
+        "characterId": 409045,
+        "characterName": "Sumika Watamaki",
+        "characterNative": "綿巻すみか",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b409045-teaDP3MSl1D2.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Sora Amamiya",
+        "voiceActorNative": "雨宮天",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n116517-xjN5V1jMc443.jpg"
+      },
+      {
+        "characterId": 410029,
+        "characterName": "Shin Haizaki",
+        "characterNative": "灰崎伸",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b410029-j6ktpp4iHyxt.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Atsushi Tamaru",
+        "voiceActorNative": "田丸篤志",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n103639-eMhnwARYY1YP.png"
+      },
+      {
+        "characterId": 410030,
+        "characterName": "Kakeru Niki",
+        "characterNative": "二木翔",
+        "characterImage": "https://s4.anilist.co/file/anilistcdn/character/medium/b410030-eciGn3q7DFF7.png",
+        "role": "SUPPORTING",
+        "voiceActorName": "Ayumu Murase",
+        "voiceActorNative": "村瀬歩",
+        "voiceActorImage": "https://s4.anilist.co/file/anilistcdn/staff/medium/n110919-zz5dq39kyzNC.png"
+      }
+    ],
+    "relations": [],
+    "streamingEpisodes": [
+      {
+        "title": "Episode 1 - Encroachment",
+        "thumbnail": "https://image.tmdb.org/t/p/original/9u7aphLw8Mw44OKCjjiCJ6coL7g.jpg",
+        "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
+        "site": "Prime Video",
+        "overview": "Actual Magic is the world's first fulldive VRMMORPG, and Class 6-1 of Yukihana Elementary School has been invited to playtest it. Yuma, Sawa, Konken, and Nagi form a party and head into a dungeon to take down its boss. Though the battle ends in success, they realize that there is no way to log out of the game. The lines between the game and reality begin to blur. What does Yuma see when he awakes?",
+        "runtime": 25,
+        "airingAt": 1793923200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 2 - Transformation",
+        "thumbnail": "https://image.tmdb.org/t/p/original/2Paz52jDvjPqfIvGt211eJdczpp.jpg",
+        "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
+        "site": "Prime Video",
+        "overview": "Yuma awakes in the real world to see his classmate Watamaki transformed in ways that defy reality. She attacks Yuma, but Konken and Sawa come to his aid. Sawa tells Yuma to launch Actual Magic, and he discovers that their game stats are in effect in the real world. They use magic to subdue Watamaki, but Yuma is determined not to harm a fellow classmate.",
+        "runtime": 25,
+        "airingAt": 1793923200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 3 - Awakening",
+        "thumbnail": "https://image.tmdb.org/t/p/original/uVywIAqJh0SjCz8ghQx4V2BzIX0.jpg",
+        "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
+        "site": "Prime Video",
+        "overview": "Having captured Watamaki, Yuma and the others head to Altea's lobby on the first floor. There, they find the members of Class 6-1, who have been cornered by a large monster known as a Conehead Bruiser. The three take on the creature to save their classmates. Though at first their strategy seems to be working, their victory is foiled, and they must find a way to fight without MP or weapons.",
+        "runtime": 25,
+        "airingAt": 1794528000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 4 - Suspicion",
+        "thumbnail": "https://image.tmdb.org/t/p/original/3tksfHO3DrPXCa7Hh9kDUyv3Q90.jpg",
+        "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
+        "site": "Prime Video",
+        "overview": "Yuma and friends are reunited with their classmates, but Sugamo, the class rep, suspects them of being monsters. Yuma's explanations about Beroshi's death, Watamaki's transformation, and how they neutralized Watamaki without killing her only raise Sugamo's suspicions further. Eventually, he convinces Ohno and teaches everyone how to use Actual Magic, but another threat approaches.",
+        "runtime": 25,
+        "airingAt": 1795132800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 5 - Devil",
+        "thumbnail": "https://image.tmdb.org/t/p/original/7VC26AIOBOB3qFDH3ivrdo7izQe.jpg",
+        "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
+        "site": "Prime Video",
+        "overview": "Moro was killed in the worm monsters' attack, shaking everyone, and leaving Shimizu and Soga as the only remaining priests with healing magic. Sugamo blames Yuma for Moro's death and puts him on trial. He is found guilty and forced to secure food for the shelter as punishment. Sawa takes the opportunity to investigate what happened to Nagi, but uncovers a horrifying truth behind this world.",
+        "runtime": 25,
+        "airingAt": 1795737600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 6 - Reunited",
+        "thumbnail": "https://image.tmdb.org/t/p/original/ttj5D9Okpqy7eVpUZeyTJAf4Thu.jpg",
+        "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
+        "site": "Prime Video",
+        "overview": "Searching for Nagi, Yuma and the party dive into Actual Magic following the advice of Valac, the demon possessing Sawa. Believing Nagi may have left a clue behind, Yuma heads to the forest dungeon where they were separated. At an old castle deep in the forest, they encounter a powerful Varanian Axebearer. Yuma discovers its weakness and turns the tide, but an unexpected opponent joins the fight.",
+        "runtime": 25,
+        "airingAt": 1796342400,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 7 - Infiltration",
+        "thumbnail": "https://image.tmdb.org/t/p/original/5OdaHmz7rBBCXbo6NxwMD6R4vTw.jpg",
+        "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
+        "site": "Prime Video",
+        "overview": "In Calcina, Yuma and the others meet an old man who tells them a girl matching Nagi's description is being held beneath the lord's manor on Philos Island. Without the required pass, they attempt to sneak in through a secret passage, only to find their way blocked by chains impervious to physical attacks. Out of options, Yuma decides to take a chance on one last idea.",
+        "runtime": 25,
+        "airingAt": 1796947200,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 8 - Return",
+        "thumbnail": "https://image.tmdb.org/t/p/original/113Qgbh0mwn4eEujqabfSk5iRGs.jpg",
+        "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
+        "site": "Prime Video",
+        "overview": "Yuma and the others finally find Nagi imprisoned beneath the lord's manor on Philos Island, only to be confronted by Head Warden Oeben. With their escape cut off, they have no choice but to fight. The battle takes a turn for the worse when Oeben reveals himself to be a Varanian, but just as all hope seems lost, help arrives from an unexpected source.",
+        "runtime": 25,
+        "airingAt": 1797552000,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 9 - Power",
+        "thumbnail": "https://image.tmdb.org/t/p/original/k3iPdQQGYtfUuVAjC0vhRWgUEYG.jpg",
+        "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
+        "site": "Prime Video",
+        "overview": "The masked mage who attacked the shelter is revealed to be Niki. Caught off guard by his betrayal, Yuma watches as his classmates are turned to stone. Enraged by the attack on her friend, Aria awakens her new powers, but Niki soon subdues her. Yuma fights back with Nagi and Sawa's magic, but Niki and his allies escape before learning what Niki was after.",
+        "runtime": 25,
+        "airingAt": 1798156800,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 10 - Determination",
+        "thumbnail": "https://image.tmdb.org/t/p/original/cl0BRp9Mqt6aY8TP5YBIXheewXv.jpg",
+        "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
+        "site": "Prime Video",
+        "overview": "Searching for an item that can cure petrification, Yuma and the others venture into a misty swamp, where they are attacked by Tabanus Hellflies. Aoi discovers a way to weaken them, allowing the group to defeat the swarm. But their relief is short-lived when the Tabanus Hellfly Queen appears. With no way to exploit its weakness, Yuma suddenly recalls something and asks Sawa to buy him some time.",
+        "runtime": 25,
+        "airingAt": 1798761600,
+        "isUpcoming": false,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      },
+      {
+        "title": "Episode 11 - Promise",
+        "thumbnail": null,
+        "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
+        "site": "Prime Video",
+        "overview": null,
+        "runtime": 24,
+        "airingAt": 1799409600,
+        "isUpcoming": true,
+        "inSiteEmbedUrl": null,
+        "inSiteProvider": null
+      }
+    ],
+    "streamingProviders": [
+      {
+        "id": "162430-Prime Video",
+        "site": "Prime Video",
+        "displayName": "Prime Video",
+        "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
+        "accessTier": "subscription",
+        "tierLabel": "Subscription",
+        "color": "#1A98FF",
+        "icon": "https://s4.anilist.co/file/anilistcdn/link/icon/261-I11R5ZZpcwgD.png",
+        "language": null,
+        "youtubePlaylistId": null,
+        "youtubeChannelName": null,
+        "youtubePlaylistTitle": null,
+        "embedUrl": null,
+        "isTrailerOnly": false
+      }
+    ],
+    "recommendations": [],
+    "themeSongs": null,
+    "sourceMaterial": {
+      "source": "LIGHT_NOVEL",
+      "title": null,
+      "format": null,
+      "status": null,
+      "volumes": null,
+      "chapters": null,
+      "malId": null
+    },
+    "awards": []
+  },
+  "watchOrder": null,
+  "seasonEpisodes": {},
+  "contentHash": "1978325db1399a1b"
+}
