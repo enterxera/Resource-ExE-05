@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-25T13:01:46.023Z",
-  "updatedAt": "2026-12-31T19:52:56.251Z",
+  "updatedAt": "2027-01-01T06:55:00.403Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -38,12 +38,12 @@
     "meanScore": 79,
     "malScore": 8.11,
     "malRank": 602,
-    "malPopularityRank": 2196,
-    "malMembers": 119877,
-    "malScoringUsers": 34092,
-    "popularity": 119877,
-    "favourites": 1775,
-    "trending": 70,
+    "malPopularityRank": 2191,
+    "malMembers": 120237,
+    "malScoringUsers": 34566,
+    "popularity": 120237,
+    "favourites": 1808,
+    "trending": 62,
     "genres": [
       "Comedy",
       "Ecchi",
@@ -536,5 +536,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "8b17b7316ea062e3"
+  "contentHash": "0325f25a2e055b1a"
 }
