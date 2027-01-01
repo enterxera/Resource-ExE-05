@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": false,
   "createdAt": "2026-12-31T19:51:16.757Z",
-  "updatedAt": "2027-01-01T06:54:22.089Z",
+  "updatedAt": "2027-01-01T19:53:10.863Z",
   "completeness": {
     "episodeCount": 4,
     "episodeStillsCount": 1,
@@ -34,16 +34,16 @@
     "seasonYear": 2027,
     "episodes": null,
     "duration": null,
-    "averageScore": 70,
-    "meanScore": null,
-    "malScore": 7.03,
-    "malRank": 4807,
-    "malPopularityRank": 6630,
-    "malMembers": 13669,
-    "malScoringUsers": 693,
-    "popularity": 13669,
+    "averageScore": 71,
+    "meanScore": 74,
+    "malScore": 7.08,
+    "malRank": 4595,
+    "malPopularityRank": 6237,
+    "malMembers": 15943,
+    "malScoringUsers": 1063,
+    "popularity": 15943,
     "favourites": 83,
-    "trending": 164,
+    "trending": 170,
     "genres": [
       "Action",
       "Adventure",
@@ -63,7 +63,7 @@
     "nextAiringEpisode": {
       "airingAt": 1799332200,
       "episode": 2,
-      "timeUntilAiring": 545742
+      "timeUntilAiring": 499013
     },
     "siteUrl": "https://myanimelist.net/anime/64467",
     "tags": [
@@ -361,5 +361,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "8ef0ac7b90f17b4b"
+  "contentHash": "6806d81de30281e8"
 }
