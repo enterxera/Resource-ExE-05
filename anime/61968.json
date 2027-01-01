@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-31T19:51:24.301Z",
-  "updatedAt": "2026-12-31T19:51:24.301Z",
+  "updatedAt": "2027-01-01T06:54:45.364Z",
   "completeness": {
     "episodeCount": 1,
     "episodeStillsCount": 0,
@@ -34,16 +34,16 @@
     "seasonYear": 2026,
     "episodes": 2,
     "duration": 24,
-    "averageScore": 78,
+    "averageScore": 80,
     "meanScore": null,
-    "malScore": 7.83,
-    "malRank": 1150,
-    "malPopularityRank": 5263,
-    "malMembers": 24512,
-    "malScoringUsers": 920,
-    "popularity": 24512,
-    "favourites": 66,
-    "trending": 173,
+    "malScore": 7.97,
+    "malRank": 848,
+    "malPopularityRank": 5178,
+    "malMembers": 25466,
+    "malScoringUsers": 2113,
+    "popularity": 25466,
+    "favourites": 89,
+    "trending": 78,
     "genres": [
       "Comedy",
       "Supernatural",
@@ -78,20 +78,16 @@
         "rank": 95
       },
       {
-        "name": "Coming of Age",
-        "rank": 91
-      },
-      {
         "name": "Primarily Female Cast",
         "rank": 88
       },
       {
-        "name": "Vampire",
-        "rank": 87
+        "name": "Coming of Age",
+        "rank": 86
       },
       {
-        "name": "Incest",
-        "rank": 50
+        "name": "Vampire",
+        "rank": 84
       }
     ],
     "trailer": {
@@ -273,5 +269,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "78519e51f552ff78"
+  "contentHash": "7fcb78f178042088"
 }
