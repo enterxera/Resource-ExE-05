@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-26T01:12:21.869Z",
-  "updatedAt": "2026-12-31T19:52:26.268Z",
+  "updatedAt": "2027-01-01T06:56:01.341Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -38,18 +38,18 @@
     "meanScore": 77,
     "malScore": 7.68,
     "malRank": 1551,
-    "malPopularityRank": 2044,
-    "malMembers": 130786,
-    "malScoringUsers": 33804,
-    "popularity": 130786,
-    "favourites": 2057,
-    "trending": 76,
+    "malPopularityRank": 2040,
+    "malMembers": 131066,
+    "malScoringUsers": 34198,
+    "popularity": 131066,
+    "favourites": 2085,
+    "trending": 45,
     "genres": [
       "Historical",
       "Romance"
     ],
     "source": "WEB_MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1172/159893l.jpg",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1172/159893l.webp",
     "heroPoster": "https://image.tmdb.org/t/p/w500/954dt0dTqoUhIW0EvMFZ0KvVQmk.jpg",
     "coverColor": "#aebb35",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
@@ -494,5 +494,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "cc611fbf2807e02e"
+  "contentHash": "befa6f84faeb8176"
 }
