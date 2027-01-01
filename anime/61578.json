@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-25T13:01:46.023Z",
-  "updatedAt": "2027-01-01T06:55:00.403Z",
+  "updatedAt": "2027-01-01T19:53:48.479Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -38,12 +38,12 @@
     "meanScore": 79,
     "malScore": 8.11,
     "malRank": 602,
-    "malPopularityRank": 2191,
-    "malMembers": 120237,
-    "malScoringUsers": 34566,
-    "popularity": 120237,
+    "malPopularityRank": 2177,
+    "malMembers": 120962,
+    "malScoringUsers": 35345,
+    "popularity": 120962,
     "favourites": 1808,
-    "trending": 62,
+    "trending": 101,
     "genres": [
       "Comedy",
       "Ecchi",
@@ -72,7 +72,7 @@
       },
       {
         "name": "Primarily Teen Cast",
-        "rank": 84
+        "rank": 85
       },
       {
         "name": "School",
@@ -536,5 +536,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "0325f25a2e055b1a"
+  "contentHash": "b846a2c935e68716"
 }
