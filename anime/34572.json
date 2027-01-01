@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-12-11T08:37:21.070Z",
-  "updatedAt": "2027-01-01T06:55:23.066Z",
+  "updatedAt": "2027-01-01T19:53:40.897Z",
   "completeness": {
     "episodeCount": 170,
     "episodeStillsCount": 170,
@@ -37,13 +37,13 @@
     "averageScore": 82,
     "meanScore": 79,
     "malScore": 8.15,
-    "malRank": 530,
+    "malRank": 531,
     "malPopularityRank": 52,
-    "malMembers": 1975812,
-    "malScoringUsers": 1024460,
-    "popularity": 1975812,
+    "malMembers": 1976051,
+    "malScoringUsers": 1024615,
+    "popularity": 1976051,
     "favourites": 28094,
-    "trending": 51,
+    "trending": 108,
     "genres": [
       "Action",
       "Fantasy",
@@ -3547,5 +3547,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "1a5ce3516b38478e"
+  "contentHash": "81cde83d6a09094b"
 }
