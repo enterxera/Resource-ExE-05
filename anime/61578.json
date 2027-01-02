@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-25T13:01:46.023Z",
-  "updatedAt": "2027-01-01T19:53:48.479Z",
+  "updatedAt": "2027-01-02T06:15:26.535Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -37,13 +37,13 @@
     "averageScore": 81,
     "meanScore": 79,
     "malScore": 8.11,
-    "malRank": 602,
-    "malPopularityRank": 2177,
-    "malMembers": 120962,
-    "malScoringUsers": 35345,
-    "popularity": 120962,
-    "favourites": 1808,
-    "trending": 101,
+    "malRank": 601,
+    "malPopularityRank": 2168,
+    "malMembers": 121515,
+    "malScoringUsers": 35964,
+    "popularity": 121515,
+    "favourites": 1845,
+    "trending": 86,
     "genres": [
       "Comedy",
       "Ecchi",
@@ -51,7 +51,7 @@
       "Shounen"
     ],
     "source": "4_KOMA_MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1810/159933l.jpg",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1810/159933l.webp",
     "heroPoster": "https://image.tmdb.org/t/p/w500/lpjQKu1KfceCLeO8ga71gwJMieg.jpg",
     "coverColor": "#5dbbe4",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
@@ -68,11 +68,11 @@
       },
       {
         "name": "Slapstick",
-        "rank": 92
+        "rank": 93
       },
       {
         "name": "Primarily Teen Cast",
-        "rank": 85
+        "rank": 86
       },
       {
         "name": "School",
@@ -88,7 +88,7 @@
       },
       {
         "name": "Femboy",
-        "rank": 71
+        "rank": 70
       },
       {
         "name": "Ensemble Cast",
@@ -536,5 +536,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "b846a2c935e68716"
+  "contentHash": "936ce3a894522157"
 }
