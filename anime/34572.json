@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": true,
   "createdAt": "2026-12-11T08:37:21.070Z",
-  "updatedAt": "2027-01-01T19:53:40.897Z",
+  "updatedAt": "2027-01-02T06:15:11.550Z",
   "completeness": {
     "episodeCount": 170,
     "episodeStillsCount": 170,
@@ -34,16 +34,16 @@
     "seasonYear": 2017,
     "episodes": 170,
     "duration": 24,
-    "averageScore": 82,
+    "averageScore": 81,
     "meanScore": 79,
-    "malScore": 8.15,
-    "malRank": 531,
+    "malScore": 8.14,
+    "malRank": 539,
     "malPopularityRank": 52,
-    "malMembers": 1976051,
-    "malScoringUsers": 1024615,
-    "popularity": 1976051,
-    "favourites": 28094,
-    "trending": 108,
+    "malMembers": 1976250,
+    "malScoringUsers": 1024742,
+    "popularity": 1976250,
+    "favourites": 28104,
+    "trending": 92,
     "genres": [
       "Action",
       "Fantasy",
@@ -3547,5 +3547,5 @@
     ]
   },
   "seasonEpisodes": {},
-  "contentHash": "81cde83d6a09094b"
+  "contentHash": "4f68d03a0cd751c3"
 }
