@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-27T18:05:44.795Z",
-  "updatedAt": "2027-01-01T06:55:38.597Z",
+  "updatedAt": "2027-01-02T06:16:03.834Z",
   "completeness": {
     "episodeCount": 13,
     "episodeStillsCount": 13,
@@ -37,13 +37,13 @@
     "averageScore": 69,
     "meanScore": 69,
     "malScore": 6.87,
-    "malRank": 5710,
-    "malPopularityRank": 3517,
-    "malMembers": 55768,
-    "malScoringUsers": 18174,
-    "popularity": 55768,
-    "favourites": 610,
-    "trending": 50,
+    "malRank": 5711,
+    "malPopularityRank": 3492,
+    "malMembers": 56546,
+    "malScoringUsers": 18998,
+    "popularity": 56546,
+    "favourites": 625,
+    "trending": 74,
     "genres": [
       "Action",
       "Isekai",
@@ -51,7 +51,7 @@
       "Space"
     ],
     "source": "LIGHT_NOVEL",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1889/160053l.jpg",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1889/160053l.webp",
     "heroPoster": "https://image.tmdb.org/t/p/w500/u7ZpGNdkpqvCiMKjMiK3ghBiJxG.jpg",
     "coverColor": "#d6bb78",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/k5G4ALskmO8GcSOO3fN8fePa9Ny.jpg",
@@ -444,5 +444,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "93d6026f73951955"
+  "contentHash": "15f5508d76e543f2"
 }
