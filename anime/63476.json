@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": false,
   "createdAt": "2027-01-01T19:52:46.822Z",
-  "updatedAt": "2027-01-01T19:52:46.822Z",
+  "updatedAt": "2027-01-02T06:14:41.956Z",
   "completeness": {
     "episodeCount": 4,
     "episodeStillsCount": 1,
@@ -34,16 +34,16 @@
     "seasonYear": 2027,
     "episodes": null,
     "duration": null,
-    "averageScore": 67,
+    "averageScore": 68,
     "meanScore": null,
-    "malScore": 6.73,
-    "malRank": 6788,
-    "malPopularityRank": 6450,
-    "malMembers": 14645,
-    "malScoringUsers": 282,
-    "popularity": 14645,
-    "favourites": 63,
-    "trending": 301,
+    "malScore": 6.83,
+    "malRank": 5963,
+    "malPopularityRank": 6141,
+    "malMembers": 16598,
+    "malScoringUsers": 688,
+    "popularity": 16598,
+    "favourites": 85,
+    "trending": 151,
     "genres": [
       "Fantasy",
       "Isekai",
@@ -62,7 +62,7 @@
     "nextAiringEpisode": {
       "airingAt": 1799415000,
       "episode": 2,
-      "timeUntilAiring": 581838
+      "timeUntilAiring": 544522
     },
     "siteUrl": "https://myanimelist.net/anime/63476",
     "tags": [
@@ -229,8 +229,8 @@
     "relations": [],
     "streamingEpisodes": [
       {
-        "title": "Episode 1 - Episode 1",
-        "thumbnail": "https://artworks.thetvdb.com/banners/v4/episode/11703725/screencap/6b37cfedc1254.jpg",
+        "title": "Episode 1 - This Time I Want a Happy Life",
+        "thumbnail": "https://image.tmdb.org/t/p/original/vRFMGXp3BO7O8gzS6N3LI8WtWzK.jpg",
         "url": "https://www.crunchyroll.com/series/GT00392350",
         "site": "Crunchyroll",
         "overview": "A terminally ill woman reincarnates as the villainess from a novel series she loves, getting a second chance.",
@@ -310,5 +310,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "3c13bbb887afca4c"
+  "contentHash": "25dfe4f1ccbbf54f"
 }
