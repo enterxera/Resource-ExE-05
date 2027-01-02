@@ -5,7 +5,7 @@
   "status": "RELEASING",
   "isComplete": false,
   "createdAt": "2026-12-27T18:06:30.574Z",
-  "updatedAt": "2027-01-01T19:54:33.096Z",
+  "updatedAt": "2027-01-02T06:16:11.159Z",
   "completeness": {
     "episodeCount": 8,
     "episodeStillsCount": 7,
@@ -37,13 +37,13 @@
     "averageScore": 78,
     "meanScore": 78,
     "malScore": 7.78,
-    "malRank": 1291,
-    "malPopularityRank": 5485,
-    "malMembers": 22389,
-    "malScoringUsers": 1766,
-    "popularity": 22389,
-    "favourites": 104,
-    "trending": 89,
+    "malRank": 1266,
+    "malPopularityRank": 5407,
+    "malMembers": 23049,
+    "malScoringUsers": 1893,
+    "popularity": 23049,
+    "favourites": 110,
+    "trending": 72,
     "genres": [
       "Action",
       "Adventure",
@@ -67,7 +67,7 @@
     "nextAiringEpisode": {
       "airingAt": 1799418600,
       "episode": 8,
-      "timeUntilAiring": 585331
+      "timeUntilAiring": 548033
     },
     "siteUrl": "https://myanimelist.net/anime/65323",
     "tags": [
@@ -92,11 +92,11 @@
         "rank": 60
       },
       {
-        "name": "Urban Fantasy",
-        "rank": 50
+        "name": "Tsundere",
+        "rank": 60
       },
       {
-        "name": "Tsundere",
+        "name": "Urban Fantasy",
         "rank": 50
       },
       {
@@ -437,5 +437,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "cecb7c251599dd4f"
+  "contentHash": "7e3286922600ea10"
 }
