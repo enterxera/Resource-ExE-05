@@ -5,7 +5,7 @@
   "status": "FINISHED",
   "isComplete": false,
   "createdAt": "2026-12-26T01:12:21.869Z",
-  "updatedAt": "2027-01-01T06:56:01.341Z",
+  "updatedAt": "2027-01-02T06:15:56.279Z",
   "completeness": {
     "episodeCount": 12,
     "episodeStillsCount": 12,
@@ -37,19 +37,19 @@
     "averageScore": 77,
     "meanScore": 77,
     "malScore": 7.68,
-    "malRank": 1551,
-    "malPopularityRank": 2040,
-    "malMembers": 131066,
-    "malScoringUsers": 34198,
-    "popularity": 131066,
-    "favourites": 2085,
-    "trending": 45,
+    "malRank": 1552,
+    "malPopularityRank": 2021,
+    "malMembers": 132290,
+    "malScoringUsers": 35510,
+    "popularity": 132290,
+    "favourites": 2104,
+    "trending": 74,
     "genres": [
       "Historical",
       "Romance"
     ],
     "source": "WEB_MANGA",
-    "coverImage": "https://cdn.myanimelist.net/images/anime/1172/159893l.webp",
+    "coverImage": "https://cdn.myanimelist.net/images/anime/1172/159893l.jpg",
     "heroPoster": "https://image.tmdb.org/t/p/w500/954dt0dTqoUhIW0EvMFZ0KvVQmk.jpg",
     "coverColor": "#aebb35",
     "bannerImage": "https://image.tmdb.org/t/p/w1280/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
@@ -74,7 +74,7 @@
       },
       {
         "name": "Assassins",
-        "rank": 81
+        "rank": 82
       },
       {
         "name": "Marriage",
@@ -494,5 +494,5 @@
   },
   "watchOrder": null,
   "seasonEpisodes": {},
-  "contentHash": "befa6f84faeb8176"
+  "contentHash": "d5618917653848ce"
 }
